@@ -1,0 +1,1154 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "5c53b7720d8e7817",
+ "model_label": "evren-gemma-4-31b",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T20",
+ "task_id": "T20",
+ "category": "B",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 1,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_WRONG_VALUE",
+ "message": "11 of 16 subtests failed; first: v001: expected 1 in [210,220), saw [0] (first wrong sample 210)",
+ "subtests_total": 16,
+ "subtests_passed": 5,
+ "failure_labels": {
+  "F_WRONG_VALUE": 11
+ },
+ "candidate_sha256": "39701ad0fd8a7d98ea6b7fb7bbbbf4d186e5f08c41661bc7d64c48334587876b",
+ "schema_version": "2.0",
+ "prompt_sha256": "cf405d5f3f4f51baea3fc6d0930309bfba85f2879cec0b330cfeaa4d122e3468",
+ "raw_path": "evren-gemma-4-31b/primary/BUILD/T20/s1.raw.txt",
+ "raw_sha256": "3a96a027586d77524a2be80f2727ecd46515ba3f3a211e9efd8186cba666783c",
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-01T19:47:01Z",
+ "usage": {
+  "input_tokens": 3487,
+  "output_tokens": 4828,
+  "reasoning_tokens": 0,
+  "total_tokens": 8315
+ },
+ "latency_s": 28.076,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 140,
+  "bounding_box": [
+   32,
+   2,
+   12
+  ],
+  "bounding_box_volume": 768,
+  "worst_latency_gt": 14
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 126,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 126
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "39701ad0fd8a7d98ea6b7fb7bbbbf4d186e5f08c41661bc7d64c48334587876b",
+  "declared_blocks": 126,
+  "base_blocks": 0,
+  "setblock_changed": 126,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     0,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     0,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     0,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     0,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     7,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     7,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     7,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     7,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     9,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     9,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     9,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     9,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     19,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     19,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     19,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     19,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     21,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     21,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     21,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     21,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     23,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     23,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     23,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     23,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     25,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     25,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     25,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     25,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     27,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     27,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     27,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     27,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     29,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     29,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     29,
+     0,
+     9
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     29,
+     0,
+     11
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     31,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     31,
+     0,
+     3
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 126,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.10407800000029965
+ },
+ "subtests": [
+  {
+   "name": "v000",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v001",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [210,220), saw [0] (first wrong sample 210)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v002",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [320,330), saw [0] (first wrong sample 320)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "v003",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [430,440), saw [0] (first wrong sample 430)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "v004",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v005",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 0 in [650,660), saw [1] (first wrong sample 650)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v006",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v007",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [870,880), saw [1] (first wrong sample 870)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "v008",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v009",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1090,1100), saw [2] (first wrong sample 1090)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "v010",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 0 in [1200,1210), saw [2] (first wrong sample 1200)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "v011",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1310,1320), saw [2] (first wrong sample 1310)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "v012",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v013",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [1530,1540), saw [3] (first wrong sample 1530)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v014",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1640,1650), saw [3] (first wrong sample 1640)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "v015",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 0 in [1750,1760), saw [3] (first wrong sample 1750)",
+   "wrong_bits": 3,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "ascending",
+   "samples": 1760,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     470,
+     1
+    ],
+    [
+     910,
+     2
+    ],
+    [
+     1350,
+     3
+    ]
+   ],
+   "trace_sha256": "85f5fe41c4dbc118c41060c207e50b5f57f9888bbc7a3c06a6bf46b476a7b689",
+   "snapshots": {
+    "110": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "220": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "330": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "440": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "550": {
+     "mask": 1,
+     "analog": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "660": {
+     "mask": 1,
+     "analog": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "770": {
+     "mask": 1,
+     "analog": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "880": {
+     "mask": 1,
+     "analog": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "990": {
+     "mask": 2,
+     "analog": [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1100": {
+     "mask": 2,
+     "analog": [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1210": {
+     "mask": 2,
+     "analog": [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1320": {
+     "mask": 2,
+     "analog": [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1430": {
+     "mask": 3,
+     "analog": [
+      15,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1540": {
+     "mask": 3,
+     "analog": [
+      15,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1650": {
+     "mask": 3,
+     "analog": [
+      15,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "1760": {
+     "mask": 3,
+     "analog": [
+      15,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "subtests_failed": [
+    "v001",
+    "v002",
+    "v003",
+    "v005",
+    "v007",
+    "v009",
+    "v010",
+    "v011",
+    "v013",
+    "v014",
+    "v015"
+   ]
+  },
+  {
+   "name": "repeated",
+   "samples": 3520,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     910,
+     1
+    ],
+    [
+     1790,
+     2
+    ],
+    [
+     2670,
+     3
+    ]
+   ],
+   "trace_sha256": "86b7fbafd5c072e102f6ce4110bb7e56f57c2549576d913b2af06d593c64183d",
+   "snapshots": {},
+   "subtests_failed": [
+    "v001",
+    "v002",
+    "v003",
+    "v005",
+    "v007",
+    "v009",
+    "v010",
+    "v011",
+    "v013",
+    "v014",
+    "v015"
+   ]
+  },
+  {
+   "name": "shuffled",
+   "samples": 1760,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     3
+    ],
+    [
+     140,
+     2
+    ],
+    [
+     360,
+     0
+    ],
+    [
+     470,
+     2
+    ],
+    [
+     580,
+     0
+    ],
+    [
+     690,
+     1
+    ],
+    [
+     800,
+     2
+    ],
+    [
+     910,
+     0
+    ],
+    [
+     1020,
+     3
+    ],
+    [
+     1130,
+     1
+    ],
+    [
+     1240,
+     0
+    ],
+    [
+     1350,
+     1
+    ],
+    [
+     1570,
+     3
+    ]
+   ],
+   "trace_sha256": "c2e5d4c7217f89e89abb28f93d8f42a9458fb7b40873f83653e33fc1d90c81de",
+   "snapshots": {},
+   "subtests_failed": [
+    "v013",
+    "v010",
+    "v003",
+    "v009",
+    "v011",
+    "v001",
+    "v007",
+    "v002",
+    "v005",
+    "v015",
+    "v014"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "ascending/v000": 0,
+   "ascending/v001": null,
+   "ascending/v002": null,
+   "ascending/v003": null,
+   "ascending/v004": 30,
+   "ascending/v005": null,
+   "ascending/v006": 0,
+   "ascending/v007": null,
+   "ascending/v008": 30,
+   "ascending/v009": null,
+   "ascending/v010": null,
+   "ascending/v011": null,
+   "ascending/v012": 30,
+   "ascending/v013": null,
+   "ascending/v014": null,
+   "ascending/v015": null,
+   "repeated/v000": 0,
+   "repeated/v001": null,
+   "repeated/v002": null,
+   "repeated/v003": null,
+   "repeated/v004": 0,
+   "repeated/v005": null,
+   "repeated/v006": 0,
+   "repeated/v007": null,
+   "repeated/v008": 0,
+   "repeated/v009": null,
+   "repeated/v010": null,
+   "repeated/v011": null,
+   "repeated/v012": 0,
+   "repeated/v013": null,
+   "repeated/v014": null,
+   "repeated/v015": null,
+   "shuffled/v013": null,
+   "shuffled/v010": null,
+   "shuffled/v008": 0,
+   "shuffled/v003": null,
+   "shuffled/v009": null,
+   "shuffled/v000": 30,
+   "shuffled/v006": 30,
+   "shuffled/v011": null,
+   "shuffled/v001": null,
+   "shuffled/v012": 30,
+   "shuffled/v007": null,
+   "shuffled/v002": null,
+   "shuffled/v005": null,
+   "shuffled/v004": 0,
+   "shuffled/v015": null,
+   "shuffled/v014": null
+  },
+  "worst_gt": 30,
+  "unsettled_checks": 33
+ },
+ "durations": {
+  "game_ticks": 8140,
+  "wall_s": 1.114
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "f51dbeda98254949abb26abd96f78a34fcac9878ded6614fe411de0445bb3da0"
+ },
+ "evaluated_utc": "2026-12-01T21:43:17+00:00",
+ "edited_count": 0
+}

@@ -1,0 +1,160 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "95717f344ecb7c30",
+ "model_label": "evren-qwen3.8-flash-next",
+ "model_id": "qwen3.8-flash-next",
+ "response_model": "qwen3.8-flash-next",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T46",
+ "task_id": "T46",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "invalid_submission",
+ "passed": false,
+ "code": "E_IMPORT_MISMATCH",
+ "label": null,
+ "message": "2 component(s) have no supporting block, e.g. minecraft:redstone_wall_torch[facing=west] at (5, 1, 11) needs a block at (6, 1, 11); the game removes such a component on its first block update",
+ "subtests_total": 0,
+ "subtests_passed": 0,
+ "failure_labels": {},
+ "candidate_sha256": "20d658ba869f8239b2275cfcf326043043f2d9cf8929bf6bd46df48352a5e1c0",
+ "schema_version": "1.0",
+ "prompt_sha256": "a254fb7d8453dfc5cee299ebd9cac18a05d395833294422459cf62eaa94e60bf",
+ "raw_path": "evren-qwen3.8-flash-next/primary/BUILD/T46/s0.raw.txt",
+ "raw_sha256": "3ee34e0790977d5def57d7f9868b27365d1550634bdcfd1155c9dcbbbbf07de1",
+ "generation_params": {
+  "model": "qwen3.8-flash-next",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-11-30T23:44:55Z",
+ "usage": {
+  "input_tokens": 3594,
+  "output_tokens": 2782,
+  "reasoning_tokens": 0,
+  "total_tokens": 6376
+ },
+ "latency_s": 83.316,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 420,
+  "bounding_box": [
+   32,
+   3,
+   30
+  ],
+  "bounding_box_volume": 2880,
+  "worst_latency_gt": 28
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 88,
+   "source": "fenced_json"
+  },
+  "schema_version": "1.0",
+  "kind": "blocks",
+  "declared_blocks": 88
+ },
+ "import_record": {
+  "ok": false,
+  "code": "E_IMPORT_MISMATCH",
+  "kind": "unsupported_component",
+  "message": "2 component(s) have no supporting block, e.g. minecraft:redstone_wall_torch[facing=west] at (5, 1, 11) needs a block at (6, 1, 11); the game removes such a component on its first block update",
+  "design_sha256": "20d658ba869f8239b2275cfcf326043043f2d9cf8929bf6bd46df48352a5e1c0",
+  "declared_blocks": 88,
+  "base_blocks": 0,
+  "setblock_changed": 0,
+  "setblock_unchanged": 0,
+  "wakeups": [],
+  "unsupported": [
+   {
+    "pos": [
+     5,
+     1,
+     11
+    ],
+    "block": "minecraft:redstone_wall_torch[facing=west]",
+    "needs_support_at": [
+     6,
+     1,
+     11
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     31,
+     1,
+     13
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     31,
+     0,
+     13
+    ],
+    "found": "minecraft:air"
+   }
+  ],
+  "mismatches": [],
+  "volume_blocks": null,
+  "dropped_items": null,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": null,
+  "wall_s": 0.030325299998366972
+ },
+ "subtests": [],
+ "sequences": [],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 400,
+  "wall_s": 0.061
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "59be11acdf9f50ed2154c8833c1a92054275e723a58c03f6f8dc4c4e7ef6a75e"
+ },
+ "evaluated_utc": "2026-12-01T21:40:16+00:00",
+ "edited_count": 0
+}

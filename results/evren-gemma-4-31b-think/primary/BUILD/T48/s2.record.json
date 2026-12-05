@@ -1,0 +1,641 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "e69e8fdcd65016d2",
+ "model_label": "evren-gemma-4-31b-think",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T48",
+ "task_id": "T48",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_INERT",
+ "message": "22 of 26 subtests failed; first: count/02 CLK pulse 1: count 1: expected 1 in [320,420), saw [0] (first wrong sample 320)",
+ "subtests_total": 26,
+ "subtests_passed": 4,
+ "failure_labels": {
+  "F_WRONG_VALUE": 22
+ },
+ "candidate_sha256": "efb9c04caac9be2a77346dbf35c379d788cc5e7a48f4cbc6006f8fa44fab04f0",
+ "schema_version": "2.0",
+ "prompt_sha256": "1c6c2f8e3f1e93cffbc7fac6b89cc55cf1d57e4bdb762dba10daec6b5018103c",
+ "raw_path": "evren-gemma-4-31b-think/primary/BUILD/T48/s2.raw.txt",
+ "raw_sha256": "8a03e4af53253321aa8cc97f596be5948be69f98ab2092365028beea726ffb5c",
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  }
+ },
+ "response_timestamp_utc": "2026-12-01T19:16:23Z",
+ "usage": {
+  "input_tokens": 3583,
+  "output_tokens": 9545,
+  "reasoning_tokens": 6355,
+  "total_tokens": 13128
+ },
+ "latency_s": 137.456,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 287,
+  "bounding_box": [
+   31,
+   3,
+   22
+  ],
+  "bounding_box_volume": 2046,
+  "worst_latency_gt": 28
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 85,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 85
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "efb9c04caac9be2a77346dbf35c379d788cc5e7a48f4cbc6006f8fa44fab04f0",
+  "declared_blocks": 85,
+  "base_blocks": 0,
+  "setblock_changed": 85,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     5,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     2
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     0
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     7,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     0
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     11,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     0
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     13,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     15,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     15,
+     0,
+     13
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     23,
+     0,
+     13
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     24,
+     0,
+     17
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     31,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     31,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     31,
+     0,
+     9
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 85,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.06566990000283113
+ },
+ "subtests": [
+  {
+   "name": "count/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "count/02 CLK pulse 1: count 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [320,420), saw [0] (first wrong sample 320)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "count/03 CLK pulse 2: count 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [520,620), saw [0] (first wrong sample 520)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "count/04 CLK pulse 3: count 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [720,820), saw [0] (first wrong sample 720)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "count/05 CLK pulse 4: count 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [920,1020), saw [0] (first wrong sample 920)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "count/06 CLK pulse 5: count 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [1120,1220), saw [0] (first wrong sample 1120)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "count/07 CLK pulse 6: count 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [1320,1420), saw [0] (first wrong sample 1320)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "held/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "held/02 CLK pulse: count 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [320,420), saw [0] (first wrong sample 320)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "held/03 CLK held high for 400 GT: one step only",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [520,820), saw [0] (first wrong sample 520)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "held/04 CLK released: no step",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [920,1020), saw [0] (first wrong sample 920)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "held/05 CLK held high again: count 3, alarm on",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [1120,1420), saw [0] (first wrong sample 1120)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "held/06 CLK released: alarm stays on",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [1520,1620), saw [0] (first wrong sample 1520)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "reset/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset/02 count 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [320,420), saw [0] (first wrong sample 320)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "reset/03 count 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [520,620), saw [0] (first wrong sample 520)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "reset/04 count 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [720,820), saw [0] (first wrong sample 720)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "reset/05 further event after saturation: stays 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [920,1020), saw [0] (first wrong sample 920)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "reset/06 RESET from saturation: count 0, alarm off",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/07 count 1 after RESET",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1320,1420), saw [0] (first wrong sample 1320)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "reset/08 RESET from 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/09 count 1 again",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1720,1820), saw [0] (first wrong sample 1720)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "reset/10 count 2 again",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [1920,2020), saw [0] (first wrong sample 1920)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "reset/11 count 3 again",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 19 in [2120,2220), saw [0] (first wrong sample 2120)",
+   "wrong_bits": 19,
+   "role": "test"
+  },
+  {
+   "name": "reset from 0 and 2/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset from 0 and 2/02 RESET from 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset from 0 and 2/03 count 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [520,620), saw [0] (first wrong sample 520)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "reset from 0 and 2/04 count 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [720,820), saw [0] (first wrong sample 720)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "reset from 0 and 2/05 RESET from 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset from 0 and 2/06 count 1 after RESET",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1120,1220), saw [0] (first wrong sample 1120)",
+   "wrong_bits": 1,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "count",
+   "samples": 1420,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "5f67a0a0c96f6a3bf09fe878c68a5ad0bef017d7028887896c8e11e06b678c0f",
+   "snapshots": {},
+   "subtests_failed": [
+    "count/02 CLK pulse 1: count 1",
+    "count/03 CLK pulse 2: count 2",
+    "count/04 CLK pulse 3: count 3",
+    "count/05 CLK pulse 4: count 3",
+    "count/06 CLK pulse 5: count 3",
+    "count/07 CLK pulse 6: count 3"
+   ]
+  },
+  {
+   "name": "held",
+   "samples": 1620,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "8fa89904825457aff3b650abb85b7624d82cc3c6d32f6020b6ecd2f5a2f99797",
+   "snapshots": {},
+   "subtests_failed": [
+    "held/02 CLK pulse: count 1",
+    "held/03 CLK held high for 400 GT: one step only",
+    "held/04 CLK released: no step",
+    "held/05 CLK held high again: count 3, alarm on",
+    "held/06 CLK released: alarm stays on"
+   ]
+  },
+  {
+   "name": "reset",
+   "samples": 2220,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "d47ac61a522bb857a4fd2948fdc5b2e53af221600fc485a57d14b90c2238bbc9",
+   "snapshots": {},
+   "subtests_failed": [
+    "reset/02 count 1",
+    "reset/03 count 2",
+    "reset/04 count 3",
+    "reset/05 further event after saturation: stays 3",
+    "reset/07 count 1 after RESET",
+    "reset/09 count 1 again",
+    "reset/10 count 2 again",
+    "reset/11 count 3 again"
+   ]
+  },
+  {
+   "name": "reset from 0 and 2",
+   "samples": 1220,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "b1f2c1ec71f821991f0a0c10bfad4f9f3d8e25a998d1aae26eb924a2df9e713f",
+   "snapshots": {},
+   "subtests_failed": [
+    "reset from 0 and 2/03 count 1",
+    "reset from 0 and 2/04 count 2",
+    "reset from 0 and 2/06 count 1 after RESET"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "count/count/02 CLK pulse 1: count 1": null,
+   "count/count/03 CLK pulse 2: count 2": null,
+   "count/count/04 CLK pulse 3: count 3": null,
+   "count/count/05 CLK pulse 4: count 3": null,
+   "count/count/06 CLK pulse 5: count 3": null,
+   "count/count/07 CLK pulse 6: count 3": null,
+   "held/held/02 CLK pulse: count 1": null,
+   "held/held/03 CLK held high for 400 GT: one step only": null,
+   "held/held/04 CLK released: no step": null,
+   "held/held/05 CLK held high again: count 3, alarm on": null,
+   "held/held/06 CLK released: alarm stays on": null,
+   "reset/reset/02 count 1": null,
+   "reset/reset/03 count 2": null,
+   "reset/reset/04 count 3": null,
+   "reset/reset/05 further event after saturation: stays 3": null,
+   "reset/reset/06 RESET from saturation: count 0, alarm off": 0,
+   "reset/reset/07 count 1 after RESET": null,
+   "reset/reset/08 RESET from 1": 0,
+   "reset/reset/09 count 1 again": null,
+   "reset/reset/10 count 2 again": null,
+   "reset/reset/11 count 3 again": null,
+   "reset from 0 and 2/reset from 0 and 2/02 RESET from 0": 0,
+   "reset from 0 and 2/reset from 0 and 2/03 count 1": null,
+   "reset from 0 and 2/reset from 0 and 2/04 count 2": null,
+   "reset from 0 and 2/reset from 0 and 2/05 RESET from 2": 0,
+   "reset from 0 and 2/reset from 0 and 2/06 count 1 after RESET": null
+  },
+  "worst_gt": 0,
+  "unsettled_checks": 22
+ },
+ "durations": {
+  "game_ticks": 7780,
+  "wall_s": 0.95
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "cf2430c698e87f905f4708ca05542775ace39a02f5b5d21b226d8e826df6f871"
+ },
+ "evaluated_utc": "2026-12-01T21:44:46+00:00",
+ "edited_count": 0
+}

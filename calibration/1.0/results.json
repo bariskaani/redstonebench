@@ -1,0 +1,3743 @@
+{
+ "interface_version": "1.0",
+ "instance": "main",
+ "mode": "full",
+ "started_utc": "2026-11-30T18:36:30+00:00",
+ "wall_seconds": 286.1,
+ "game_ticks_stepped": 526221,
+ "throughput_gt_per_s": 2083.7,
+ "harness_version": "0.1.0",
+ "environment": {
+  "interface_version": "1.0",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "protected_snapshot_sha256": "059a4234bab191ebd9348a8e1dc97b8579724aea52caa57e4c1979079f4e57b0",
+  "palette_version": "1.0",
+  "arena_origin": [
+   0,
+   -60,
+   0
+  ],
+  "volume_size": [
+   32,
+   12,
+   36
+  ],
+  "clear_flush_gt": 200,
+  "power_on_gt": 100
+ },
+ "environment_sha256": "cccbd8becd545ad748cd23f67f1e54560e0411dee58975767d89dcd29e48ef73",
+ "all_passed": true,
+ "tests": {
+  "C1_loopback": {
+   "id": "C1_loopback",
+   "title": "Loop-back of all 23 input terminals to the sense cells",
+   "passed": true,
+   "summary": "23/23 terminals drive exactly the wired output; bank bit order verified for 28 values",
+   "fingerprint": "b078078252e0a6e825c0a787fbe5f0135c18a62d1c2ab76ceb79be663b09cfdc",
+   "error": null,
+   "data": {
+    "terminals": [
+     {
+      "terminal": "IN_A[0]",
+      "source_cell": [
+       -1,
+       0,
+       1
+      ],
+      "attach_cell": [
+       0,
+       0,
+       1
+      ],
+      "wired_to": "OUT_RESULT[0]",
+      "idle_mask": 0,
+      "on_mask": 1,
+      "off_mask": 0,
+      "expected_mask": 1,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "f0675a320c8edf4d6c11812873c87081301ff74555a82d9ea215e27d3e095647"
+     },
+     {
+      "terminal": "IN_A[1]",
+      "source_cell": [
+       -1,
+       0,
+       3
+      ],
+      "attach_cell": [
+       0,
+       0,
+       3
+      ],
+      "wired_to": "OUT_RESULT[1]",
+      "idle_mask": 0,
+      "on_mask": 2,
+      "off_mask": 0,
+      "expected_mask": 2,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "18e31c3bd0b6970f8a3cf329918cf067aab6597691be8f136d40bcf020918897"
+     },
+     {
+      "terminal": "IN_A[2]",
+      "source_cell": [
+       -1,
+       0,
+       5
+      ],
+      "attach_cell": [
+       0,
+       0,
+       5
+      ],
+      "wired_to": "OUT_RESULT[2]",
+      "idle_mask": 0,
+      "on_mask": 4,
+      "off_mask": 0,
+      "expected_mask": 4,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "8b6cc0c9af0ad7508e36dbb849881ffc3eb3aab2016f6f8de9abeb1540158272"
+     },
+     {
+      "terminal": "IN_A[3]",
+      "source_cell": [
+       -1,
+       0,
+       7
+      ],
+      "attach_cell": [
+       0,
+       0,
+       7
+      ],
+      "wired_to": "OUT_RESULT[3]",
+      "idle_mask": 0,
+      "on_mask": 8,
+      "off_mask": 0,
+      "expected_mask": 8,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "24ede61abf5d797e70e1bcbc4f619824a177402f8fe6d8799fb6aa364438bab8"
+     },
+     {
+      "terminal": "IN_B[0]",
+      "source_cell": [
+       -1,
+       0,
+       9
+      ],
+      "attach_cell": [
+       0,
+       0,
+       9
+      ],
+      "wired_to": "OUT_FLAG[0]",
+      "idle_mask": 0,
+      "on_mask": 16,
+      "off_mask": 0,
+      "expected_mask": 16,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "99c3a3de0ac0c87e29f1ee26d7b0a5be1ad68ffd5f272629e49d1fa2cdc55971"
+     },
+     {
+      "terminal": "IN_B[1]",
+      "source_cell": [
+       -1,
+       0,
+       11
+      ],
+      "attach_cell": [
+       0,
+       0,
+       11
+      ],
+      "wired_to": "OUT_FLAG[1]",
+      "idle_mask": 0,
+      "on_mask": 32,
+      "off_mask": 0,
+      "expected_mask": 32,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "d8d2de670775d3344afedd75b3905e1643c57749e40fc6e4f97c15ec01591ca3"
+     },
+     {
+      "terminal": "IN_B[2]",
+      "source_cell": [
+       -1,
+       0,
+       13
+      ],
+      "attach_cell": [
+       0,
+       0,
+       13
+      ],
+      "wired_to": "OUT_FLAG[2]",
+      "idle_mask": 0,
+      "on_mask": 64,
+      "off_mask": 0,
+      "expected_mask": 64,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "dc2f1aebacb63cb37f90babd0b5d321b280aaef2e5cf9a87e40f8b197b5bb33f"
+     },
+     {
+      "terminal": "IN_B[3]",
+      "source_cell": [
+       -1,
+       0,
+       15
+      ],
+      "attach_cell": [
+       0,
+       0,
+       15
+      ],
+      "wired_to": "OUT_FLAG[3]",
+      "idle_mask": 0,
+      "on_mask": 128,
+      "off_mask": 0,
+      "expected_mask": 128,
+      "sense_power": 9,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "f181251f9470e59e1a2a3c69b5d437bd329d91c606eadc9ae8a990541b0dfd24"
+     },
+     {
+      "terminal": "IN_C[0]",
+      "source_cell": [
+       -1,
+       0,
+       17
+      ],
+      "attach_cell": [
+       0,
+       0,
+       17
+      ],
+      "wired_to": "OUT_RESULT[0]",
+      "idle_mask": 0,
+      "on_mask": 1,
+      "off_mask": 0,
+      "expected_mask": 1,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "ac3bac6a0567c6ffd837c748c37bd3ed89e0bd4015634b1f18563cf0966b04ef"
+     },
+     {
+      "terminal": "IN_C[1]",
+      "source_cell": [
+       -1,
+       0,
+       19
+      ],
+      "attach_cell": [
+       0,
+       0,
+       19
+      ],
+      "wired_to": "OUT_RESULT[1]",
+      "idle_mask": 0,
+      "on_mask": 2,
+      "off_mask": 0,
+      "expected_mask": 2,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "74c7db8c9be7d8d7dc29096b9907f4c01dbbbce6884b5de7a6cee0255fb3346e"
+     },
+     {
+      "terminal": "IN_C[2]",
+      "source_cell": [
+       -1,
+       0,
+       21
+      ],
+      "attach_cell": [
+       0,
+       0,
+       21
+      ],
+      "wired_to": "OUT_RESULT[2]",
+      "idle_mask": 0,
+      "on_mask": 4,
+      "off_mask": 0,
+      "expected_mask": 4,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "753e794b74f4923c7530f8f61624d5611f58c7e32d5ad22f44dbb793a5302118"
+     },
+     {
+      "terminal": "IN_C[3]",
+      "source_cell": [
+       -1,
+       0,
+       23
+      ],
+      "attach_cell": [
+       0,
+       0,
+       23
+      ],
+      "wired_to": "OUT_RESULT[3]",
+      "idle_mask": 0,
+      "on_mask": 8,
+      "off_mask": 0,
+      "expected_mask": 8,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "e2d447f1aa84301430595e2839dc59d963ba09ff782a82467d1baeea3ef72755"
+     },
+     {
+      "terminal": "IN_D[0]",
+      "source_cell": [
+       -1,
+       0,
+       25
+      ],
+      "attach_cell": [
+       0,
+       0,
+       25
+      ],
+      "wired_to": "OUT_FLAG[0]",
+      "idle_mask": 0,
+      "on_mask": 16,
+      "off_mask": 0,
+      "expected_mask": 16,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "da065f42b279ee5474f908733a6a8456cda181c3b62a62ae67510d9fd3c572c2"
+     },
+     {
+      "terminal": "IN_D[1]",
+      "source_cell": [
+       -1,
+       0,
+       27
+      ],
+      "attach_cell": [
+       0,
+       0,
+       27
+      ],
+      "wired_to": "OUT_FLAG[1]",
+      "idle_mask": 0,
+      "on_mask": 32,
+      "off_mask": 0,
+      "expected_mask": 32,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "1be16d674d15abce2c1a119fe34beedc18b45d5d82620c9332e97cf802c974da"
+     },
+     {
+      "terminal": "IN_D[2]",
+      "source_cell": [
+       -1,
+       0,
+       29
+      ],
+      "attach_cell": [
+       0,
+       0,
+       29
+      ],
+      "wired_to": "OUT_FLAG[2]",
+      "idle_mask": 0,
+      "on_mask": 64,
+      "off_mask": 0,
+      "expected_mask": 64,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "f53aa1d32942d8103ccb1d07ab37df152f7d355840dd20775347957c7b0438b0"
+     },
+     {
+      "terminal": "IN_D[3]",
+      "source_cell": [
+       -1,
+       0,
+       31
+      ],
+      "attach_cell": [
+       0,
+       0,
+       31
+      ],
+      "wired_to": "OUT_FLAG[3]",
+      "idle_mask": 0,
+      "on_mask": 128,
+      "off_mask": 0,
+      "expected_mask": 128,
+      "sense_power": 6,
+      "repeaters": 3,
+      "latency_gt": 6,
+      "source_cells_correct": true,
+      "trace_sha256": "2b323e9be565633846489ac7f761a039831535adf7337e439b7120dcd0b35eca"
+     },
+     {
+      "terminal": "EN",
+      "source_cell": [
+       3,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       3,
+       0,
+       0
+      ],
+      "wired_to": "OUT_RESULT[0]",
+      "idle_mask": 0,
+      "on_mask": 1,
+      "off_mask": 0,
+      "expected_mask": 1,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "f0675a320c8edf4d6c11812873c87081301ff74555a82d9ea215e27d3e095647"
+     },
+     {
+      "terminal": "CLK",
+      "source_cell": [
+       5,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       5,
+       0,
+       0
+      ],
+      "wired_to": "OUT_RESULT[1]",
+      "idle_mask": 0,
+      "on_mask": 2,
+      "off_mask": 0,
+      "expected_mask": 2,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "18e31c3bd0b6970f8a3cf329918cf067aab6597691be8f136d40bcf020918897"
+     },
+     {
+      "terminal": "LOAD",
+      "source_cell": [
+       7,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       7,
+       0,
+       0
+      ],
+      "wired_to": "OUT_RESULT[2]",
+      "idle_mask": 0,
+      "on_mask": 4,
+      "off_mask": 0,
+      "expected_mask": 4,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "8b6cc0c9af0ad7508e36dbb849881ffc3eb3aab2016f6f8de9abeb1540158272"
+     },
+     {
+      "terminal": "START",
+      "source_cell": [
+       9,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       9,
+       0,
+       0
+      ],
+      "wired_to": "OUT_RESULT[3]",
+      "idle_mask": 0,
+      "on_mask": 8,
+      "off_mask": 0,
+      "expected_mask": 8,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "24ede61abf5d797e70e1bcbc4f619824a177402f8fe6d8799fb6aa364438bab8"
+     },
+     {
+      "terminal": "RESET",
+      "source_cell": [
+       11,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       11,
+       0,
+       0
+      ],
+      "wired_to": "OUT_FLAG[0]",
+      "idle_mask": 0,
+      "on_mask": 16,
+      "off_mask": 0,
+      "expected_mask": 16,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "99c3a3de0ac0c87e29f1ee26d7b0a5be1ad68ffd5f272629e49d1fa2cdc55971"
+     },
+     {
+      "terminal": "M0",
+      "source_cell": [
+       13,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       13,
+       0,
+       0
+      ],
+      "wired_to": "OUT_FLAG[1]",
+      "idle_mask": 0,
+      "on_mask": 32,
+      "off_mask": 0,
+      "expected_mask": 32,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "d8d2de670775d3344afedd75b3905e1643c57749e40fc6e4f97c15ec01591ca3"
+     },
+     {
+      "terminal": "M1",
+      "source_cell": [
+       15,
+       0,
+       -1
+      ],
+      "attach_cell": [
+       15,
+       0,
+       0
+      ],
+      "wired_to": "OUT_FLAG[2]",
+      "idle_mask": 0,
+      "on_mask": 64,
+      "off_mask": 0,
+      "expected_mask": 64,
+      "sense_power": 11,
+      "repeaters": 2,
+      "latency_gt": 4,
+      "source_cells_correct": true,
+      "trace_sha256": "dc2f1aebacb63cb37f90babd0b5d321b280aaef2e5cf9a87e40f8b197b5bb33f"
+     }
+    ],
+    "bank_bit_order": [
+     {
+      "bank": "A",
+      "value": 1,
+      "source_cells_on": [
+       "IN_A[0]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 2,
+      "source_cells_on": [
+       "IN_A[1]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 4,
+      "source_cells_on": [
+       "IN_A[2]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 8,
+      "source_cells_on": [
+       "IN_A[3]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 5,
+      "source_cells_on": [
+       "IN_A[0]",
+       "IN_A[2]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 10,
+      "source_cells_on": [
+       "IN_A[1]",
+       "IN_A[3]"
+      ]
+     },
+     {
+      "bank": "A",
+      "value": 15,
+      "source_cells_on": [
+       "IN_A[0]",
+       "IN_A[1]",
+       "IN_A[2]",
+       "IN_A[3]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 1,
+      "source_cells_on": [
+       "IN_B[0]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 2,
+      "source_cells_on": [
+       "IN_B[1]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 4,
+      "source_cells_on": [
+       "IN_B[2]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 8,
+      "source_cells_on": [
+       "IN_B[3]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 5,
+      "source_cells_on": [
+       "IN_B[0]",
+       "IN_B[2]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 10,
+      "source_cells_on": [
+       "IN_B[1]",
+       "IN_B[3]"
+      ]
+     },
+     {
+      "bank": "B",
+      "value": 15,
+      "source_cells_on": [
+       "IN_B[0]",
+       "IN_B[1]",
+       "IN_B[2]",
+       "IN_B[3]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 1,
+      "source_cells_on": [
+       "IN_C[0]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 2,
+      "source_cells_on": [
+       "IN_C[1]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 4,
+      "source_cells_on": [
+       "IN_C[2]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 8,
+      "source_cells_on": [
+       "IN_C[3]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 5,
+      "source_cells_on": [
+       "IN_C[0]",
+       "IN_C[2]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 10,
+      "source_cells_on": [
+       "IN_C[1]",
+       "IN_C[3]"
+      ]
+     },
+     {
+      "bank": "C",
+      "value": 15,
+      "source_cells_on": [
+       "IN_C[0]",
+       "IN_C[1]",
+       "IN_C[2]",
+       "IN_C[3]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 1,
+      "source_cells_on": [
+       "IN_D[0]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 2,
+      "source_cells_on": [
+       "IN_D[1]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 4,
+      "source_cells_on": [
+       "IN_D[2]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 8,
+      "source_cells_on": [
+       "IN_D[3]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 5,
+      "source_cells_on": [
+       "IN_D[0]",
+       "IN_D[2]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 10,
+      "source_cells_on": [
+       "IN_D[1]",
+       "IN_D[3]"
+      ]
+     },
+     {
+      "bank": "D",
+      "value": 15,
+      "source_cells_on": [
+       "IN_D[0]",
+       "IN_D[1]",
+       "IN_D[2]",
+       "IN_D[3]"
+      ]
+     }
+    ]
+   }
+  },
+  "C2_isolation": {
+   "id": "C2_isolation",
+   "title": "Channel isolation and the aggressor fixture",
+   "passed": true,
+   "summary": "each single input changes only its own source cell; a redstone block in every boundary cell changes no infrastructure and no source cell (sense cells react only through their attach cells)",
+   "fingerprint": "bcc5c81220e1f1ea9a6092a55f4af0f492908a84b1b5a800f90a7b1f09d2939f",
+   "error": null,
+   "data": {
+    "single_input": [
+     {
+      "terminal": "IN_A[0]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_A[1]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_A[2]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_A[3]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_B[0]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_B[1]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_B[2]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_B[3]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_C[0]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_C[1]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_C[2]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_C[3]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_D[0]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_D[1]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_D[2]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "IN_D[3]",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "west"
+      ]
+     },
+     {
+      "terminal": "EN",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "CLK",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "LOAD",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "START",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "RESET",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "M0",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     },
+     {
+      "terminal": "M1",
+      "sense_mask": 0,
+      "other_cells_unchanged": true,
+      "protected_boxes_changed": [
+       "north"
+      ]
+     }
+    ],
+    "aggressor_without_output_attach_cells": {
+     "boundary_cells": 3624,
+     "blocks_placed": 3624,
+     "sense_mask": 0,
+     "sense_power": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "source_cells_unchanged": true,
+     "protected_boxes_changed": []
+    },
+    "aggressor_all_boundary_cells": {
+     "sense_mask": 255,
+     "sense_power": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+     ],
+     "source_cells_unchanged": true,
+     "protected_boxes_changed": [
+      "east"
+     ]
+    },
+    "fill_reply": "Successfully filled 3624 block(s)",
+    "integrity_after": []
+   }
+  },
+  "C3_logic_levels": {
+   "id": "C3_logic_levels",
+   "title": "Signal strength decay and the logical-1 threshold",
+   "passed": true,
+   "summary": "dust loses 1 strength per block (15 next to a source, 0 from the 16th cell on); a sense cell is logical 1 exactly when its power is >= 1, the same level at which the display buffer switches",
+   "fingerprint": "07ef76a360b833941adf8ed203afc22124f2ce0858f4cab19c93aa95b8ad6123",
+   "error": null,
+   "data": {
+    "dust_run_from_source_cell": [
+     {
+      "length": 1,
+      "power_per_cell": [
+       15
+      ]
+     },
+     {
+      "length": 2,
+      "power_per_cell": [
+       15,
+       14
+      ]
+     },
+     {
+      "length": 3,
+      "power_per_cell": [
+       15,
+       14,
+       13
+      ]
+     },
+     {
+      "length": 4,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12
+      ]
+     },
+     {
+      "length": 5,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11
+      ]
+     },
+     {
+      "length": 6,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10
+      ]
+     },
+     {
+      "length": 7,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9
+      ]
+     },
+     {
+      "length": 8,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8
+      ]
+     },
+     {
+      "length": 9,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7
+      ]
+     },
+     {
+      "length": 10,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6
+      ]
+     },
+     {
+      "length": 11,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5
+      ]
+     },
+     {
+      "length": 12,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4
+      ]
+     },
+     {
+      "length": 13,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4,
+       3
+      ]
+     },
+     {
+      "length": 14,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4,
+       3,
+       2
+      ]
+     },
+     {
+      "length": 15,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     },
+     {
+      "length": 16,
+      "power_per_cell": [
+       15,
+       14,
+       13,
+       12,
+       11,
+       10,
+       9,
+       8,
+       7,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1,
+       0
+      ]
+     }
+    ],
+    "sense_cell": [
+     {
+      "dust_cells_between": 0,
+      "sense_power": 15,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 1,
+      "sense_power": 14,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 2,
+      "sense_power": 13,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 3,
+      "sense_power": 12,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 4,
+      "sense_power": 11,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 5,
+      "sense_power": 10,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 6,
+      "sense_power": 9,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 7,
+      "sense_power": 8,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 8,
+      "sense_power": 7,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 9,
+      "sense_power": 6,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 10,
+      "sense_power": 5,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 11,
+      "sense_power": 4,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 12,
+      "sense_power": 3,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 13,
+      "sense_power": 2,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 14,
+      "sense_power": 1,
+      "mask_bit": 1,
+      "display_buffer_powered": true,
+      "lamp_lit": true
+     },
+     {
+      "dust_cells_between": 15,
+      "sense_power": 0,
+      "mask_bit": 0,
+      "display_buffer_powered": false,
+      "lamp_lit": false
+     },
+     {
+      "dust_cells_between": 16,
+      "sense_power": 0,
+      "mask_bit": 0,
+      "display_buffer_powered": false,
+      "lamp_lit": false
+     }
+    ]
+   }
+  },
+  "C4_orientation": {
+   "id": "C4_orientation",
+   "title": "Which neighbour repeaters, comparators and torches read and drive",
+   "passed": true,
+   "summary": "repeater/comparator: `facing` is the input side, output leaves through the opposite side; wall torch: `facing` points away from its supporting block; a lit torch powers adjacent dust (a wall torch also the dust directly below it) and the solid block above it, never its own support",
+   "fingerprint": "ceda6ab55c5fc113e2fd67bb7f664d3ddcf71d63a3f308cacde6aba8961d71a3",
+   "error": null,
+   "data": {
+    "gates": [
+     {
+      "device": "repeater",
+      "facing": "north",
+      "source_on": "north",
+      "powered": true,
+      "driven_sides": [
+       "south"
+      ]
+     },
+     {
+      "device": "repeater",
+      "facing": "north",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "north",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "north",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "east",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "east",
+      "source_on": "east",
+      "powered": true,
+      "driven_sides": [
+       "west"
+      ]
+     },
+     {
+      "device": "repeater",
+      "facing": "east",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "east",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "south",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "south",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "south",
+      "source_on": "south",
+      "powered": true,
+      "driven_sides": [
+       "north"
+      ]
+     },
+     {
+      "device": "repeater",
+      "facing": "south",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "west",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "west",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "west",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "repeater",
+      "facing": "west",
+      "source_on": "west",
+      "powered": true,
+      "driven_sides": [
+       "east"
+      ]
+     },
+     {
+      "device": "comparator",
+      "facing": "north",
+      "source_on": "north",
+      "powered": true,
+      "driven_sides": [
+       "south"
+      ]
+     },
+     {
+      "device": "comparator",
+      "facing": "north",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "north",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "north",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "east",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "east",
+      "source_on": "east",
+      "powered": true,
+      "driven_sides": [
+       "west"
+      ]
+     },
+     {
+      "device": "comparator",
+      "facing": "east",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "east",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "south",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "south",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "south",
+      "source_on": "south",
+      "powered": true,
+      "driven_sides": [
+       "north"
+      ]
+     },
+     {
+      "device": "comparator",
+      "facing": "south",
+      "source_on": "west",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "west",
+      "source_on": "north",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "west",
+      "source_on": "east",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "west",
+      "source_on": "south",
+      "powered": false,
+      "driven_sides": []
+     },
+     {
+      "device": "comparator",
+      "facing": "west",
+      "source_on": "west",
+      "powered": true,
+      "driven_sides": [
+       "east"
+      ]
+     }
+    ],
+    "wall_torch_support": [
+     {
+      "facing": "north",
+      "block_removed_on": "north",
+      "torch_survives": true
+     },
+     {
+      "facing": "north",
+      "block_removed_on": "east",
+      "torch_survives": true
+     },
+     {
+      "facing": "north",
+      "block_removed_on": "south",
+      "torch_survives": false
+     },
+     {
+      "facing": "north",
+      "block_removed_on": "west",
+      "torch_survives": true
+     },
+     {
+      "facing": "east",
+      "block_removed_on": "north",
+      "torch_survives": true
+     },
+     {
+      "facing": "east",
+      "block_removed_on": "east",
+      "torch_survives": true
+     },
+     {
+      "facing": "east",
+      "block_removed_on": "south",
+      "torch_survives": true
+     },
+     {
+      "facing": "east",
+      "block_removed_on": "west",
+      "torch_survives": false
+     },
+     {
+      "facing": "south",
+      "block_removed_on": "north",
+      "torch_survives": false
+     },
+     {
+      "facing": "south",
+      "block_removed_on": "east",
+      "torch_survives": true
+     },
+     {
+      "facing": "south",
+      "block_removed_on": "south",
+      "torch_survives": true
+     },
+     {
+      "facing": "south",
+      "block_removed_on": "west",
+      "torch_survives": true
+     },
+     {
+      "facing": "west",
+      "block_removed_on": "north",
+      "torch_survives": true
+     },
+     {
+      "facing": "west",
+      "block_removed_on": "east",
+      "torch_survives": false
+     },
+     {
+      "facing": "west",
+      "block_removed_on": "south",
+      "torch_survives": true
+     },
+     {
+      "facing": "west",
+      "block_removed_on": "west",
+      "torch_survives": true
+     }
+    ],
+    "torch_outputs": {
+     "wall_torch": {
+      "lit": true,
+      "lateral_dust_power": {
+       "east": 15,
+       "north": 15,
+       "south": 15
+      },
+      "dust_directly_below_power": 15,
+      "dust_on_attachment_block_power": 0
+     },
+     "wall_torch_with_block_above": {
+      "lit": true,
+      "lateral_dust_power": {
+       "east": 15,
+       "north": 15,
+       "south": 15
+      },
+      "dust_directly_below_power": 15,
+      "dust_on_block_above_power": 15
+     },
+     "standing_torch": {
+      "lit": true,
+      "lateral_dust_power": {
+       "east": 15,
+       "north": 15,
+       "south": 15,
+       "west": 15
+      }
+     },
+     "standing_torch_with_block_above": {
+      "lit": true,
+      "lateral_dust_power": {
+       "east": 15,
+       "north": 15,
+       "south": 15,
+       "west": 15
+      },
+      "dust_on_block_above_power": 15
+     }
+    }
+   }
+  },
+  "C5_delays": {
+   "id": "C5_delays",
+   "title": "Component delays under the sampling convention",
+   "passed": true,
+   "summary": "dust 0 GT, repeater 2 x delay GT, torch 2 GT, comparator 2 GT, and delays add up along a relay; a repeater stretches a short pulse to 2 x delay GT; a locked repeater holds its state; a torch burns out on its 8th turn-off within 60 GT and relights 160 GT later; comparator compare/subtract use the stronger of the two side inputs",
+   "fingerprint": "341f08711e330cd462d68c8c7ef7519a975202ad50b6df3689bf3e3a28e88b48",
+   "error": null,
+   "data": {
+    "parity_shift": 0,
+    "direct": [
+     {
+      "component": "dust",
+      "expected_gt": 0,
+      "on_latency_gt": 0,
+      "off_latency_gt": 0,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        1
+       ],
+       [
+        26,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "repeater_delay_1",
+      "expected_gt": 2,
+      "on_latency_gt": 2,
+      "off_latency_gt": 2,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        1
+       ],
+       [
+        28,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "repeater_delay_2",
+      "expected_gt": 4,
+      "on_latency_gt": 4,
+      "off_latency_gt": 4,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        1
+       ],
+       [
+        30,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "repeater_delay_3",
+      "expected_gt": 6,
+      "on_latency_gt": 6,
+      "off_latency_gt": 6,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ],
+       [
+        32,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "repeater_delay_4",
+      "expected_gt": 8,
+      "on_latency_gt": 8,
+      "off_latency_gt": 8,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        14,
+        1
+       ],
+       [
+        34,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "comparator",
+      "expected_gt": 2,
+      "on_latency_gt": 2,
+      "off_latency_gt": 2,
+      "inverting": false,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        1
+       ],
+       [
+        28,
+        0
+       ]
+      ]
+     },
+     {
+      "component": "torch_inverter",
+      "expected_gt": 2,
+      "on_latency_gt": 2,
+      "off_latency_gt": 2,
+      "inverting": true,
+      "events": [
+       [
+        0,
+        1
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        28,
+        1
+       ]
+      ]
+     }
+    ],
+    "terminal_to_terminal_relay": [
+     {
+      "repeaters": 2,
+      "last_repeater_delay": 1,
+      "expected_gt": 4,
+      "on_latency_gt": 4,
+      "off_latency_gt": 4,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        1
+       ],
+       [
+        40,
+        0
+       ]
+      ]
+     },
+     {
+      "repeaters": 2,
+      "last_repeater_delay": 2,
+      "expected_gt": 6,
+      "on_latency_gt": 6,
+      "off_latency_gt": 6,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ],
+       [
+        42,
+        0
+       ]
+      ]
+     },
+     {
+      "repeaters": 2,
+      "last_repeater_delay": 3,
+      "expected_gt": 8,
+      "on_latency_gt": 8,
+      "off_latency_gt": 8,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        14,
+        1
+       ],
+       [
+        44,
+        0
+       ]
+      ]
+     },
+     {
+      "repeaters": 2,
+      "last_repeater_delay": 4,
+      "expected_gt": 10,
+      "on_latency_gt": 10,
+      "off_latency_gt": 10,
+      "events": [
+       [
+        0,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        46,
+        0
+       ]
+      ]
+     }
+    ],
+    "repeater_pulse_stretching": [
+     {
+      "delay": 1,
+      "input_width_gt": 2,
+      "output_width_gt": 2
+     },
+     {
+      "delay": 1,
+      "input_width_gt": 4,
+      "output_width_gt": 4
+     },
+     {
+      "delay": 1,
+      "input_width_gt": 6,
+      "output_width_gt": 6
+     },
+     {
+      "delay": 1,
+      "input_width_gt": 8,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 1,
+      "input_width_gt": 10,
+      "output_width_gt": 10
+     },
+     {
+      "delay": 2,
+      "input_width_gt": 2,
+      "output_width_gt": 4
+     },
+     {
+      "delay": 2,
+      "input_width_gt": 4,
+      "output_width_gt": 4
+     },
+     {
+      "delay": 2,
+      "input_width_gt": 6,
+      "output_width_gt": 6
+     },
+     {
+      "delay": 2,
+      "input_width_gt": 8,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 2,
+      "input_width_gt": 10,
+      "output_width_gt": 10
+     },
+     {
+      "delay": 3,
+      "input_width_gt": 2,
+      "output_width_gt": 6
+     },
+     {
+      "delay": 3,
+      "input_width_gt": 4,
+      "output_width_gt": 6
+     },
+     {
+      "delay": 3,
+      "input_width_gt": 6,
+      "output_width_gt": 6
+     },
+     {
+      "delay": 3,
+      "input_width_gt": 8,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 3,
+      "input_width_gt": 10,
+      "output_width_gt": 10
+     },
+     {
+      "delay": 4,
+      "input_width_gt": 2,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 4,
+      "input_width_gt": 4,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 4,
+      "input_width_gt": 6,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 4,
+      "input_width_gt": 8,
+      "output_width_gt": 8
+     },
+     {
+      "delay": 4,
+      "input_width_gt": 10,
+      "output_width_gt": 10
+     }
+    ],
+    "repeater_locking": [
+     {
+      "step": "data on",
+      "output_power": 14,
+      "locked": false,
+      "powered": true
+     },
+     {
+      "step": "lock on",
+      "output_power": 14,
+      "locked": true,
+      "powered": true
+     },
+     {
+      "step": "data off while locked",
+      "output_power": 14,
+      "locked": true,
+      "powered": true
+     },
+     {
+      "step": "lock off",
+      "output_power": 0,
+      "locked": false,
+      "powered": false
+     },
+     {
+      "step": "lock on while output is off",
+      "output_power": 0,
+      "locked": true,
+      "powered": false
+     },
+     {
+      "step": "data on while locked",
+      "output_power": 0,
+      "locked": true,
+      "powered": false
+     },
+     {
+      "step": "lock off again",
+      "output_power": 14,
+      "locked": false,
+      "powered": true
+     }
+    ],
+    "torch_burn_out": {
+     "input": "2 GT on / 2 GT off, 20 cycles",
+     "torch_turn_offs_until_burn_out": 8,
+     "burn_out_sample": 34,
+     "relight_sample": 194,
+     "dark_gt": 160,
+     "events": [
+      [
+       0,
+       1
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       16,
+       1
+      ],
+      [
+       18,
+       0
+      ],
+      [
+       20,
+       1
+      ],
+      [
+       22,
+       0
+      ],
+      [
+       24,
+       1
+      ],
+      [
+       26,
+       0
+      ],
+      [
+       28,
+       1
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       32,
+       1
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       194,
+       1
+      ]
+     ]
+    },
+    "comparator": [
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 0,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 1,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 2,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 0,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 0,
+      "output": 1
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 1,
+      "output": 1
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 2,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 1,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 0,
+      "output": 2
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 1,
+      "output": 2
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 2,
+      "output": 2
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 2,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 0,
+      "output": 7
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 1,
+      "output": 7
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 2,
+      "output": 7
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 7,
+      "output": 7
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 7,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 0,
+      "output": 8
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 1,
+      "output": 8
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 2,
+      "output": 8
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 7,
+      "output": 8
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 8,
+      "output": 8
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 0,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 1,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 2,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 7,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 8,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 14,
+      "output": 14
+     },
+     {
+      "mode": "compare",
+      "rear": 14,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 0,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 1,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 2,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 7,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 8,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 14,
+      "output": 15
+     },
+     {
+      "mode": "compare",
+      "rear": 15,
+      "side": 15,
+      "output": 15
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 0,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 1,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 2,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 0,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 0,
+      "output": 1
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 1,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 2,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 1,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 0,
+      "output": 2
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 1,
+      "output": 1
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 2,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 2,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 0,
+      "output": 7
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 1,
+      "output": 6
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 2,
+      "output": 5
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 7,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 7,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 0,
+      "output": 8
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 1,
+      "output": 7
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 2,
+      "output": 6
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 7,
+      "output": 1
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 8,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 8,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 0,
+      "output": 14
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 1,
+      "output": 13
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 2,
+      "output": 12
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 7,
+      "output": 7
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 8,
+      "output": 6
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 14,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 14,
+      "side": 15,
+      "output": 0
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 0,
+      "output": 15
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 1,
+      "output": 14
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 2,
+      "output": 13
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 7,
+      "output": 8
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 8,
+      "output": 7
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 14,
+      "output": 1
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side": 15,
+      "output": 0
+     }
+    ],
+    "comparator_two_side_inputs": [
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side_north": 2,
+      "side_south": 9,
+      "output": 0
+     },
+     {
+      "mode": "compare",
+      "rear": 8,
+      "side_north": 7,
+      "side_south": 2,
+      "output": 8
+     },
+     {
+      "mode": "subtract",
+      "rear": 15,
+      "side_north": 3,
+      "side_south": 5,
+      "output": 10
+     },
+     {
+      "mode": "subtract",
+      "rear": 9,
+      "side_north": 7,
+      "side_south": 3,
+      "output": 2
+     }
+    ]
+   }
+  },
+  "C6_dust_shape": {
+   "id": "C6_dust_shape",
+   "title": "Dot versus cross, and what an isolated wire powers",
+   "passed": true,
+   "summary": "an isolated wire placed without side properties is a dot: it powers the block below it and nothing beside it; declared with all four sides = side it is a cross, powers the blocks beside it too, and both shapes survive neighbour updates; wires next to each other connect by themselves",
+   "fingerprint": "2356c858f061b366d0733aaee0b69cc847abcd4c81f5515d719bc56599c2d7e3",
+   "error": null,
+   "data": {
+    "isolated_wire_placed_without_properties": {
+     "is_dot": true,
+     "is_cross": false
+    },
+    "powered_dot": {
+     "shape_dot": true,
+     "shape_cross": false,
+     "wire_power": 15,
+     "powers_block_below": true,
+     "powers_block_beside": false,
+     "shape_dot_after_neighbour_update": true,
+     "shape_cross_after_neighbour_update": false
+    },
+    "powered_cross": {
+     "shape_dot": false,
+     "shape_cross": true,
+     "wire_power": 15,
+     "powers_block_below": true,
+     "powers_block_beside": true,
+     "shape_dot_after_neighbour_update": false,
+     "shape_cross_after_neighbour_update": true
+    },
+    "isolated_wire_with_partial_sides": [
+     {
+      "declared": "east=side,west=side",
+      "state_after_updates": [
+       "north=side,south=side,east=side,west=side"
+      ]
+     },
+     {
+      "declared": "east=side",
+      "state_after_updates": [
+       "north=side,south=side,east=side,west=side"
+      ]
+     },
+     {
+      "declared": "north=side,east=side",
+      "state_after_updates": [
+       "north=side,south=side,east=side,west=side"
+      ]
+     }
+    ],
+    "two_adjacent_wires_form_a_line": true
+   }
+  },
+  "C7_display_latency": {
+   "id": "C7_display_latency",
+   "title": "Display lamps lag the sense cells and enter no score",
+   "passed": true,
+   "summary": "a display lamp turns on 2 GT after its sense cell (the 2 GT buffer repeater, lamp itself 0 GT) and off 6 GT after it (2 GT buffer + the lamp's own 4 GT); outputs are measured at the sense cells, never at lamps",
+   "fingerprint": "f1cf5cc165463bbeeee92ef39c7012a10a6dc82cf3b78fff26f4308567f31bc8",
+   "error": null,
+   "data": {
+    "sense_on_sample": 5,
+    "sense_off_sample": 25,
+    "lamp_on_sample": 7,
+    "lamp_off_sample": 31,
+    "lamp_on_delay_gt": 2,
+    "lamp_off_delay_gt": 6,
+    "buffer_repeater_gt": 2
+   }
+  },
+  "C8_tick_recorder": {
+   "id": "C8_tick_recorder",
+   "title": "The tick recorder captures short pulses with both edges",
+   "passed": true,
+   "summary": "a 2 GT and a 4 GT pulse are recorded with both edges on the expected ticks; full-sample and change-event modes give identical traces; multi-page traces read back completely",
+   "fingerprint": "dc4308abe9b8b9d1c96dcad3a28659ffd139a92fad5a3039114b8fb3c4a30c7c",
+   "error": null,
+   "data": {
+    "pulses": [
+     {
+      "pulse_gt": 2,
+      "samples": 16,
+      "full_mode_events": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        7,
+        0
+       ]
+      ],
+      "change_mode_events": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        7,
+        0
+       ]
+      ],
+      "modes_identical": true
+     },
+     {
+      "pulse_gt": 4,
+      "samples": 18,
+      "full_mode_events": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        0
+       ]
+      ],
+      "change_mode_events": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        0
+       ]
+      ],
+      "modes_identical": true
+     }
+    ],
+    "paging": {
+     "full_mode_samples": 708,
+     "full_mode_events": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       703,
+       0
+      ]
+     ],
+     "full_mode_analog_high": 14,
+     "change_mode_samples": 600,
+     "change_mode_event_count": 600
+    }
+   }
+  },
+  "C10_support_rules": {
+   "id": "C10_support_rules",
+   "title": "Support requirements of the components",
+   "passed": true,
+   "summary": "wire, torches, repeaters and comparators need a full block under them (wall torch: behind it); the floor, smooth_stone, white_concrete, glass and redstone_block all qualify; the game removes an unsupported component on the first block update from its support side, and the importer reports such a design as E_IMPORT_MISMATCH",
+   "fingerprint": "b898ef60289db7edbbcefab2345310a710c131173288df511421051f869842d9",
+   "error": null,
+   "data": {
+    "unsupported": [
+     {
+      "block": "minecraft:redstone_wire",
+      "support_side": "down",
+      "present_right_after_setblock": false,
+      "present_after_4_gt": false,
+      "present_after_update_from_support_side": false
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support_side": "down",
+      "present_right_after_setblock": true,
+      "present_after_4_gt": true,
+      "present_after_update_from_support_side": false
+     },
+     {
+      "block": "minecraft:redstone_wall_torch[facing=east]",
+      "support_side": "west",
+      "present_right_after_setblock": true,
+      "present_after_4_gt": true,
+      "present_after_update_from_support_side": false
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support_side": "down",
+      "present_right_after_setblock": true,
+      "present_after_4_gt": true,
+      "present_after_update_from_support_side": false
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support_side": "down",
+      "present_right_after_setblock": true,
+      "present_after_4_gt": true,
+      "present_after_update_from_support_side": false
+     }
+    ],
+    "supported": [
+     {
+      "block": "minecraft:redstone_wire",
+      "support": "floor",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wire",
+      "support": "minecraft:smooth_stone",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wire",
+      "support": "minecraft:white_concrete",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wire",
+      "support": "minecraft:glass",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wire",
+      "support": "minecraft:redstone_block",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support": "floor",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support": "minecraft:smooth_stone",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support": "minecraft:white_concrete",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support": "minecraft:glass",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_torch",
+      "support": "minecraft:redstone_block",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wall_torch[facing=east]",
+      "support": "minecraft:smooth_stone",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wall_torch[facing=east]",
+      "support": "minecraft:white_concrete",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wall_torch[facing=east]",
+      "support": "minecraft:glass",
+      "stays": true
+     },
+     {
+      "block": "minecraft:redstone_wall_torch[facing=east]",
+      "support": "minecraft:redstone_block",
+      "stays": true
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support": "floor",
+      "stays": true
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support": "minecraft:smooth_stone",
+      "stays": true
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support": "minecraft:white_concrete",
+      "stays": true
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support": "minecraft:glass",
+      "stays": true
+     },
+     {
+      "block": "minecraft:repeater[facing=west]",
+      "support": "minecraft:redstone_block",
+      "stays": true
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support": "floor",
+      "stays": true
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support": "minecraft:smooth_stone",
+      "stays": true
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support": "minecraft:white_concrete",
+      "stays": true
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support": "minecraft:glass",
+      "stays": true
+     },
+     {
+      "block": "minecraft:comparator[facing=west]",
+      "support": "minecraft:redstone_block",
+      "stays": true
+     }
+    ],
+    "importer_audit": {
+     "ok": false,
+     "code": "E_IMPORT_MISMATCH",
+     "kind": "unsupported_component"
+    }
+   }
+  },
+  "C11_wakeup": {
+   "id": "C11_wakeup",
+   "title": "Command-placed gates need one block update; the glass tap is side-effect free",
+   "passed": true,
+   "summary": "a repeater or comparator placed by command next to an active source stays off until it receives a block update; setting and removing a glass block in an adjacent empty cell delivers that update and changes no power level, shape or state elsewhere",
+   "fingerprint": "048f89bbbed9ae06bdc2626b0a64440b04a2cf9a9150723fe6d67cd67ad80c18",
+   "error": null,
+   "data": {
+    "gates": [
+     {
+      "device": "repeater",
+      "output_when_placed_last_without_update": 0,
+      "output_after_one_block_update": 15,
+      "output_after_import": 15,
+      "import_wakeups": [
+       {
+        "gate": [
+         11,
+         0,
+         10
+        ],
+        "via": "up"
+       }
+      ]
+     },
+     {
+      "device": "comparator",
+      "output_when_placed_last_without_update": 0,
+      "output_after_one_block_update": 15,
+      "output_after_import": 15,
+      "import_wakeups": [
+       {
+        "gate": [
+         11,
+         0,
+         10
+        ],
+        "via": "up"
+       }
+      ]
+     }
+    ],
+    "tap_transparent": true,
+    "observed_before": [
+     [
+      0,
+      true,
+      false
+     ],
+     [
+      0,
+      false,
+      true
+     ],
+     [
+      15,
+      false,
+      false
+     ],
+     [
+      14,
+      false,
+      false
+     ],
+     [
+      13,
+      false,
+      false
+     ],
+     [
+      0,
+      false,
+      false
+     ],
+     [
+      0,
+      false,
+      false
+     ],
+     false,
+     false
+    ],
+    "observed_after": [
+     [
+      0,
+      true,
+      false
+     ],
+     [
+      0,
+      false,
+      true
+     ],
+     [
+      15,
+      false,
+      false
+     ],
+     [
+      14,
+      false,
+      false
+     ],
+     [
+      13,
+      false,
+      false
+     ],
+     [
+      0,
+      false,
+      false
+     ],
+     [
+      0,
+      false,
+      false
+     ],
+     false,
+     false
+    ]
+   }
+  },
+  "C12_clean_start": {
+   "id": "C12_clean_start",
+   "title": "A-then-B contamination test of the clean start",
+   "passed": true,
+   "summary": "after a circuit that burns out a torch and leaves delayed repeaters, the clean start (air fill plus 200 GT flush) gives the following circuit exactly the trace it has on its own; with a 10 GT flush the trace differs (a stale scheduled tick at the same position suppresses the new block's first update)",
+   "fingerprint": "476a1e7c588f7c92ae62074951d48d3f3e4437e68835d417c165b3868125acec",
+   "error": null,
+   "data": {
+    "b_alone_events": [
+     [
+      0,
+      1
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      28,
+      1
+     ]
+    ],
+    "b_after_a_events": [
+     [
+      0,
+      1
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      28,
+      1
+     ]
+    ],
+    "identical": true,
+    "clear_flush_gt": 200,
+    "b_after_a_with_10_gt_flush_events": [
+     [
+      0,
+      1
+     ]
+    ],
+    "short_flush_contaminates": true
+   }
+  },
+  "C13_free_running_clock": {
+   "id": "C13_free_running_clock",
+   "title": "Redstone keeps ticking in the force-loaded station with zero players",
+   "passed": true,
+   "summary": "with no player online and the game unfrozen for 3 s, game time advanced 60 ticks and a free-running 12 GT clock produced 10 output transitions",
+   "fingerprint": "9c51be9015b8390d73219d5d9d8ab75409887c2e2cf0d353f0a85878a3b99c0a",
+   "error": null,
+   "data": {
+    "players_online": "There are 0 of a max of 4 players online: ",
+    "wall_seconds": 3.0,
+    "game_ticks_elapsed": 60,
+    "samples": 60,
+    "output_transitions": 10,
+    "period_gt": [
+     12
+    ]
+   }
+  },
+  "C14_rcon_limits": {
+   "id": "C14_rcon_limits",
+   "title": "RCON request limit and fragmented responses",
+   "passed": true,
+   "summary": "a 1446-byte request is accepted, a longer one is refused by the client before sending, and a 12068-byte response is reassembled from its 4096-byte fragments",
+   "fingerprint": "0d3a64f9ca0538639b58e776d72ece46c45362c4b51b1205f5a914fd4af51a1b",
+   "error": null,
+   "data": {
+    "max_request_bytes": 1446,
+    "max_request_accepted": true,
+    "oversize_refused_client_side": true,
+    "fragmented_response_bytes": 12068,
+    "fragmented_response_complete": true
+   }
+  },
+  "C15_exact_stepping": {
+   "id": "C15_exact_stepping",
+   "title": "`tick step N` executes exactly N game ticks",
+   "passed": true,
+   "summary": "for N = 1, 2, 3, 7, 50, 333 and 1000 the game time and the datapack's own tick counter both advance by exactly N and the game is frozen afterwards; while frozen, time does not advance by itself. `tick sprint 5` while frozen advanced 6 ticks, so sprint is not used",
+   "fingerprint": "a13c30e890f1c9a5bf62b60e5ca7a510600797d31b323219a02f3d31c9930390",
+   "error": null,
+   "data": {
+    "steps": [
+     {
+      "requested": 1,
+      "gametime_advance": 1,
+      "datapack_counter_advance": 1,
+      "frozen_after": true
+     },
+     {
+      "requested": 2,
+      "gametime_advance": 2,
+      "datapack_counter_advance": 2,
+      "frozen_after": true
+     },
+     {
+      "requested": 3,
+      "gametime_advance": 3,
+      "datapack_counter_advance": 3,
+      "frozen_after": true
+     },
+     {
+      "requested": 7,
+      "gametime_advance": 7,
+      "datapack_counter_advance": 7,
+      "frozen_after": true
+     },
+     {
+      "requested": 50,
+      "gametime_advance": 50,
+      "datapack_counter_advance": 50,
+      "frozen_after": true
+     },
+     {
+      "requested": 333,
+      "gametime_advance": 333,
+      "datapack_counter_advance": 333,
+      "frozen_after": true
+     },
+     {
+      "requested": 1000,
+      "gametime_advance": 1000,
+      "datapack_counter_advance": 1000,
+      "frozen_after": true
+     }
+    ],
+    "frozen_time_stands_still": true,
+    "tick_sprint_while_frozen": {
+     "requested": 5,
+     "gametime_advance": 6,
+     "datapack_counter_advance": 6,
+     "frozen_after": true
+    }
+   }
+  },
+  "C16_display": {
+   "id": "C16_display",
+   "title": "ACTUAL follows the sense cells; EXPECTED never changes ACTUAL",
+   "passed": true,
+   "summary": "driving a sense cell changes the ACTUAL line; changing only the expected answer leaves ACTUAL untouched; the input lines show the holders",
+   "fingerprint": "456c2581cf6e0c1fb881f6c6d7dd77114197f10bfd3b2eb70f2b424eff677c03",
+   "error": null,
+   "data": {
+    "actual_idle": "Text Display has the following entity data: {color: \"green\", text: \"ACTUAL  result=0  flags F3..F0=0000\"}",
+    "actual_with_d0_driven": "Text Display has the following entity data: {color: \"green\", text: \"ACTUAL  result=1  flags F3..F0=0000\"}",
+    "actual_after_expected_changed": "Text Display has the following entity data: {color: \"green\", text: \"ACTUAL  result=1  flags F3..F0=0000\"}",
+    "expected_first": "Text Display has the following entity data: {color: \"gold\", text: \"EXPECTED  result=0\"}",
+    "expected_second": "Text Display has the following entity data: {color: \"gold\", text: \"EXPECTED  result=7\"}",
+    "input_line": "Text Display has the following entity data: {color: \"aqua\", text: \"INPUT  A=9  B=3  C=0  D=0\"}",
+    "control_line": "Text Display has the following entity data: {color: \"aqua\", text: \"EN=1 CLK=0 LOAD=0 START=0 RESET=0 M0=0 M1=0\"}"
+   }
+  },
+  "C17_source_cell": {
+   "id": "C17_source_cell",
+   "title": "What an input source cell powers and what drives a sense cell",
+   "passed": true,
+   "summary": "an input that is 1 (redstone block) gives strength 15 to wire in its attach cell and switches a repeater or comparator there that faces it; it does not power a solid block placed in the attach cell, and it does not reach a wire that is only diagonally adjacent; a sense cell is driven with strength 15 by a repeater or comparator output pointing at it, by a lit torch in its attach cell, and by a solid block there that a repeater powers",
+   "fingerprint": "0c9f44cbe5d6edf52602c3638a43c5ba8df7897ab8e14de8e1ab1d7be60d2e3f",
+   "error": null,
+   "data": {
+    "wire_in_attach_cell": {
+     "probe_cell": [
+      0,
+      0,
+      1
+     ],
+     "power_input_0": 0,
+     "power_input_1": 15
+    },
+    "repeater_in_attach_cell": {
+     "probe_cell": [
+      1,
+      0,
+      1
+     ],
+     "power_input_0": 0,
+     "power_input_1": 15
+    },
+    "comparator_in_attach_cell": {
+     "probe_cell": [
+      1,
+      0,
+      1
+     ],
+     "power_input_0": 0,
+     "power_input_1": 15
+    },
+    "solid_block_in_attach_cell_with_torch": {
+     "probe_cell": [
+      2,
+      0,
+      1
+     ],
+     "power_input_0": 15,
+     "power_input_1": 15
+    },
+    "wire_diagonally_above_attach_cell": {
+     "probe_cell": [
+      0,
+      1,
+      1
+     ],
+     "power_input_0": 0,
+     "power_input_1": 0
+    },
+    "sense_cell_power_when_driven_by": {
+     "repeater_output_pointing_at_the_sense_cell": 15,
+     "comparator_output_pointing_at_the_sense_cell": 15,
+     "lit_torch_in_attach_cell": 15,
+     "unlit_torch_in_attach_cell": 0,
+     "solid_block_in_attach_cell_powered_by_a_repeater": 15
+    }
+   }
+  },
+  "C18_block_powering": {
+   "id": "C18_block_powering",
+   "title": "Weak and strong powering of solid blocks",
+   "passed": true,
+   "summary": "a solid block powered by wire (pointing into it or lying on it) switches off a torch attached to it and feeds a repeater that reads it, but does not power other wire; a solid block powered by a repeater output powers every adjacent wire with strength 15; a repeater pointing into a comparator's side is a side input of strength 15",
+   "fingerprint": "1f6ffb2b1759623db93d3a53ca7e804e109263649e3e8a515e4123a3e095e918",
+   "error": null,
+   "data": {
+    "weakly_powered_idle": {
+     "wire_beyond": 0,
+     "wire_at_torch": 15,
+     "wire_after_repeater": 0
+    },
+    "weakly_powered": {
+     "wire_beyond": 0,
+     "wire_at_torch": 0,
+     "wire_after_repeater": 15
+    },
+    "strongly_powered": {
+     "wire_east": 15,
+     "wire_north": 15,
+     "wire_on_top": 15
+    },
+    "wire_on_top_of_block": {
+     "torch_output_without_power": 15,
+     "torch_output_with_powered_wire_on_top": 0
+    },
+    "comparator_side_from_repeater": {
+     "subtract_rear_15_side_0": 15,
+     "subtract_rear_15_side_repeater_15": 0
+    }
+   }
+  },
+  "C19_wire_steps": {
+   "id": "C19_wire_steps",
+   "title": "Wire connections between levels",
+   "passed": true,
+   "summary": "wire connects to wire one level higher on an adjacent block and loses 1 strength per step; a solid block directly above the lower wire cuts the connection, glass there does not; if the higher wire rests on glass the signal passes upward but not downward",
+   "fingerprint": "c0379f52480460b0a2ff2b8c6afa88e360923f41557f73b8efc308fbace2050d",
+   "error": null,
+   "data": {
+    "power_of_far_wire": {
+     "up_onto_solid_block": 14,
+     "up_onto_glass": 14,
+     "up_with_solid_block_above_lower_wire": 0,
+     "up_with_glass_above_lower_wire": 14,
+     "down_from_solid_block": 14,
+     "down_from_glass": 0
+    },
+    "source_strength": 15
+   }
+  },
+  "C20_card_details": {
+   "id": "C20_card_details",
+   "title": "Details stated on the rules card",
+   "passed": true,
+   "summary": "a wire powers the block at the end of its run and no block beside a straight run or a corner; it connects to a redstone block, a torch, a comparator and the front or back of a repeater, not to a repeater's side or a solid block; glass is never powered; a comparator reads a block that wire points at; a block with a lit torch below it powers wire beside it; a torch attached to a redstone block is off; a redstone block and another comparator's output count as comparator side inputs; a comparator locks a repeater; a comparator pointing at an output terminal passes on its own strength, and a wire one level higher on a block in the attach cell connects down to the terminal",
+   "fingerprint": "3fd4627c3e7822cb23a9690c267390af48d648ef8f3a8e7b180684a32a39d88a",
+   "error": null,
+   "data": {
+    "straight_run": {
+     "block_at_the_end": 15,
+     "block_beside_the_middle": 0,
+     "block_beside_the_last_wire": 0
+    },
+    "corner": {
+     "block_east_of_the_corner": 0,
+     "block_north_of_the_corner": 0,
+     "block_at_the_end": 15
+    },
+    "wire_connects_to": {
+     "redstone_block": true,
+     "torch": true,
+     "comparator_side": true,
+     "repeater_back": true,
+     "repeater_front": true,
+     "repeater_side": false,
+     "solid_block": false
+    },
+    "glass": {
+     "repeater_reading_glass": 0,
+     "wire_behind_glass": 0
+    },
+    "block_powered_by_wire": {
+     "comparator_reading_the_block": 14
+    },
+    "torch_below_a_block": {
+     "wire_beside_the_block": 15
+    },
+    "torch_on_a_redstone_block": {
+     "standing_torch_lit": false,
+     "wire_beside_standing_torch": 0,
+     "wall_torch_lit": false,
+     "wire_beside_wall_torch": 0
+    },
+    "comparator_side_redstone_block": {
+     "rear_15_side_empty": 15,
+     "rear_15_side_redstone_block": 0
+    },
+    "comparator_side_comparator": {
+     "rear_15_side_12": 3
+    },
+    "repeater_locked_by_comparator": {
+     "output_after_input_fell": 15,
+     "locked_state": true,
+     "output_after_release": 0
+    },
+    "output_terminal": {
+     "comparator_with_rear_12": 12,
+     "wire_one_level_higher_with_15": 14
+    }
+   }
+  },
+  "C9_determinism": {
+   "id": "C9_determinism",
+   "title": "Byte-identical results across clean starts, tick parity and tick rate",
+   "passed": true,
+   "summary": "14 fixtures repeated 5 times from a clean start give identical data; applying inputs at odd or even game time changes no trace; 3 fixtures repeated at 20 ticks per second match the accelerated run",
+   "fingerprint": "77ec3b11dfbcb36b5c89bd0db95d675204cae2fe84d644f6736ef4be2f5ab71e",
+   "error": null,
+   "data": {
+    "repetitions": {
+     "C1_loopback": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "b078078252e0a6e825c0a787fbe5f0135c18a62d1c2ab76ceb79be663b09cfdc"
+     },
+     "C3_logic_levels": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "07ef76a360b833941adf8ed203afc22124f2ce0858f4cab19c93aa95b8ad6123"
+     },
+     "C4_orientation": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "ceda6ab55c5fc113e2fd67bb7f664d3ddcf71d63a3f308cacde6aba8961d71a3"
+     },
+     "C5_delays": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "341f08711e330cd462d68c8c7ef7519a975202ad50b6df3689bf3e3a28e88b48"
+     },
+     "C6_dust_shape": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "2356c858f061b366d0733aaee0b69cc847abcd4c81f5515d719bc56599c2d7e3"
+     },
+     "C7_display_latency": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "f1cf5cc165463bbeeee92ef39c7012a10a6dc82cf3b78fff26f4308567f31bc8"
+     },
+     "C8_tick_recorder": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "dc4308abe9b8b9d1c96dcad3a28659ffd139a92fad5a3039114b8fb3c4a30c7c"
+     },
+     "C10_support_rules": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "b898ef60289db7edbbcefab2345310a710c131173288df511421051f869842d9"
+     },
+     "C11_wakeup": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "048f89bbbed9ae06bdc2626b0a64440b04a2cf9a9150723fe6d67cd67ad80c18"
+     },
+     "C12_clean_start": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "476a1e7c588f7c92ae62074951d48d3f3e4437e68835d417c165b3868125acec"
+     },
+     "C17_source_cell": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "0c9f44cbe5d6edf52602c3638a43c5ba8df7897ab8e14de8e1ab1d7be60d2e3f"
+     },
+     "C18_block_powering": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "1f6ffb2b1759623db93d3a53ca7e804e109263649e3e8a515e4123a3e095e918"
+     },
+     "C19_wire_steps": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "c0379f52480460b0a2ff2b8c6afa88e360923f41557f73b8efc308fbace2050d"
+     },
+     "C20_card_details": {
+      "repetitions": 5,
+      "identical": true,
+      "fingerprint": "3fd4627c3e7822cb23a9690c267390af48d648ef8f3a8e7b180684a32a39d88a"
+     }
+    },
+    "tick_parity": {
+     "compared": [
+      "direct",
+      "terminal_to_terminal_relay"
+     ],
+     "identical_at_odd_and_even_game_time": true
+    },
+    "slow_rate": {
+     "C7_display_latency": {
+      "tick_rate": 20,
+      "identical_to_accelerated": true,
+      "wall_s": 17.3
+     },
+     "C8_tick_recorder": {
+      "tick_rate": 20,
+      "identical_to_accelerated": true,
+      "wall_s": 83.8
+     },
+     "C12_clean_start": {
+      "tick_rate": 20,
+      "identical_to_accelerated": true,
+      "wall_s": 87.5
+     }
+    },
+    "accelerated_tick_rate": 10000
+   }
+  }
+ }
+}

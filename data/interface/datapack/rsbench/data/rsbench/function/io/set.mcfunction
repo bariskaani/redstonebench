@@ -1,0 +1,12 @@
+$scoreboard players set #in_a rsb $(a)
+$scoreboard players set #in_b rsb $(b)
+$scoreboard players set #in_c rsb $(c)
+$scoreboard players set #in_d rsb $(d)
+$scoreboard players set #c_en rsb $(en)
+$scoreboard players set #c_clk rsb $(clk)
+$scoreboard players set #c_load rsb $(load)
+$scoreboard players set #c_start rsb $(start)
+$scoreboard players set #c_reset rsb $(reset)
+$scoreboard players set #c_m0 rsb $(m0)
+$scoreboard players set #c_m1 rsb $(m1)
+function rsbench:io/apply

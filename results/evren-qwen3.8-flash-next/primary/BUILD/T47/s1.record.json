@@ -1,0 +1,720 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "8805b6d90bc9a03f",
+ "model_label": "evren-qwen3.8-flash-next",
+ "model_id": "qwen3.8-flash-next",
+ "response_model": "qwen3.8-flash-next",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T47",
+ "task_id": "T47",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 1,
+ "outcome": "invalid_submission",
+ "passed": false,
+ "code": "E_IMPORT_MISMATCH",
+ "label": null,
+ "message": "42 component(s) have no supporting block, e.g. minecraft:redstone_wire at (6, 1, 1) needs a block at (6, 0, 1); the game removes such a component on its first block update",
+ "subtests_total": 0,
+ "subtests_passed": 0,
+ "failure_labels": {},
+ "candidate_sha256": "0d3c8f7edbbfc3d713cad4664d6ef6d38a7185e951a66f57aa399ef223f1900f",
+ "schema_version": "1.0",
+ "prompt_sha256": "9c51c531bcc301fcb26caf79e975ee1a53a04c99f280e2b3737866b8d39496e0",
+ "raw_path": "evren-qwen3.8-flash-next/primary/BUILD/T47/s1.raw.txt",
+ "raw_sha256": "5db46a045fcf8bee713f9bd3da23f8dd0732f2b4df212a27657f82f0a804bcf0",
+ "generation_params": {
+  "model": "qwen3.8-flash-next",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-01T19:17:13Z",
+ "usage": {
+  "input_tokens": 3671,
+  "output_tokens": 8665,
+  "reasoning_tokens": 0,
+  "total_tokens": 12336
+ },
+ "latency_s": 150.961,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 325,
+  "bounding_box": [
+   32,
+   3,
+   26
+  ],
+  "bounding_box_volume": 2496,
+  "worst_latency_gt": 82
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 89,
+   "source": "fenced_json"
+  },
+  "schema_version": "1.0",
+  "kind": "blocks",
+  "declared_blocks": 89
+ },
+ "import_record": {
+  "ok": false,
+  "code": "E_IMPORT_MISMATCH",
+  "kind": "unsupported_component",
+  "message": "42 component(s) have no supporting block, e.g. minecraft:redstone_wire at (6, 1, 1) needs a block at (6, 0, 1); the game removes such a component on its first block update",
+  "design_sha256": "0d3c8f7edbbfc3d713cad4664d6ef6d38a7185e951a66f57aa399ef223f1900f",
+  "declared_blocks": 89,
+  "base_blocks": 0,
+  "setblock_changed": 0,
+  "setblock_unchanged": 0,
+  "wakeups": [],
+  "unsupported": [
+   {
+    "pos": [
+     6,
+     1,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     6,
+     0,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     6,
+     1,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     6,
+     0,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     8,
+     2,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     8,
+     1,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     8,
+     2,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     8,
+     1,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     10,
+     3,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     10,
+     2,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     10,
+     3,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     10,
+     2,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     12,
+     4,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     12,
+     3,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     12,
+     4,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     12,
+     3,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     14,
+     5,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     14,
+     4,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     14,
+     5,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     14,
+     4,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     15,
+     5,
+     1
+    ],
+    "block": "minecraft:repeater[delay=1,facing=east]",
+    "needs_support_at": [
+     15,
+     4,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     15,
+     5,
+     9
+    ],
+    "block": "minecraft:repeater[delay=1,facing=east]",
+    "needs_support_at": [
+     15,
+     4,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     16,
+     5,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     16,
+     4,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     16,
+     5,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     16,
+     4,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     18,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     18,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     18,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     18,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     19,
+     6,
+     1
+    ],
+    "block": "minecraft:repeater[delay=1,facing=east]",
+    "needs_support_at": [
+     19,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     19,
+     6,
+     9
+    ],
+    "block": "minecraft:repeater[delay=1,facing=east]",
+    "needs_support_at": [
+     19,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     20,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     20,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     20,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     20,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     21,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     21,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     21,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     21,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     22,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     22,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     22,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     22,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     23,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     23,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     23,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     23,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     24,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     24,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     24,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     24,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     25,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     25,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     25,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     25,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     26,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     26,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     26,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     26,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     27,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     27,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     27,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     27,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     28,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     28,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     28,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     28,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     29,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     29,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     29,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     29,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     30,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     30,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     30,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     30,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     31,
+     6,
+     1
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     31,
+     5,
+     1
+    ],
+    "found": "minecraft:air"
+   },
+   {
+    "pos": [
+     31,
+     6,
+     9
+    ],
+    "block": "minecraft:redstone_wire",
+    "needs_support_at": [
+     31,
+     5,
+     9
+    ],
+    "found": "minecraft:air"
+   }
+  ],
+  "mismatches": [],
+  "volume_blocks": null,
+  "dropped_items": null,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": null,
+  "wall_s": 0.029869999998481944
+ },
+ "subtests": [],
+ "sequences": [],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 400,
+  "wall_s": 0.061
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "a77fb44b6e22731440ac44cc7d7edc2f1ea2d9c42d2e415c89f4414fa60a5881"
+ },
+ "evaluated_utc": "2026-12-01T21:40:17+00:00",
+ "edited_count": 0
+}

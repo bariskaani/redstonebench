@@ -1,0 +1,216 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "d9832b356cec472b",
+ "model_label": "evren-deepseek-v4.1-flash",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T41",
+ "task_id": "T41",
+ "category": "E",
+ "condition": {
+  "card": "off",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "card-off"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "invalid_submission",
+ "passed": false,
+ "code": "E_IMPORT_MISMATCH",
+ "label": null,
+ "message": "6 component(s) have no supporting block, e.g. minecraft:redstone_torch at (5, 1, 2) needs a block at (5, 0, 2); the game removes such a component on its first block update",
+ "subtests_total": 0,
+ "subtests_passed": 0,
+ "failure_labels": {},
+ "candidate_sha256": "6d6fca49c7d5f6f431a41fb8ab46c4934710fcc7430e958eaa7c3815ec9342ea",
+ "schema_version": "2.0",
+ "prompt_sha256": "c5f2a488a451a7a60ada1d1654f643e1fa70805d0582553cc4c0657df9a9b09a",
+ "raw_path": "evren-deepseek-v4.1-flash/card-off/BUILD/T41/s0.raw.txt",
+ "raw_sha256": "ca3b5ed11359ef6d1dd71932b58b3768af4854227802145172d172eb8eb320c8",
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-02T04:43:22Z",
+ "usage": {
+  "input_tokens": 2226,
+  "output_tokens": 4703,
+  "reasoning_tokens": 0,
+  "total_tokens": 6929
+ },
+ "latency_s": 69.777,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 212,
+  "bounding_box": [
+   32,
+   3,
+   14
+  ],
+  "bounding_box_volume": 1344,
+  "worst_latency_gt": 62
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 136,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 136
+ },
+ "import_record": {
+  "ok": false,
+  "code": "E_IMPORT_MISMATCH",
+  "kind": "unsupported_component",
+  "message": "6 component(s) have no supporting block, e.g. minecraft:redstone_torch at (5, 1, 2) needs a block at (5, 0, 2); the game removes such a component on its first block update",
+  "design_sha256": "6d6fca49c7d5f6f431a41fb8ab46c4934710fcc7430e958eaa7c3815ec9342ea",
+  "declared_blocks": 136,
+  "base_blocks": 0,
+  "setblock_changed": 0,
+  "setblock_unchanged": 0,
+  "wakeups": [],
+  "unsupported": [
+   {
+    "pos": [
+     5,
+     1,
+     2
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     2
+    ],
+    "found": "minecraft:redstone_wire"
+   },
+   {
+    "pos": [
+     5,
+     1,
+     4
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     4
+    ],
+    "found": "minecraft:redstone_wire"
+   },
+   {
+    "pos": [
+     5,
+     1,
+     6
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     6
+    ],
+    "found": "minecraft:redstone_wire"
+   },
+   {
+    "pos": [
+     5,
+     1,
+     8
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     8
+    ],
+    "found": "minecraft:redstone_wire"
+   },
+   {
+    "pos": [
+     5,
+     1,
+     10
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     10
+    ],
+    "found": "minecraft:redstone_wire"
+   },
+   {
+    "pos": [
+     5,
+     1,
+     12
+    ],
+    "block": "minecraft:redstone_torch",
+    "needs_support_at": [
+     5,
+     0,
+     12
+    ],
+    "found": "minecraft:redstone_wire"
+   }
+  ],
+  "mismatches": [],
+  "volume_blocks": null,
+  "dropped_items": null,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": null,
+  "wall_s": 0.030469999997876585
+ },
+ "subtests": [],
+ "sequences": [],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 400,
+  "wall_s": 0.06
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "0538695f1083c4858db1dacda34bf2e9cec455b98fc152b7c2aae4c0b0a0a314"
+ },
+ "evaluated_utc": "2026-12-02T05:01:40+00:00",
+ "edited_count": 0
+}

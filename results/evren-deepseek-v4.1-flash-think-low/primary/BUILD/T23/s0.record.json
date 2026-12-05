@@ -1,0 +1,297 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "c1612221f2d9bb6c",
+ "model_label": "evren-deepseek-v4.1-flash-think-low",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T23",
+ "task_id": "T23",
+ "category": "C",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 5,
+ "subtests_passed": 5,
+ "failure_labels": {},
+ "candidate_sha256": "2f07cc4ea1d59bbe64baa4c1409df702d719e9f5032ee07ac7dfdb4638148a36",
+ "schema_version": "2.0",
+ "prompt_sha256": "f230e41b88728e4df8cbc98ad489bd381c5c502ca7af71bfa4a1f81724e5e901",
+ "raw_path": "evren-deepseek-v4.1-flash-think-low/primary/BUILD/T23/s0.raw.txt",
+ "raw_sha256": "6e11ade5fff39eab4afd95e07fe24300c70bb5c092760548ab5ff4c0ef769410",
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 64000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "reasoning_effort": "low"
+ },
+ "response_timestamp_utc": "2026-12-02T00:32:41Z",
+ "usage": {
+  "input_tokens": 3259,
+  "output_tokens": 22929,
+  "reasoning_tokens": 21857,
+  "total_tokens": 26188
+ },
+ "latency_s": 509.244,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 39,
+  "bounding_box": [
+   32,
+   1,
+   3
+  ],
+  "bounding_box_volume": 96,
+  "worst_latency_gt": null
+ },
+ "reference": {
+  "block_count": 49,
+  "bounding_box": [
+   32,
+   1,
+   3
+  ],
+  "bounding_box_volume": 96,
+  "worst_latency_gt": null
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 39,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 39
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "2f07cc4ea1d59bbe64baa4c1409df702d719e9f5032ee07ac7dfdb4638148a36",
+  "declared_blocks": 39,
+  "base_blocks": 0,
+  "setblock_changed": 39,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     0,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     1,
+     0,
+     2
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     3,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     5,
+     0,
+     2
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     20,
+     0,
+     1
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 39,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.06272000000171829
+ },
+ "subtests": [
+  {
+   "name": "edges/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "edges/01 rising edge at 100",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "edges/02 rising edge at 340",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "edges/03 rising edge at 640",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "edges/04 rising edge at 1010",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "edges/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "edges",
+   "samples": 1250,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     108,
+     1
+    ],
+    [
+     112,
+     0
+    ],
+    [
+     348,
+     1
+    ],
+    [
+     352,
+     0
+    ],
+    [
+     648,
+     1
+    ],
+    [
+     652,
+     0
+    ],
+    [
+     1018,
+     1
+    ],
+    [
+     1022,
+     0
+    ]
+   ],
+   "trace_sha256": "df00abf7a3330be7e997da5e6793f51d9424962c702c39512206fe1784b319be",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 1950,
+  "wall_s": 0.267
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "2c53380b02f96c9da439a2c6cd407fbda26494330cd40e2093a1fb4e9b39bf54"
+ },
+ "evaluated_utc": "2026-12-02T00:37:44+00:00",
+ "edited_count": 0
+}

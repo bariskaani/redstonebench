@@ -1,0 +1,134 @@
+{
+  "interface_version": "1.0",
+  "instance": "main",
+  "mode": "full",
+  "started_utc": "2026-11-30T18:36:30+00:00",
+  "wall_seconds": 286.1,
+  "throughput_gt_per_s": 2083.7,
+  "harness_version": "0.1.0",
+  "environment": {
+    "interface_version": "1.0",
+    "minecraft_version": "1.21.5",
+    "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+    "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+    "protected_snapshot_sha256": "059a4234bab191ebd9348a8e1dc97b8579724aea52caa57e4c1979079f4e57b0",
+    "palette_version": "1.0",
+    "arena_origin": [
+      0,
+      -60,
+      0
+    ],
+    "volume_size": [
+      32,
+      12,
+      36
+    ],
+    "clear_flush_gt": 200,
+    "power_on_gt": 100
+  },
+  "environment_sha256": "cccbd8becd545ad748cd23f67f1e54560e0411dee58975767d89dcd29e48ef73",
+  "all_passed": true,
+  "tests": {
+    "C1_loopback": {
+      "passed": true,
+      "fingerprint": "b078078252e0a6e825c0a787fbe5f0135c18a62d1c2ab76ceb79be663b09cfdc",
+      "summary": "23/23 terminals drive exactly the wired output; bank bit order verified for 28 values"
+    },
+    "C2_isolation": {
+      "passed": true,
+      "fingerprint": "bcc5c81220e1f1ea9a6092a55f4af0f492908a84b1b5a800f90a7b1f09d2939f",
+      "summary": "each single input changes only its own source cell; a redstone block in every boundary cell changes no infrastructure and no source cell (sense cells react only through their attach cells)"
+    },
+    "C3_logic_levels": {
+      "passed": true,
+      "fingerprint": "07ef76a360b833941adf8ed203afc22124f2ce0858f4cab19c93aa95b8ad6123",
+      "summary": "dust loses 1 strength per block (15 next to a source, 0 from the 16th cell on); a sense cell is logical 1 exactly when its power is >= 1, the same level at which the display buffer switches"
+    },
+    "C4_orientation": {
+      "passed": true,
+      "fingerprint": "ceda6ab55c5fc113e2fd67bb7f664d3ddcf71d63a3f308cacde6aba8961d71a3",
+      "summary": "repeater/comparator: `facing` is the input side, output leaves through the opposite side; wall torch: `facing` points away from its supporting block; a lit torch powers adjacent dust (a wall torch also the dust directly below it) and the solid block above it, never its own support"
+    },
+    "C5_delays": {
+      "passed": true,
+      "fingerprint": "341f08711e330cd462d68c8c7ef7519a975202ad50b6df3689bf3e3a28e88b48",
+      "summary": "dust 0 GT, repeater 2 x delay GT, torch 2 GT, comparator 2 GT, and delays add up along a relay; a repeater stretches a short pulse to 2 x delay GT; a locked repeater holds its state; a torch burns out on its 8th turn-off within 60 GT and relights 160 GT later; comparator compare/subtract use the stronger of the two side inputs"
+    },
+    "C6_dust_shape": {
+      "passed": true,
+      "fingerprint": "2356c858f061b366d0733aaee0b69cc847abcd4c81f5515d719bc56599c2d7e3",
+      "summary": "an isolated wire placed without side properties is a dot: it powers the block below it and nothing beside it; declared with all four sides = side it is a cross, powers the blocks beside it too, and both shapes survive neighbour updates; wires next to each other connect by themselves"
+    },
+    "C7_display_latency": {
+      "passed": true,
+      "fingerprint": "f1cf5cc165463bbeeee92ef39c7012a10a6dc82cf3b78fff26f4308567f31bc8",
+      "summary": "a display lamp turns on 2 GT after its sense cell (the 2 GT buffer repeater, lamp itself 0 GT) and off 6 GT after it (2 GT buffer + the lamp's own 4 GT); outputs are measured at the sense cells, never at lamps"
+    },
+    "C8_tick_recorder": {
+      "passed": true,
+      "fingerprint": "dc4308abe9b8b9d1c96dcad3a28659ffd139a92fad5a3039114b8fb3c4a30c7c",
+      "summary": "a 2 GT and a 4 GT pulse are recorded with both edges on the expected ticks; full-sample and change-event modes give identical traces; multi-page traces read back completely"
+    },
+    "C10_support_rules": {
+      "passed": true,
+      "fingerprint": "b898ef60289db7edbbcefab2345310a710c131173288df511421051f869842d9",
+      "summary": "wire, torches, repeaters and comparators need a full block under them (wall torch: behind it); the floor, smooth_stone, white_concrete, glass and redstone_block all qualify; the game removes an unsupported component on the first block update from its support side, and the importer reports such a design as E_IMPORT_MISMATCH"
+    },
+    "C11_wakeup": {
+      "passed": true,
+      "fingerprint": "048f89bbbed9ae06bdc2626b0a64440b04a2cf9a9150723fe6d67cd67ad80c18",
+      "summary": "a repeater or comparator placed by command next to an active source stays off until it receives a block update; setting and removing a glass block in an adjacent empty cell delivers that update and changes no power level, shape or state elsewhere"
+    },
+    "C12_clean_start": {
+      "passed": true,
+      "fingerprint": "476a1e7c588f7c92ae62074951d48d3f3e4437e68835d417c165b3868125acec",
+      "summary": "after a circuit that burns out a torch and leaves delayed repeaters, the clean start (air fill plus 200 GT flush) gives the following circuit exactly the trace it has on its own; with a 10 GT flush the trace differs (a stale scheduled tick at the same position suppresses the new block's first update)"
+    },
+    "C13_free_running_clock": {
+      "passed": true,
+      "fingerprint": "9c51be9015b8390d73219d5d9d8ab75409887c2e2cf0d353f0a85878a3b99c0a",
+      "summary": "with no player online and the game unfrozen for 3 s, game time advanced 60 ticks and a free-running 12 GT clock produced 10 output transitions"
+    },
+    "C14_rcon_limits": {
+      "passed": true,
+      "fingerprint": "0d3a64f9ca0538639b58e776d72ece46c45362c4b51b1205f5a914fd4af51a1b",
+      "summary": "a 1446-byte request is accepted, a longer one is refused by the client before sending, and a 12068-byte response is reassembled from its 4096-byte fragments"
+    },
+    "C15_exact_stepping": {
+      "passed": true,
+      "fingerprint": "a13c30e890f1c9a5bf62b60e5ca7a510600797d31b323219a02f3d31c9930390",
+      "summary": "for N = 1, 2, 3, 7, 50, 333 and 1000 the game time and the datapack's own tick counter both advance by exactly N and the game is frozen afterwards; while frozen, time does not advance by itself. `tick sprint 5` while frozen advanced 6 ticks, so sprint is not used"
+    },
+    "C16_display": {
+      "passed": true,
+      "fingerprint": "456c2581cf6e0c1fb881f6c6d7dd77114197f10bfd3b2eb70f2b424eff677c03",
+      "summary": "driving a sense cell changes the ACTUAL line; changing only the expected answer leaves ACTUAL untouched; the input lines show the holders"
+    },
+    "C17_source_cell": {
+      "passed": true,
+      "fingerprint": "0c9f44cbe5d6edf52602c3638a43c5ba8df7897ab8e14de8e1ab1d7be60d2e3f",
+      "summary": "an input that is 1 (redstone block) gives strength 15 to wire in its attach cell and switches a repeater or comparator there that faces it; it does not power a solid block placed in the attach cell, and it does not reach a wire that is only diagonally adjacent; a sense cell is driven with strength 15 by a repeater or comparator output pointing at it, by a lit torch in its attach cell, and by a solid block there that a repeater powers"
+    },
+    "C18_block_powering": {
+      "passed": true,
+      "fingerprint": "1f6ffb2b1759623db93d3a53ca7e804e109263649e3e8a515e4123a3e095e918",
+      "summary": "a solid block powered by wire (pointing into it or lying on it) switches off a torch attached to it and feeds a repeater that reads it, but does not power other wire; a solid block powered by a repeater output powers every adjacent wire with strength 15; a repeater pointing into a comparator's side is a side input of strength 15"
+    },
+    "C19_wire_steps": {
+      "passed": true,
+      "fingerprint": "c0379f52480460b0a2ff2b8c6afa88e360923f41557f73b8efc308fbace2050d",
+      "summary": "wire connects to wire one level higher on an adjacent block and loses 1 strength per step; a solid block directly above the lower wire cuts the connection, glass there does not; if the higher wire rests on glass the signal passes upward but not downward"
+    },
+    "C20_card_details": {
+      "passed": true,
+      "fingerprint": "3fd4627c3e7822cb23a9690c267390af48d648ef8f3a8e7b180684a32a39d88a",
+      "summary": "a wire powers the block at the end of its run and no block beside a straight run or a corner; it connects to a redstone block, a torch, a comparator and the front or back of a repeater, not to a repeater's side or a solid block; glass is never powered; a comparator reads a block that wire points at; a block with a lit torch below it powers wire beside it; a torch attached to a redstone block is off; a redstone block and another comparator's output count as comparator side inputs; a comparator locks a repeater; a comparator pointing at an output terminal passes on its own strength, and a wire one level higher on a block in the attach cell connects down to the terminal"
+    },
+    "C9_determinism": {
+      "passed": true,
+      "fingerprint": "77ec3b11dfbcb36b5c89bd0db95d675204cae2fe84d644f6736ef4be2f5ab71e",
+      "summary": "14 fixtures repeated 5 times from a clean start give identical data; applying inputs at odd or even game time changes no trace; 3 fixtures repeated at 20 ticks per second match the accelerated run"
+    }
+  },
+  "results_sha256": "1be43c0e88e9b7df4128aacad728c4a6812a39136e0a4ed2ea90cece083f474a"
+}

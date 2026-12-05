@@ -1,0 +1,1443 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "1c518de2ff0d90ee",
+ "model_label": "evren-gemma-4-31b",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T49",
+ "task_id": "T49",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_INERT",
+ "message": "23 of 61 subtests failed; first: complete/02 run 1: START at 260: bit 0: expected 1 pulse(s), saw 0 starting at []",
+ "subtests_total": 61,
+ "subtests_passed": 38,
+ "failure_labels": {
+  "F_WRONG_VALUE": 23
+ },
+ "candidate_sha256": "4444c19bd328de09b8ae62048ac8ebf117113842b06ba82a0364cdfbf16ff48f",
+ "schema_version": "2.0",
+ "prompt_sha256": "66df40fe0c2215152e0e386e099cfa76a3f6a4514133e0b6b95312dcebf08869",
+ "raw_path": "evren-gemma-4-31b/primary/BUILD/T49/s2.raw.txt",
+ "raw_sha256": "47bed646d43add5bd504cce585cc668f3393fa658227d14f3d9351dbdef25f12",
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-01T19:38:55Z",
+ "usage": {
+  "input_tokens": 3776,
+  "output_tokens": 3573,
+  "reasoning_tokens": 0,
+  "total_tokens": 7349
+ },
+ "latency_s": 34.766,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 165,
+  "bounding_box": [
+   29,
+   3,
+   14
+  ],
+  "bounding_box_volume": 1218,
+  "worst_latency_gt": 16
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 90,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 90
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "4444c19bd328de09b8ae62048ac8ebf117113842b06ba82a0364cdfbf16ff48f",
+  "declared_blocks": 90,
+  "base_blocks": 0,
+  "setblock_changed": 90,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     0,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     0,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     0,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     2,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     4,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     4,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     4,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     4,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     4,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     6,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     12,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     3
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     6
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     14,
+     0,
+     7
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     4
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     6
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 90,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.07893479999984265
+ },
+ "subtests": [
+  {
+   "name": "complete/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "complete/02 run 1: START at 260",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "complete/03 run 2: START at 560",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "complete/04 run 3: START at 860",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "complete/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "busy/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "busy/02 START at 260 and again 30 GT later: exactly one run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "busy/03 START at 660: a normal run afterwards",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "busy/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+20/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+20/02 RESET 20 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+20/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+20/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+30/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+30/02 RESET 30 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+30/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+30/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+40/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+40/02 RESET 40 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+40/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+40/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+50/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+50/02 RESET 50 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+50/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+50/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+60/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+60/02 RESET 60 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+60/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+60/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+70/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+70/02 RESET 70 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+70/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+70/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+80/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+80/02 RESET 80 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+80/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+80/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+90/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+90/02 RESET 90 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+90/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+90/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+100/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+100/02 RESET 100 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+100/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+100/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+110/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+110/02 RESET 110 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+110/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+110/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+120/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+120/02 RESET 120 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+120/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+120/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+130/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+130/02 RESET 130 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+130/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+130/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+140/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+140/02 RESET 140 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+140/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+140/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+150/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+150/02 RESET 150 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+150/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+150/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+160/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+160/02 RESET 160 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+160/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+160/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+170/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+170/02 RESET 170 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+170/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+170/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+180/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "cancel+180/02 RESET 180 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "cancel+180/03 the next START gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "cancel+180/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "restart/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "restart/02 RESET 20 GT after START: all outputs off within 30 GT",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "restart/03 START 40 GT after RESET gives a complete run",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 pulse(s), saw 0 starting at []",
+   "wrong_bits": 7,
+   "role": "test"
+  },
+  {
+   "name": "restart/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "complete",
+   "samples": 1160,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "827de27803fa84ef23bde3d4da978aaf1f09c744da0ccb3ba0f06c834bb4fae7",
+   "snapshots": {},
+   "subtests_failed": [
+    "complete/02 run 1: START at 260",
+    "complete/03 run 2: START at 560",
+    "complete/04 run 3: START at 860"
+   ]
+  },
+  {
+   "name": "busy",
+   "samples": 960,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "85b700a89ef1cafb3c2be6950d0fada0193e114750388a4d0813a56f2e0b3093",
+   "snapshots": {},
+   "subtests_failed": [
+    "busy/02 START at 260 and again 30 GT later: exactly one run",
+    "busy/03 START at 660: a normal run afterwards"
+   ]
+  },
+  {
+   "name": "cancel+20",
+   "samples": 900,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "b8488d1920853884d60a7357241f685f2bd563312c92325ab2b97be543a6258e",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+20/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+30",
+   "samples": 910,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "ac5d6d7b414f7d35481c4e032bfdcb57ed6a5ba477dbf4eaceb0b0b8de59650c",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+30/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+40",
+   "samples": 920,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "d606d7354b250f65c908328f065f2e2a2d23763fa5d8c67cbe89dab9ba8c4b63",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+40/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+50",
+   "samples": 930,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "cad24c927251bce3b2f67d1cc615249a3c47e41ed646859941da295b06b5c209",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+50/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+60",
+   "samples": 940,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "1c81b76430c422f1019c8e0e574cc4d65eabf9cfe2d77c1a19063362931bbd69",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+60/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+70",
+   "samples": 950,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "462d3cc6f985a35c4ba5598e07c20d8b2953949ae55b235a7bd02b37af1a348b",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+70/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+80",
+   "samples": 960,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "85b700a89ef1cafb3c2be6950d0fada0193e114750388a4d0813a56f2e0b3093",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+80/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+90",
+   "samples": 970,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "ef52ea7ee5101fdd69d068c50856f4739941e83fc0e1c75eb1bc83704f6cbf66",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+90/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+100",
+   "samples": 980,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "1d26d5c7505dd8d30096a070cfb76f7ffc594a6bec6d3b664b7b0003811fc15f",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+100/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+110",
+   "samples": 990,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "b227a9b294134fb86f548870633263e7d89ab6b736b49b9ff83fc2c217b3538b",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+110/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+120",
+   "samples": 1000,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "bd241360b7221137b16d1fea8a59ce3c5e9193ce5277a2338a31b03fea85d491",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+120/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+130",
+   "samples": 1010,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "64a773f693a3162f17b9e3b0b5672d05f5680471c8d7130a1e56ec9f42fc4b1c",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+130/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+140",
+   "samples": 1020,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "71c7a0ef1559e57234ad9f814e688cff8360d2424febf4d924671ca89b803dda",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+140/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+150",
+   "samples": 1030,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "01b0f272f606980e1292949a558153af7db9cbff007e7cffecc1b1dac77a09e2",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+150/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+160",
+   "samples": 1040,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "bc3b56c13f6f658e0d38d81d55276ac2a3887f46994d3f2f5b893805db9fdb38",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+160/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+170",
+   "samples": 1050,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "067e7e191dbe990c2c24506f8c00fdb55e37857510e86352c9c22cf4e5c25058",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+170/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "cancel+180",
+   "samples": 1060,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "e5eb7970f75ba6292617e22eed9d869c24cc279c3474b83065ab7d820794dc25",
+   "snapshots": {},
+   "subtests_failed": [
+    "cancel+180/03 the next START gives a complete run"
+   ]
+  },
+  {
+   "name": "restart",
+   "samples": 620,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "4ae985a6584264434a335950c4d5617cc1b7c8c0ce592fee3b07d48c89db466f",
+   "snapshots": {},
+   "subtests_failed": [
+    "restart/03 START 40 GT after RESET gives a complete run"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "cancel+20/cancel+20/02 RESET 20 GT after START: all outputs off within 30 GT": 0,
+   "cancel+30/cancel+30/02 RESET 30 GT after START: all outputs off within 30 GT": 0,
+   "cancel+40/cancel+40/02 RESET 40 GT after START: all outputs off within 30 GT": 0,
+   "cancel+50/cancel+50/02 RESET 50 GT after START: all outputs off within 30 GT": 0,
+   "cancel+60/cancel+60/02 RESET 60 GT after START: all outputs off within 30 GT": 0,
+   "cancel+70/cancel+70/02 RESET 70 GT after START: all outputs off within 30 GT": 0,
+   "cancel+80/cancel+80/02 RESET 80 GT after START: all outputs off within 30 GT": 0,
+   "cancel+90/cancel+90/02 RESET 90 GT after START: all outputs off within 30 GT": 0,
+   "cancel+100/cancel+100/02 RESET 100 GT after START: all outputs off within 30 GT": 0,
+   "cancel+110/cancel+110/02 RESET 110 GT after START: all outputs off within 30 GT": 0,
+   "cancel+120/cancel+120/02 RESET 120 GT after START: all outputs off within 30 GT": 0,
+   "cancel+130/cancel+130/02 RESET 130 GT after START: all outputs off within 30 GT": 0,
+   "cancel+140/cancel+140/02 RESET 140 GT after START: all outputs off within 30 GT": 0,
+   "cancel+150/cancel+150/02 RESET 150 GT after START: all outputs off within 30 GT": 0,
+   "cancel+160/cancel+160/02 RESET 160 GT after START: all outputs off within 30 GT": 0,
+   "cancel+170/cancel+170/02 RESET 170 GT after START: all outputs off within 30 GT": 0,
+   "cancel+180/cancel+180/02 RESET 180 GT after START: all outputs off within 30 GT": 0,
+   "restart/restart/02 RESET 20 GT after START: all outputs off within 30 GT": 0
+  },
+  "worst_gt": 0,
+  "unsettled_checks": 0
+ },
+ "durations": {
+  "game_ticks": 23900,
+  "wall_s": 2.983
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "d425fcda05633a09481bd7f56a559d3717e18f0b8a68db3f5cc4abd00cc1aa0d"
+ },
+ "evaluated_utc": "2026-12-01T21:43:49+00:00",
+ "edited_count": 0
+}

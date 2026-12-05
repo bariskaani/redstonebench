@@ -1,0 +1,155 @@
+Core pass rate, condition 'primary' (tasks are the unit; 95% task-cluster bootstrap)
+model                                pass rate  95% interval    pass@1  pass@k        tasks  validity  flags      
+-----------------------------------  ---------  --------------  ------  ------------  -----  --------  -----------
+evren-deepseek-v4.1-flash-think      100.0%     [100.0, 100.0]  100.0%  100.0% (k=1)  3/50   100.0%    provisional
+evren-deepseek-v4.1-flash-think-low   41.3%     [28.3, 56.5]     41.3%   41.3% (k=1)  46/50   82.6%    provisional
+evren-qwen3.8-flash-next-think-64k    31.9%     [19.1, 44.7]     31.9%   31.9% (k=1)  47/50   34.0%    provisional
+evren-qwen3.8-flash-next-think-low    23.1%     [0.0, 46.2]      23.1%   23.1% (k=1)  13/50   23.1%    provisional
+evren-gemma-4-31b-think               15.3%     [7.3, 24.7]      15.3%   20.0% (k=3)  50/50   38.0%    -          
+evren-qwen3.8-flash-next               6.0%     [2.0, 10.7]       6.0%   14.0% (k=3)  50/50   38.7%    -          
+evren-glm-5.3                          4.1%     [0.0, 10.2]       4.1%    4.1% (k=1)  49/50   24.5%    provisional
+evren-deepseek-v4.1-flash              3.3%     [0.0, 8.0]        3.3%    6.0% (k=3)  50/50   59.3%    -          
+evren-gemma-4-31b                      0.7%     [0.0, 2.0]        0.7%    2.0% (k=3)  50/50   54.7%    -          
+evren-qwen3-vl-30b                     0.0%     [0.0, 0.0]        0.0%    0.0% (k=1)  50/50   20.0%    -          
+evren-qwen3-vl-30b-64k                 0.0%     [0.0, 0.0]        0.0%    0.0% (k=1)  26/50   15.4%    provisional
+evren-qwen3.8-flash-next-think         0.0%     [0.0, 0.0]        0.0%    0.0% (k=1)  6/50     0.0%    provisional
+
+Pairwise (A - B, paired bootstrap on common tasks; Holm over all pairs)
+A                                    B                                    n   delta   95% interval      A only  B only  Holm p  supported
+-----------------------------------  -----------------------------------  --  ------  ----------------  ------  ------  ------  ---------
+evren-deepseek-v4.1-flash            evren-deepseek-v4.1-flash-think      3   -100.0  [-100.0, -100.0]  0       3       1.000   yes      
+evren-deepseek-v4.1-flash            evren-deepseek-v4.1-flash-think-low  46  -37.7   [-51.4, -24.6]    0       18      0.000   yes      
+evren-deepseek-v4.1-flash            evren-gemma-4-31b                    50  +2.7    [-0.7, +7.3]      1       0       1.000   no       
+evren-deepseek-v4.1-flash            evren-gemma-4-31b-think              50  -12.0   [-20.7, -4.0]     0       9       0.207   yes      
+evren-deepseek-v4.1-flash            evren-glm-5.3                        49  -0.7    [-8.2, +6.1]      1       2       1.000   no       
+evren-deepseek-v4.1-flash            evren-qwen3-vl-30b                   50  +3.3    [+0.0, +8.0]      1       0       1.000   no       
+evren-deepseek-v4.1-flash            evren-qwen3-vl-30b-64k               26  +3.8    [+0.0, +10.3]     1       0       1.000   no       
+evren-deepseek-v4.1-flash            evren-qwen3.8-flash-next             50  -2.7    [-8.7, +2.7]      0       2       1.000   no       
+evren-deepseek-v4.1-flash            evren-qwen3.8-flash-next-think       6   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-deepseek-v4.1-flash            evren-qwen3.8-flash-next-think-64k   47  -28.4   [-41.1, -16.3]    0       14      0.007   yes      
+evren-deepseek-v4.1-flash            evren-qwen3.8-flash-next-think-low   13  -17.9   [-38.5, +0.0]     0       2       1.000   no       
+evren-deepseek-v4.1-flash-think      evren-deepseek-v4.1-flash-think-low  3   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-deepseek-v4.1-flash-think      evren-gemma-4-31b                    3   +100.0  [+100.0, +100.0]  3       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-gemma-4-31b-think              3   +77.8   [+33.3, +100.0]   2       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-glm-5.3                        3   +100.0  [+100.0, +100.0]  3       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-qwen3-vl-30b                   3   +100.0  [+100.0, +100.0]  3       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-qwen3-vl-30b-64k               3   +100.0  [+100.0, +100.0]  3       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-qwen3.8-flash-next             3   +88.9   [+66.7, +100.0]   3       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-qwen3.8-flash-next-think       2   +100.0  [+100.0, +100.0]  2       0       1.000   yes      
+evren-deepseek-v4.1-flash-think      evren-qwen3.8-flash-next-think-64k   3   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-deepseek-v4.1-flash-think      evren-qwen3.8-flash-next-think-low   3   +66.7   [+0.0, +100.0]    2       0       1.000   no       
+evren-deepseek-v4.1-flash-think-low  evren-gemma-4-31b                    46  +40.6   [+26.8, +55.1]    19      0       0.000   yes      
+evren-deepseek-v4.1-flash-think-low  evren-gemma-4-31b-think              46  +24.6   [+13.0, +37.0]    10      1       0.598   yes      
+evren-deepseek-v4.1-flash-think-low  evren-glm-5.3                        45  +37.8   [+24.4, +51.1]    17      0       0.001   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3-vl-30b                   46  +41.3   [+28.3, +56.5]    19      0       0.000   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3-vl-30b-64k               23  +52.2   [+30.4, +73.9]    12      0       0.028   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3.8-flash-next             46  +35.5   [+23.2, +48.6]    16      0       0.002   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3.8-flash-next-think       6   +66.7   [+33.3, +100.0]   4       0       1.000   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3.8-flash-next-think-64k   43  +11.6   [+2.3, +20.9]     5       0       1.000   yes      
+evren-deepseek-v4.1-flash-think-low  evren-qwen3.8-flash-next-think-low   13  +30.8   [+7.7, +53.8]     4       0       1.000   yes      
+evren-gemma-4-31b                    evren-gemma-4-31b-think              50  -14.7   [-23.3, -6.7]     0       10      0.107   yes      
+evren-gemma-4-31b                    evren-glm-5.3                        49  -3.4    [-10.2, +1.4]     0       2       1.000   no       
+evren-gemma-4-31b                    evren-qwen3-vl-30b                   50  +0.7    [+0.0, +2.0]      0       0       1.000   no       
+evren-gemma-4-31b                    evren-qwen3-vl-30b-64k               26  +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-gemma-4-31b                    evren-qwen3.8-flash-next             50  -5.3    [-10.7, -0.7]     0       3       1.000   yes      
+evren-gemma-4-31b                    evren-qwen3.8-flash-next-think       6   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-gemma-4-31b                    evren-qwen3.8-flash-next-think-64k   47  -31.2   [-44.7, -18.4]    0       15      0.004   yes      
+evren-gemma-4-31b                    evren-qwen3.8-flash-next-think-low   13  -23.1   [-46.2, +0.0]     0       3       1.000   no       
+evren-gemma-4-31b-think              evren-glm-5.3                        49  +11.6   [+0.7, +22.4]     10      2       1.000   yes      
+evren-gemma-4-31b-think              evren-qwen3-vl-30b                   50  +15.3   [+7.3, +24.7]     10      0       0.107   yes      
+evren-gemma-4-31b-think              evren-qwen3-vl-30b-64k               26  +21.8   [+9.0, +37.2]     7       0       0.781   yes      
+evren-gemma-4-31b-think              evren-qwen3.8-flash-next             50  +9.3    [+3.3, +16.7]     7       0       0.781   yes      
+evren-gemma-4-31b-think              evren-qwen3.8-flash-next-think       6   +27.8   [+0.0, +61.1]     2       0       1.000   no       
+evren-gemma-4-31b-think              evren-qwen3.8-flash-next-think-64k   47  -15.6   [-27.0, -5.0]     2       7       1.000   yes      
+evren-gemma-4-31b-think              evren-qwen3.8-flash-next-think-low   13  +2.6    [-7.7, +15.4]     1       0       1.000   no       
+evren-glm-5.3                        evren-qwen3-vl-30b                   49  +4.1    [+0.0, +10.2]     2       0       1.000   no       
+evren-glm-5.3                        evren-qwen3-vl-30b-64k               26  +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-glm-5.3                        evren-qwen3.8-flash-next             49  -2.0    [-9.5, +5.4]      2       3       1.000   no       
+evren-glm-5.3                        evren-qwen3.8-flash-next-think       6   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-glm-5.3                        evren-qwen3.8-flash-next-think-64k   47  -27.7   [-40.4, -14.9]    0       13      0.014   yes      
+evren-glm-5.3                        evren-qwen3.8-flash-next-think-low   13  -23.1   [-46.2, +0.0]     0       3       1.000   no       
+evren-qwen3-vl-30b                   evren-qwen3-vl-30b-64k               26  +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-qwen3-vl-30b                   evren-qwen3.8-flash-next             50  -6.0    [-10.7, -2.0]     0       3       1.000   yes      
+evren-qwen3-vl-30b                   evren-qwen3.8-flash-next-think       6   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-qwen3-vl-30b                   evren-qwen3.8-flash-next-think-64k   47  -31.9   [-44.7, -19.1]    0       15      0.004   yes      
+evren-qwen3-vl-30b                   evren-qwen3.8-flash-next-think-low   13  -23.1   [-46.2, +0.0]     0       3       1.000   no       
+evren-qwen3-vl-30b-64k               evren-qwen3.8-flash-next             26  -7.7    [-15.4, -2.6]     0       2       1.000   yes      
+evren-qwen3-vl-30b-64k               evren-qwen3.8-flash-next-think       6   +0.0    [+0.0, +0.0]      0       0       1.000   no       
+evren-qwen3-vl-30b-64k               evren-qwen3.8-flash-next-think-64k   26  -30.8   [-50.0, -15.4]    0       8       0.406   yes      
+evren-qwen3-vl-30b-64k               evren-qwen3.8-flash-next-think-low   13  -23.1   [-46.2, +0.0]     0       3       1.000   no       
+evren-qwen3.8-flash-next             evren-qwen3.8-flash-next-think       6   +11.1   [+0.0, +22.2]     1       0       1.000   no       
+evren-qwen3.8-flash-next             evren-qwen3.8-flash-next-think-64k   47  -25.5   [-37.6, -14.9]    0       12      0.028   yes      
+evren-qwen3.8-flash-next             evren-qwen3.8-flash-next-think-low   13  -12.8   [-30.8, +2.6]     0       1       1.000   no       
+evren-qwen3.8-flash-next-think       evren-qwen3.8-flash-next-think-64k   6   -50.0   [-83.3, -16.7]    0       3       1.000   yes      
+evren-qwen3.8-flash-next-think       evren-qwen3.8-flash-next-think-low   6   -33.3   [-66.7, +0.0]     0       2       1.000   no       
+evren-qwen3.8-flash-next-think-64k   evren-qwen3.8-flash-next-think-low   13  +23.1   [+0.0, +46.2]     3       0       1.000   no       
+- evren-deepseek-v4.1-flash-think is ahead of evren-deepseek-v4.1-flash by 100.0 percentage points on 3 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-deepseek-v4.1-flash by 37.7 percentage points on 46 common tasks (95% paired bootstrap interval +24.6 to +51.4; Holm-adjusted McNemar p = 0.000).
+- evren-deepseek-v4.1-flash and evren-gemma-4-31b are not distinguishable on 50 common tasks (difference +2.7 percentage points, 95% paired bootstrap interval -0.7 to +7.3 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b-think is ahead of evren-deepseek-v4.1-flash by 12.0 percentage points on 50 common tasks (95% paired bootstrap interval +4.0 to +20.7; Holm-adjusted McNemar p = 0.207).
+- evren-deepseek-v4.1-flash and evren-glm-5.3 are not distinguishable on 49 common tasks (difference -0.7 percentage points, 95% paired bootstrap interval -8.2 to +6.1 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash and evren-qwen3-vl-30b are not distinguishable on 50 common tasks (difference +3.3 percentage points, 95% paired bootstrap interval +0.0 to +8.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash and evren-qwen3-vl-30b-64k are not distinguishable on 26 common tasks (difference +3.8 percentage points, 95% paired bootstrap interval +0.0 to +10.3 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash and evren-qwen3.8-flash-next are not distinguishable on 50 common tasks (difference -2.7 percentage points, 95% paired bootstrap interval -8.7 to +2.7 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-deepseek-v4.1-flash by 28.4 percentage points on 47 common tasks (95% paired bootstrap interval +16.3 to +41.1; Holm-adjusted McNemar p = 0.007).
+- evren-deepseek-v4.1-flash and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -17.9 percentage points, 95% paired bootstrap interval -38.5 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think and evren-deepseek-v4.1-flash-think-low are not distinguishable on 3 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-gemma-4-31b by 100.0 percentage points on 3 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-gemma-4-31b-think by 77.8 percentage points on 3 common tasks (95% paired bootstrap interval +33.3 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-glm-5.3 by 100.0 percentage points on 3 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-qwen3-vl-30b by 100.0 percentage points on 3 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-qwen3-vl-30b-64k by 100.0 percentage points on 3 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-qwen3.8-flash-next by 88.9 percentage points on 3 common tasks (95% paired bootstrap interval +66.7 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think is ahead of evren-qwen3.8-flash-next-think by 100.0 percentage points on 2 common tasks (95% paired bootstrap interval +100.0 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think and evren-qwen3.8-flash-next-think-64k are not distinguishable on 3 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think and evren-qwen3.8-flash-next-think-low are not distinguishable on 3 common tasks (difference +66.7 percentage points, 95% paired bootstrap interval +0.0 to +100.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-gemma-4-31b by 40.6 percentage points on 46 common tasks (95% paired bootstrap interval +26.8 to +55.1; Holm-adjusted McNemar p = 0.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-gemma-4-31b-think by 24.6 percentage points on 46 common tasks (95% paired bootstrap interval +13.0 to +37.0; Holm-adjusted McNemar p = 0.598).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-glm-5.3 by 37.8 percentage points on 45 common tasks (95% paired bootstrap interval +24.4 to +51.1; Holm-adjusted McNemar p = 0.001).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3-vl-30b by 41.3 percentage points on 46 common tasks (95% paired bootstrap interval +28.3 to +56.5; Holm-adjusted McNemar p = 0.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3-vl-30b-64k by 52.2 percentage points on 23 common tasks (95% paired bootstrap interval +30.4 to +73.9; Holm-adjusted McNemar p = 0.028).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3.8-flash-next by 35.5 percentage points on 46 common tasks (95% paired bootstrap interval +23.2 to +48.6; Holm-adjusted McNemar p = 0.002).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3.8-flash-next-think by 66.7 percentage points on 6 common tasks (95% paired bootstrap interval +33.3 to +100.0; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3.8-flash-next-think-64k by 11.6 percentage points on 43 common tasks (95% paired bootstrap interval +2.3 to +20.9; Holm-adjusted McNemar p = 1.000).
+- evren-deepseek-v4.1-flash-think-low is ahead of evren-qwen3.8-flash-next-think-low by 30.8 percentage points on 13 common tasks (95% paired bootstrap interval +7.7 to +53.8; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b-think is ahead of evren-gemma-4-31b by 14.7 percentage points on 50 common tasks (95% paired bootstrap interval +6.7 to +23.3; Holm-adjusted McNemar p = 0.107).
+- evren-gemma-4-31b and evren-glm-5.3 are not distinguishable on 49 common tasks (difference -3.4 percentage points, 95% paired bootstrap interval -10.2 to +1.4 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b and evren-qwen3-vl-30b are not distinguishable on 50 common tasks (difference +0.7 percentage points, 95% paired bootstrap interval +0.0 to +2.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b and evren-qwen3-vl-30b-64k are not distinguishable on 26 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next is ahead of evren-gemma-4-31b by 5.3 percentage points on 50 common tasks (95% paired bootstrap interval +0.7 to +10.7; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-gemma-4-31b by 31.2 percentage points on 47 common tasks (95% paired bootstrap interval +18.4 to +44.7; Holm-adjusted McNemar p = 0.004).
+- evren-gemma-4-31b and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -23.1 percentage points, 95% paired bootstrap interval -46.2 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b-think is ahead of evren-glm-5.3 by 11.6 percentage points on 49 common tasks (95% paired bootstrap interval +0.7 to +22.4; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b-think is ahead of evren-qwen3-vl-30b by 15.3 percentage points on 50 common tasks (95% paired bootstrap interval +7.3 to +24.7; Holm-adjusted McNemar p = 0.107).
+- evren-gemma-4-31b-think is ahead of evren-qwen3-vl-30b-64k by 21.8 percentage points on 26 common tasks (95% paired bootstrap interval +9.0 to +37.2; Holm-adjusted McNemar p = 0.781).
+- evren-gemma-4-31b-think is ahead of evren-qwen3.8-flash-next by 9.3 percentage points on 50 common tasks (95% paired bootstrap interval +3.3 to +16.7; Holm-adjusted McNemar p = 0.781).
+- evren-gemma-4-31b-think and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +27.8 percentage points, 95% paired bootstrap interval +0.0 to +61.1 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-gemma-4-31b-think by 15.6 percentage points on 47 common tasks (95% paired bootstrap interval +5.0 to +27.0; Holm-adjusted McNemar p = 1.000).
+- evren-gemma-4-31b-think and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference +2.6 percentage points, 95% paired bootstrap interval -7.7 to +15.4 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-glm-5.3 and evren-qwen3-vl-30b are not distinguishable on 49 common tasks (difference +4.1 percentage points, 95% paired bootstrap interval +0.0 to +10.2 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-glm-5.3 and evren-qwen3-vl-30b-64k are not distinguishable on 26 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-glm-5.3 and evren-qwen3.8-flash-next are not distinguishable on 49 common tasks (difference -2.0 percentage points, 95% paired bootstrap interval -9.5 to +5.4 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-glm-5.3 and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-glm-5.3 by 27.7 percentage points on 47 common tasks (95% paired bootstrap interval +14.9 to +40.4; Holm-adjusted McNemar p = 0.014).
+- evren-glm-5.3 and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -23.1 percentage points, 95% paired bootstrap interval -46.2 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3-vl-30b and evren-qwen3-vl-30b-64k are not distinguishable on 26 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next is ahead of evren-qwen3-vl-30b by 6.0 percentage points on 50 common tasks (95% paired bootstrap interval +2.0 to +10.7; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3-vl-30b and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-qwen3-vl-30b by 31.9 percentage points on 47 common tasks (95% paired bootstrap interval +19.1 to +44.7; Holm-adjusted McNemar p = 0.004).
+- evren-qwen3-vl-30b and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -23.1 percentage points, 95% paired bootstrap interval -46.2 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next is ahead of evren-qwen3-vl-30b-64k by 7.7 percentage points on 26 common tasks (95% paired bootstrap interval +2.6 to +15.4; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3-vl-30b-64k and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +0.0 percentage points, 95% paired bootstrap interval +0.0 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-qwen3-vl-30b-64k by 30.8 percentage points on 26 common tasks (95% paired bootstrap interval +15.4 to +50.0; Holm-adjusted McNemar p = 0.406).
+- evren-qwen3-vl-30b-64k and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -23.1 percentage points, 95% paired bootstrap interval -46.2 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next and evren-qwen3.8-flash-next-think are not distinguishable on 6 common tasks (difference +11.1 percentage points, 95% paired bootstrap interval +0.0 to +22.2 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-qwen3.8-flash-next by 25.5 percentage points on 47 common tasks (95% paired bootstrap interval +14.9 to +37.6; Holm-adjusted McNemar p = 0.028).
+- evren-qwen3.8-flash-next and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference -12.8 percentage points, 95% paired bootstrap interval -30.8 to +2.6 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k is ahead of evren-qwen3.8-flash-next-think by 50.0 percentage points on 6 common tasks (95% paired bootstrap interval +16.7 to +83.3; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think and evren-qwen3.8-flash-next-think-low are not distinguishable on 6 common tasks (difference -33.3 percentage points, 95% paired bootstrap interval -66.7 to +0.0 includes 0; Holm-adjusted McNemar p = 1.000).
+- evren-qwen3.8-flash-next-think-64k and evren-qwen3.8-flash-next-think-low are not distinguishable on 13 common tasks (difference +23.1 percentage points, 95% paired bootstrap interval +0.0 to +46.2 includes 0; Holm-adjusted McNemar p = 1.000).
+
+Smallest detectable difference between two models with 50 tasks (paired, two-sided 5%, 80% power): about 12 to 28 percentage points, depending on how strongly the two models agree task by task.
+
+PROVISIONAL: incomplete or non-official data; see `rsbench report` for coverage.

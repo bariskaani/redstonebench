@@ -1,0 +1,416 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "025079c3d1ff3606",
+ "model_label": "evren-qwen3.8-flash-next",
+ "model_id": "qwen3.8-flash-next",
+ "response_model": "qwen3.8-flash-next",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T21",
+ "task_id": "T21",
+ "category": "C",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_INERT",
+ "message": "17 of 20 subtests failed; first: mixed/01 rising edge at 60: bit 0: expected 1 transition(s), saw 0 at []",
+ "subtests_total": 20,
+ "subtests_passed": 3,
+ "failure_labels": {
+  "F_WRONG_VALUE": 17
+ },
+ "candidate_sha256": "4c4425b6d953414f9eee18343fcb4b571c96b3af934975c4a88b567e31ccfa82",
+ "schema_version": "1.0",
+ "prompt_sha256": "115e7e812a2d4caf3a032f895d84970eaacb433525d35a7ade8570782e99f80e",
+ "raw_path": "evren-qwen3.8-flash-next/primary/BUILD/T21/s2.raw.txt",
+ "raw_sha256": "0fbb921b61020315c1c7d5e9df0cb0083628e98ae0a3f415783965983ae0a7a3",
+ "generation_params": {
+  "model": "qwen3.8-flash-next",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-01T04:06:57Z",
+ "usage": {
+  "input_tokens": 3315,
+  "output_tokens": 2504,
+  "reasoning_tokens": 0,
+  "total_tokens": 5819
+ },
+ "latency_s": 31.73,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 32,
+  "bounding_box": [
+   32,
+   1,
+   1
+  ],
+  "bounding_box_volume": 32,
+  "worst_latency_gt": null
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 30,
+   "source": "fenced_json"
+  },
+  "schema_version": "1.0",
+  "kind": "blocks",
+  "declared_blocks": 30
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "4c4425b6d953414f9eee18343fcb4b571c96b3af934975c4a88b567e31ccfa82",
+  "declared_blocks": 30,
+  "base_blocks": 0,
+  "setblock_changed": 30,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     5,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     8,
+     0,
+     1
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     10,
+     0,
+     1
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 30,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.05463180000151624
+ },
+ "subtests": [
+  {
+   "name": "mixed/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "mixed/01 rising edge at 60",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/02 falling edge at 100",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 100, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/03 rising edge at 160",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/04 falling edge at 260",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 260, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/05 rising edge at 320",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/06 falling edge at 380",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 380, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/07 rising edge at 480",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "minimum spacing/01 rising edge at 60",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/02 falling edge at 100",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 100, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/03 rising edge at 140",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/04 falling edge at 180",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 180, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/05 rising edge at 220",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/06 falling edge at 260",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 260, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "long levels/01 rising edge at 80",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/02 falling edge at 380",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 380, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/03 rising edge at 680",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0: expected 1 transition(s), saw 0 at []",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/04 falling edge at 720",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "bit 0 is 0 at sample 720, expected 1",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "mixed",
+   "samples": 600,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "ba72fca695cffbbc8f27c3c7402c93abc11027de139927cc8538233d6284aa0f",
+   "snapshots": {},
+   "subtests_failed": [
+    "mixed/01 rising edge at 60",
+    "mixed/02 falling edge at 100",
+    "mixed/03 rising edge at 160",
+    "mixed/04 falling edge at 260",
+    "mixed/05 rising edge at 320",
+    "mixed/06 falling edge at 380",
+    "mixed/07 rising edge at 480"
+   ]
+  },
+  {
+   "name": "minimum spacing",
+   "samples": 380,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "d771d628fe7e910b3fda9f8dd5eb369f62f2e7e593a6eaa520bc468f1a5327fa",
+   "snapshots": {},
+   "subtests_failed": [
+    "minimum spacing/01 rising edge at 60",
+    "minimum spacing/02 falling edge at 100",
+    "minimum spacing/03 rising edge at 140",
+    "minimum spacing/04 falling edge at 180",
+    "minimum spacing/05 rising edge at 220",
+    "minimum spacing/06 falling edge at 260"
+   ]
+  },
+  {
+   "name": "long levels",
+   "samples": 840,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "d513a8092752df181b99b07e59767e6df831310969e120bc4a4733d1ed807267",
+   "snapshots": {},
+   "subtests_failed": [
+    "long levels/01 rising edge at 80",
+    "long levels/02 falling edge at 380",
+    "long levels/03 rising edge at 680",
+    "long levels/04 falling edge at 720"
+   ]
+  }
+ ],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 2920,
+  "wall_s": 0.379
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "b999d262d98081a34f189ef0c35c7b5798e1e44b7b62b0e55d5d20a40e9292f1"
+ },
+ "evaluated_utc": "2026-12-01T21:40:08+00:00",
+ "edited_count": 0
+}

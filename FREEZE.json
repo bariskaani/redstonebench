@@ -1,0 +1,31 @@
+{
+  "benchmark": "RedstoneBench",
+  "frozen_utc": "2026-12-01T21:37:09+00:00",
+  "versions": {
+    "benchmark": "1.0",
+    "interface": "1.0",
+    "dataset": "1.0",
+    "harness": "0.1.0",
+    "rules_card": "1.0",
+    "palette": "1.0",
+    "minecraft": "1.21.5"
+  },
+  "dataset_version": "1.0",
+  "harness_commit": "821e6540a3ee5f29fca9fa4c025f6f8b049c765f",
+  "unverified_allowed": false,
+  "hashes": {
+    "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+    "tasks_sha256": "287e1117a7f32746a6215e746715f0047fbc44e517ac13c3b2345409bb2d2e40",
+    "fixtures_sha256": "cb19d0595f6d7db505f0bd7289b883964336d53c100ea0ea059ac937ba3ae0ab",
+    "prompts_sha256": "0bdb555570d0dcbe4ed98ccc59697bc6dcd033f509d0e8e29be77339d48ebff5",
+    "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+    "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+    "palette_sha256": "bfea2c1bb6bebdca163412b6ec6dc2cc490c6faf3871e15df311886a8d578e6b",
+    "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+    "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+    "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+    "calibration_results_sha256": "1be43c0e88e9b7df4128aacad728c4a6812a39136e0a4ed2ea90cece083f474a",
+    "calibration_environment_sha256": "cccbd8becd545ad748cd23f67f1e54560e0411dee58975767d89dcd29e48ef73",
+    "validation_sha256": "7d7ebb8e304911874f35cea088343c77c9eaa526b5a0f5ab96822fcd42667d59"
+  }
+}

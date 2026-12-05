@@ -1,0 +1,529 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "2701d7f786dd1912",
+ "model_label": "evren-gemma-4-31b-think",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T38",
+ "task_id": "T38",
+ "category": "D",
+ "condition": {
+  "card": "off",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "card-off"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_WRONG_VALUE",
+ "message": "6 of 8 subtests failed; first: v001: expected 1 in [210,220), saw [17] (first wrong sample 210)",
+ "subtests_total": 8,
+ "subtests_passed": 2,
+ "failure_labels": {
+  "F_WRONG_VALUE": 6
+ },
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "2d9dfb8984b1f18d323e3e93487744a9ee293f2229f8559ebb2c1af30d134b90",
+ "raw_path": "evren-gemma-4-31b-think/card-off/REPAIR/T38/s0.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  }
+ },
+ "response_timestamp_utc": "2026-12-01T04:09:13Z",
+ "usage": {
+  "input_tokens": 5780,
+  "output_tokens": 4857,
+  "reasoning_tokens": 4721,
+  "total_tokens": 10637
+ },
+ "latency_s": 321.665,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 135,
+  "bounding_box": [
+   32,
+   1,
+   20
+  ],
+  "bounding_box_volume": 640,
+  "worst_latency_gt": 52
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 136,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 136
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 136,
+  "base_blocks": 135,
+  "setblock_changed": 137,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 136,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.09321659999841359,
+  "wakeups_count": 59,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "v000",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v001",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [210,220), saw [17] (first wrong sample 210)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "v002",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [320,330), saw [17] (first wrong sample 320)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "v003",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v004",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [540,550), saw [0] (first wrong sample 540)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v005",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [650,660), saw [17] (first wrong sample 650)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v006",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [760,770), saw [17] (first wrong sample 760)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "v007",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 17 in [870,880), saw [16] (first wrong sample 870)",
+   "wrong_bits": 1,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "ascending",
+   "samples": 880,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     130,
+     17
+    ],
+    [
+     240,
+     0
+    ],
+    [
+     256,
+     17
+    ],
+    [
+     350,
+     16
+    ],
+    [
+     452,
+     0
+    ],
+    [
+     460,
+     17
+    ],
+    [
+     476,
+     0
+    ],
+    [
+     570,
+     17
+    ],
+    [
+     680,
+     0
+    ],
+    [
+     696,
+     17
+    ],
+    [
+     790,
+     16
+    ]
+   ],
+   "trace_sha256": "2203db4bb494be463ceb3cd43f5b121e5c5672c3122fae2b1bd66cecbed54193",
+   "snapshots": {
+    "110": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "220": {
+     "mask": 17,
+     "analog": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ]
+    },
+    "330": {
+     "mask": 17,
+     "analog": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ]
+    },
+    "440": {
+     "mask": 16,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0
+     ]
+    },
+    "550": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "660": {
+     "mask": 17,
+     "analog": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ]
+    },
+    "770": {
+     "mask": 17,
+     "analog": [
+      2,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ]
+    },
+    "880": {
+     "mask": 16,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "subtests_failed": [
+    "v001",
+    "v002",
+    "v004",
+    "v005",
+    "v006",
+    "v007"
+   ]
+  },
+  {
+   "name": "repeated",
+   "samples": 1760,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     240,
+     17
+    ],
+    [
+     460,
+     0
+    ],
+    [
+     476,
+     17
+    ],
+    [
+     680,
+     16
+    ],
+    [
+     892,
+     0
+    ],
+    [
+     900,
+     17
+    ],
+    [
+     916,
+     0
+    ],
+    [
+     1120,
+     17
+    ],
+    [
+     1340,
+     0
+    ],
+    [
+     1356,
+     17
+    ],
+    [
+     1560,
+     16
+    ]
+   ],
+   "trace_sha256": "1ebbb048ec839e79a5b356a92b57df2f7a2210e8da18e581718cdd8e40f8b9ab",
+   "snapshots": {},
+   "subtests_failed": [
+    "v001",
+    "v002",
+    "v004",
+    "v005",
+    "v006",
+    "v007"
+   ]
+  },
+  {
+   "name": "shuffled",
+   "samples": 880,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     17
+    ],
+    [
+     130,
+     0
+    ],
+    [
+     350,
+     17
+    ],
+    [
+     366,
+     16
+    ],
+    [
+     468,
+     0
+    ],
+    [
+     476,
+     17
+    ],
+    [
+     570,
+     0
+    ],
+    [
+     586,
+     17
+    ],
+    [
+     790,
+     16
+    ]
+   ],
+   "trace_sha256": "1dcc8b4a4eda057e243d6ec65d8303b010a8ed804db25d4c5c0b074a0a3bd9cc",
+   "snapshots": {},
+   "subtests_failed": [
+    "v005",
+    "v004",
+    "v001",
+    "v006",
+    "v002",
+    "v007"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "ascending/v000": 0,
+   "ascending/v001": null,
+   "ascending/v002": null,
+   "ascending/v003": 20,
+   "ascending/v004": null,
+   "ascending/v005": null,
+   "ascending/v006": null,
+   "ascending/v007": null,
+   "repeated/v000": 0,
+   "repeated/v001": null,
+   "repeated/v002": null,
+   "repeated/v003": 0,
+   "repeated/v004": null,
+   "repeated/v005": null,
+   "repeated/v006": null,
+   "repeated/v007": null,
+   "shuffled/v005": null,
+   "shuffled/v000": 20,
+   "shuffled/v004": null,
+   "shuffled/v003": 36,
+   "shuffled/v001": null,
+   "shuffled/v006": null,
+   "shuffled/v002": null,
+   "shuffled/v007": null
+  },
+  "worst_gt": 36,
+  "unsettled_checks": 18
+ },
+ "durations": {
+  "game_ticks": 4620,
+  "wall_s": 0.636
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "7795e732f0bb79577cb81774d057f6a4cffda5f52e9b3d8350ceafeaf46d0718"
+ },
+ "evaluated_utc": "2026-12-01T21:47:00+00:00",
+ "edited_count": 2
+}

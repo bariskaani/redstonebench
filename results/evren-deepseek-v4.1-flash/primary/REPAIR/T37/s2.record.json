@@ -1,0 +1,320 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "d846f7c84060c0e8",
+ "model_label": "evren-deepseek-v4.1-flash",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T37",
+ "task_id": "T37",
+ "category": "D",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 4,
+ "subtests_passed": 4,
+ "failure_labels": {},
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "e901c7e6f461511f7f297daf555b0961b996811046e434c4462148ff84344830",
+ "raw_path": "evren-deepseek-v4.1-flash/primary/REPAIR/T37/s2.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-02T04:03:15Z",
+ "usage": {
+  "input_tokens": 4855,
+  "output_tokens": 2016,
+  "reasoning_tokens": 0,
+  "total_tokens": 6871
+ },
+ "latency_s": 52.8,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 56,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 8
+ },
+ "reference": {
+  "block_count": 56,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 8
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 56,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 56
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 56,
+  "base_blocks": 56,
+  "setblock_changed": 57,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 56,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.06496699999843258,
+  "wakeups_count": 10,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "v000",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v001",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v002",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v003",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "ascending",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     228,
+     1
+    ],
+    [
+     338,
+     0
+    ]
+   ],
+   "trace_sha256": "526b7cff1f5a9c2faaf1f9846eda96dd0da54d7c9e920578a5bc3151128f1c64",
+   "snapshots": {
+    "110": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "220": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "330": {
+     "mask": 1,
+     "analog": [
+      13,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "440": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "subtests_failed": []
+  },
+  {
+   "name": "repeated",
+   "samples": 880,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     448,
+     1
+    ],
+    [
+     668,
+     0
+    ]
+   ],
+   "trace_sha256": "ae59e6aeaa92cf301f3053f6e94e1078a556c28f73d255def92c571bf631f625",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "shuffled",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     116,
+     1
+    ],
+    [
+     226,
+     0
+    ]
+   ],
+   "trace_sha256": "7b30cf7116e7a409d76a31cd4e9d119eb7ac882ad9c6a5034a5948c5a27fa647",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "ascending/v000": 0,
+   "ascending/v001": 0,
+   "ascending/v002": 8,
+   "ascending/v003": 8,
+   "repeated/v000": 0,
+   "repeated/v001": 0,
+   "repeated/v002": 0,
+   "repeated/v003": 0,
+   "shuffled/v000": 0,
+   "shuffled/v002": 6,
+   "shuffled/v001": 6,
+   "shuffled/v003": 0
+  },
+  "worst_gt": 8,
+  "unsettled_checks": 0
+ },
+ "durations": {
+  "game_ticks": 2860,
+  "wall_s": 0.391
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "8b81ff8e395d6817628021ec0dcf44d416f0af66c8ea0cec6afffe63444f1a6f"
+ },
+ "evaluated_utc": "2026-12-02T04:16:33+00:00",
+ "edited_count": 1
+}

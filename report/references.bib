@@ -1,0 +1,912 @@
+% =====================================================================
+% RedstoneBench -- references.bib
+% Groups
+%   1. Closest prior work (Minecraft / redstone / game-based benchmarks)
+%  1b. Checked and ruled out as overlaps (context only)
+%   2. Circuit and hardware-design benchmarks
+%   3. Execution-based evaluation and pass-at-k
+%   4. Statistics used for scoring
+%   5. Benchmark design, validity, documentation, contamination
+%   6. Spatial-reasoning benchmarks (for the READ / VISION tracks)
+%   7. Digital-logic textbooks
+%   8. Minecraft: official and technical documentation
+%   9. Software used by the harness
+%  10. Model providers and hosting
+% =====================================================================
+
+
+% ---------------------------------------------------------------------
+% 1. Closest prior work
+% ---------------------------------------------------------------------
+
+@misc{zhou2026scicrafter,
+  title         = {Can Current Agents Close the Discovery-to-Application Gap? {A} Case Study in {Minecraft}},
+  author        = {Zhou, Ziheng and Tang, Huacong and Zhang, Jinyuan and Lin, Haowei and Yang, Bangcheng and Long, Qian and Sun, Fang and Sun, Yizhou and Liang, Yitao and Wu, Ying Nian and Terzopoulos, Demetri and Gao, Xiaofeng},
+  year          = {2026},
+  eprint        = {2604.24697},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2604.24697},
+  annote        = {Agents solve 25 redstone timing tasks. They receive feedback from tick-level lamp states and may use up to 50 verification trials per task.}
+}
+
+@misc{minebench,
+  title        = {{MineBench}},
+  author       = {Alam, Ammaar},
+  year         = {2026},
+  howpublished = {\url{https://minebench.ai/}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Voters compare pairs of voxel builds. The implementation supports coordinate JSON and a tool mode and ranks builds with a Bradley--Terry model.}
+}
+
+@misc{mcbench,
+  title        = {{MC-Bench}: {Minecraft} Benchmark},
+  author       = {{MC-Bench contributors}},
+  year         = {2025},
+  howpublished = {\url{https://github.com/mc-bench}},
+  note         = {Accessed 2026-12-05.},
+  annote       = {The project code implements human voting on Minecraft builds. The original project domain was unavailable on 2026-12-05.}
+}
+
+@inproceedings{wei2025mineanybuild,
+  title         = {{MineAnyBuild}: Benchmarking Spatial Planning for Open-world {AI} Agents},
+  author        = {Wei, Ziming and Lin, Bingqian and Jiao, Zijian and Nie, Yunshuang and Ma, Liang and Liu, Yuecheng and Zhuang, Yuzheng and Liang, Xiaodan},
+  booktitle     = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025), Datasets and Benchmarks Track},
+  year          = {2025},
+  eprint        = {2505.20148},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2505.20148},
+  annote        = {4,000 spatial-planning building tasks in Minecraft; reports orientation errors. Structure, not circuit behaviour.}
+}
+
+@misc{lee2026mineceraft,
+  title         = {{MineCEraft}: Evaluating Language Models as Construction Engineers in the World of {Minecraft}},
+  author        = {Lee, Sewoong and Sidhu, Risham and Hockenmaier, Julia and Jung, Yoonhwa},
+  year          = {2026},
+  eprint        = {2608.28884},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2608.28884},
+  annote        = {Construction-engineering instructions with programmatically verifiable geometry, material and physical constraints.}
+}
+
+@inproceedings{madge2024builder,
+  title         = {A {LLM} Benchmark based on the {Minecraft} Builder Dialog Agent Task},
+  author        = {Madge, Chris and Poesio, Massimo},
+  booktitle     = {Proceedings of the 28th Workshop on the Semantics and Pragmatics of Dialogue (SemDial 2024), Poster Abstracts},
+  address       = {Trento, Italy},
+  year          = {2024},
+  eprint        = {2407.12734},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2407.12734},
+  annote        = {Text-only block placement; shows LLMs confuse the +Z = south convention. Motivates stating the coordinate convention explicitly in prompts.}
+}
+
+@inproceedings{hopkins2025fle,
+  title         = {Factorio Learning Environment},
+  author        = {Hopkins, Jack and Bakler, Mart and Khan, Akbir},
+  booktitle     = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025), Datasets and Benchmarks Track},
+  year          = {2025},
+  eprint        = {2503.09617},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2503.09617},
+  annote        = {Game-based, execution-verified agentic benchmark (factory automation). Related in spirit; different game, agentic, no logic circuits.}
+}
+
+@inproceedings{fan2022minedojo,
+  title         = {{MineDojo}: Building Open-Ended Embodied Agents with Internet-Scale Knowledge},
+  author        = {Fan, Linxi and Wang, Guanzhi and Jiang, Yunfan and Mandlekar, Ajay and Yang, Yuncong and Zhu, Haoyi and Tang, Andrew and Huang, De-An and Zhu, Yuke and Anandkumar, Anima},
+  booktitle     = {Advances in Neural Information Processing Systems 35 (NeurIPS 2022), Datasets and Benchmarks Track},
+  year          = {2022},
+  eprint        = {2206.08853},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2206.08853},
+  annote        = {Background: Minecraft as an agent benchmark (exploration, crafting). No functional circuit verification.}
+}
+
+@misc{wang2023voyager,
+  title         = {Voyager: An Open-Ended Embodied Agent with Large Language Models},
+  author        = {Wang, Guanzhi and Xie, Yuqi and Jiang, Yunfan and Mandlekar, Ajay and Xiao, Chaowei and Zhu, Yuke and Fan, Linxi and Anandkumar, Anima},
+  year          = {2023},
+  eprint        = {2305.16291},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2305.16291},
+  annote        = {Background: LLM agent in Minecraft. Not a circuit benchmark.}
+}
+
+@misc{zhu2023gitm,
+  title         = {Ghost in the {Minecraft}: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory},
+  author        = {Zhu, Xizhou and others},
+  year          = {2023},
+  eprint        = {2305.17144},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2305.17144},
+  annote        = {Background: mentions a redstone circuit only as a demo application.}
+}
+
+@article{cruzgarcia2026digitaltwin,
+  title   = {Digital Twin for Designing Logic Gates in {Minecraft} Through Automated Circuit Verification and Real-Time Simulation},
+  author  = {{Cruz Garc{\'i}a}, David and {Alonso Correa}, Isabel and {Garc{\'i}a Gonz{\'a}lez}, Sergio and {{\'A}lvarez S{\'a}nchez}, Arturo and {Villarrubia Gonz{\'a}lez}, Gabriel},
+  journal = {Electronics},
+  volume  = {15},
+  number  = {3},
+  pages   = {499},
+  year    = {2026},
+  doi     = {10.3390/electronics15030499},
+  url     = {https://www.mdpi.com/2079-9292/15/3/499},
+  annote  = {A Spigot/Paper plugin automatically verifies logic gates built by human students in Minecraft. Precedent for automated redstone-logic verification; not an LLM benchmark.}
+}
+
+
+% ---------------------------------------------------------------------
+% 1b. Checked and ruled out as overlaps (cite only as context)
+% ---------------------------------------------------------------------
+
+@inproceedings{park2026orak,
+  title         = {Orak: A Foundational Benchmark for Training and Evaluating {LLM} Agents on Diverse Video Games},
+  author        = {Park, Dongmin and Kim, Minkyu and Choi, Beongjun and others},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2026},
+  eprint        = {2506.03610},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2506.03610},
+  annote        = {LLM agents playing 12 video games; Minecraft appears as an item-crafting task. No redstone and no circuit verification.}
+}
+
+@misc{schipper2025pillagerbench,
+  title         = {{PillagerBench}: Benchmarking {LLM}-Based Agents in Competitive {Minecraft} Team Environments},
+  author        = {Schipper, Olivier and Zhang, Yudi and Du, Yali and Pechenizkiy, Mykola and Fang, Meng},
+  year          = {2025},
+  eprint        = {2509.06235},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2509.06235},
+  annote        = {Team-versus-team competitive Minecraft scenarios for multi-agent systems. No redstone circuits.}
+}
+
+@misc{ravishankara2026circuchain,
+  title         = {{CircuChain}: Disentangling Competence and Compliance in {LLM} Circuit Analysis},
+  author        = {Ravishankara, Mayank},
+  year          = {2026},
+  eprint        = {2602.15037},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2602.15037},
+  annote        = {Text-only netlist analysis of linear DC circuits, graded against SPICE. Analysis of real circuits, not construction in a 3D medium.}
+}
+
+@misc{alhasan2026circuitlm,
+  title         = {{CircuitLM}: A Multi-Agent {LLM}-Aided Design Framework for Generating Circuit Schematics from Natural Language Prompts},
+  author        = {Al Hasan, Khandakar Shakib and Raiyan, Syed Rifat and Alvee, Hasin Mahtab and Sadik, Wahid},
+  year          = {2026},
+  eprint        = {2601.04505},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2601.04505},
+  annote        = {Natural language to circuit schematics for real electronics. Related task family, different medium and no in-game execution.}
+}
+
+@misc{luo2026schgen,
+  title         = {{SchGen}: {PCB} Schematic Generation with Semantic-Grounded Code Representations},
+  author        = {Luo, Qinpei and Ma, Ruichun and Zhang, Xinyu and Qiu, Lili},
+  year          = {2026},
+  eprint        = {2605.30345},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2605.30345},
+  annote        = {Generates KiCad PCB schematics through code; checked by electrical-rule checks and netlist accuracy. Real electronics, not redstone.}
+}
+
+@misc{redstonery,
+  title        = {Redstonery},
+  author       = {{mineTomek}},
+  howpublished = {\url{https://github.com/mineTomek/Redstonery}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {The project README describes a teaching platform with interactive redstone simulations and lessons.}
+}
+
+@misc{minecraftredstonemcp,
+  title        = {Minecraft Redstone ({MCP} server extension)},
+  author       = {{MCP Market listing}},
+  howpublished = {\url{https://mcpmarket.com/server/minecraft-redstone}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Tooling that lets AI agents design, simulate and place redstone circuits. Shows interest in the area; it is not an evaluation.}
+}
+
+@misc{craftgpt,
+  title        = {{CraftGPT}: a language model built in {Minecraft}},
+  author       = {{Digital Watch Observatory}},
+  howpublished = {\url{https://dig.watch/updates/craftgpt-language-model-built-in-minecraft}},
+  note         = {Accessed 2026-11-12.},
+  annote       = {Accessed 2026-11-12. News item on Sammyuri's language model made of redstone (about 439 million blocks). The reverse direction: a model built from redstone, not a model evaluated on redstone.}
+}
+
+% ---------------------------------------------------------------------
+% 2. Circuit and hardware-design benchmarks
+% ---------------------------------------------------------------------
+
+@inproceedings{liu2023verilogeval,
+  title         = {{VerilogEval}: Evaluating Large Language Models for {Verilog} Code Generation},
+  author        = {Liu, Mingjie and Pinckney, Nathaniel and Khailany, Brucek and Ren, Haoxing},
+  booktitle     = {2023 IEEE/ACM International Conference on Computer Aided Design (ICCAD)},
+  year          = {2023},
+  eprint        = {2309.07544},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2309.07544},
+  annote        = {HDL generation checked by simulation. Same logic content as ours, but text HDL instead of a 3D physical layout.}
+}
+
+@inproceedings{lu2024rtllm,
+  title         = {{RTLLM}: An Open-Source Benchmark for Design {RTL} Generation with Large Language Model},
+  author        = {Lu, Yao and Liu, Shang and Zhang, Qijun and Xie, Zhiyao},
+  booktitle     = {29th Asia and South Pacific Design Automation Conference (ASP-DAC)},
+  year          = {2024},
+  eprint        = {2308.05345},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2308.05345},
+  annote        = {RTL generation benchmark; syntax, function and design-quality metrics. Model for reporting efficiency separately from correctness.}
+}
+
+@misc{zhao2025mmcircuiteval,
+  title         = {{MMCircuitEval}: A Comprehensive Multimodal Circuit-Focused Benchmark for Evaluating {LLMs}},
+  author        = {Zhao, Chenchen and Shi, Zhengyuan and Wen, Xiangyu and others},
+  year          = {2025},
+  eprint        = {2507.19525},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2507.19525},
+  annote        = {Multimodal circuit question answering across EDA stages. QA, not generation plus execution.}
+}
+
+
+% ---------------------------------------------------------------------
+% 3. Execution-based evaluation and pass-at-k
+% ---------------------------------------------------------------------
+
+@misc{chen2021codex,
+  title         = {Evaluating Large Language Models Trained on Code},
+  author        = {Chen, Mark and Tworek, Jerry and Jun, Heewoo and Yuan, Qiming and others},
+  year          = {2021},
+  eprint        = {2107.03374},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2107.03374},
+  annote        = {HumanEval and the unbiased pass@k estimator used in our scoring.}
+}
+
+@inproceedings{jimenez2024swebench,
+  title         = {{SWE-bench}: Can Language Models Resolve Real-World {GitHub} Issues?},
+  author        = {Jimenez, Carlos E. and Yang, John and Wettig, Alexander and Yao, Shunyu and Pei, Kexin and Press, Ofir and Narasimhan, Karthik},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2024},
+  eprint        = {2310.06770},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2310.06770},
+  annote        = {Execution-verified benchmark with a public leaderboard and an offline harness; the hosting pattern we follow.}
+}
+
+
+% ---------------------------------------------------------------------
+% 4. Statistics used for scoring
+% ---------------------------------------------------------------------
+
+@misc{miller2024errorbars,
+  title         = {Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations},
+  author        = {Miller, Evan},
+  year          = {2024},
+  eprint        = {2411.00640},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2411.00640},
+  annote        = {Standard errors, clustered standard errors, paired differences and power analysis for LLM evals. Basis of our uncertainty reporting.}
+}
+
+@article{mcnemar1947,
+  title   = {Note on the sampling error of the difference between correlated proportions or percentages},
+  author  = {McNemar, Quinn},
+  journal = {Psychometrika},
+  volume  = {12},
+  number  = {2},
+  pages   = {153--157},
+  year    = {1947},
+  doi     = {10.1007/BF02295996},
+  annote  = {McNemar test for paired pass/fail comparison of two models on the same tasks.}
+}
+
+@article{holm1979,
+  title   = {A simple sequentially rejective multiple test procedure},
+  author  = {Holm, Sture},
+  journal = {Scandinavian Journal of Statistics},
+  volume  = {6},
+  number  = {2},
+  pages   = {65--70},
+  year    = {1979},
+  annote  = {Holm correction for comparing several model pairs.}
+}
+
+@article{wilson1927,
+  title   = {Probable inference, the law of succession, and statistical inference},
+  author  = {Wilson, Edwin B.},
+  journal = {Journal of the American Statistical Association},
+  volume  = {22},
+  number  = {158},
+  pages   = {209--212},
+  year    = {1927},
+  doi     = {10.1080/01621459.1927.10502953},
+  annote  = {Wilson score interval for a pass rate when there is one sample per task.}
+}
+
+@article{efron1979,
+  title   = {Bootstrap methods: Another look at the jackknife},
+  author  = {Efron, Bradley},
+  journal = {The Annals of Statistics},
+  volume  = {7},
+  number  = {1},
+  pages   = {1--26},
+  year    = {1979},
+  doi     = {10.1214/aos/1176344552},
+  annote  = {Bootstrap; we resample tasks to get confidence intervals.}
+}
+
+@article{dietterich1998,
+  title   = {Approximate statistical tests for comparing supervised classification learning algorithms},
+  author  = {Dietterich, Thomas G.},
+  journal = {Neural Computation},
+  volume  = {10},
+  number  = {7},
+  pages   = {1895--1923},
+  year    = {1998},
+  doi     = {10.1162/089976698300017197},
+  annote  = {Why McNemar's test suits comparing two systems evaluated on one test set.}
+}
+
+
+% ---------------------------------------------------------------------
+% 5. Benchmark design, validity, documentation, contamination
+% ---------------------------------------------------------------------
+
+@inproceedings{reuel2024betterbench,
+  title         = {{BetterBench}: Assessing {AI} Benchmarks, Uncovering Issues, and Establishing Best Practices},
+  author        = {Reuel, Anka and Hardy, Amelia and Smith, Chandler and Lamparth, Max and Hardy, Malcolm and Kochenderfer, Mykel J.},
+  booktitle     = {Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track},
+  year          = {2024},
+  eprint        = {2411.12990},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2411.12990},
+  annote        = {46 best practices over the benchmark lifecycle; notes that most benchmarks report no statistical significance. Use its checklist as a self-audit.}
+}
+
+@inproceedings{bean2025construct,
+  title         = {Measuring what Matters: Construct Validity in Large Language Model Benchmarks},
+  author        = {Bean, Andrew M. and Kearns, Ryan Othniel and Romanou, Angelika and Hafner, Franziska Sofia and Mayne, Harry and others},
+  booktitle     = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025), Datasets and Benchmarks Track},
+  year          = {2025},
+  eprint        = {2511.04703},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2511.04703},
+  annote        = {Review of 445 LLM benchmarks; eight recommendations for construct validity. Supports defining the measured construct precisely.}
+}
+
+@inproceedings{raji2021everything,
+  title         = {{AI} and the Everything in the Whole Wide World Benchmark},
+  author        = {Raji, Inioluwa Deborah and Bender, Emily M. and Paullada, Amandalynne and Denton, Emily and Hanna, Alex},
+  booktitle     = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks 1 (NeurIPS Datasets and Benchmarks 2021)},
+  year          = {2021},
+  eprint        = {2111.15366},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2111.15366},
+  annote        = {Why a benchmark should claim a narrow, well-defined capability rather than general ability.}
+}
+
+@article{gebru2021datasheets,
+  title   = {Datasheets for Datasets},
+  author  = {Gebru, Timnit and Morgenstern, Jamie and Vecchione, Briana and Vaughan, Jennifer Wortman and Wallach, Hanna and Daum{\'e} III, Hal and Crawford, Kate},
+  journal = {Communications of the ACM},
+  volume  = {64},
+  number  = {12},
+  pages   = {86--92},
+  year    = {2021},
+  doi     = {10.1145/3458723},
+  annote  = {Template for the dataset card.}
+}
+
+@article{srivastava2023bigbench,
+  title         = {Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models},
+  author        = {Srivastava, Aarohi and others},
+  journal       = {Transactions on Machine Learning Research},
+  year          = {2023},
+  eprint        = {2206.04615},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2206.04615},
+  annote        = {BIG-bench; origin of the canary-string practice against training-data contamination.}
+}
+
+@inproceedings{sclar2024sensitivity,
+  title         = {Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How {I} learned to start worrying about prompt formatting},
+  author        = {Sclar, Melanie and Choi, Yejin and Tsvetkov, Yulia and Suhr, Alane},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2024},
+  eprint        = {2310.11324},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2310.11324},
+  annote        = {Prompt-format sensitivity; reason for byte-identical, hashed prompts across models.}
+}
+
+@misc{hfdatasetcards,
+  title        = {Dataset Cards},
+  author       = {{Hugging Face}},
+  howpublished = {\url{https://huggingface.co/docs/hub/datasets-cards}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Layout for the dataset card.}
+}
+
+@misc{croissant,
+  title        = {Croissant: a metadata format for {ML}-ready datasets},
+  author       = {{MLCommons}},
+  howpublished = {\url{https://github.com/mlcommons/croissant}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Optional machine-readable dataset metadata.}
+}
+
+
+% ---------------------------------------------------------------------
+% 6. Spatial-reasoning benchmarks (READ / VISION tracks)
+% ---------------------------------------------------------------------
+
+@inproceedings{yang2025vsibench,
+  title         = {Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces},
+  author        = {Yang, Jihan and Yang, Shusheng and Gupta, Anjali W. and Han, Rilyn and Fei-Fei, Li and Xie, Saining},
+  booktitle     = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year          = {2025},
+  eprint        = {2412.14171},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2412.14171},
+  annote        = {VSI-Bench: video-based visual-spatial question answering. Contrast: ours grades spatial understanding by executed behaviour.}
+}
+
+@inproceedings{wang2024spatialeval,
+  title         = {Is A Picture Worth A Thousand Words? {D}elving Into Spatial Reasoning for Vision Language Models},
+  author        = {Wang, Jiayu and Ming, Yifei and Shi, Zhenmei and Vineet, Vibhav and Wang, Xin and Li, Yixuan and Joshi, Neel},
+  booktitle     = {Advances in Neural Information Processing Systems 37 (NeurIPS 2024)},
+  year          = {2024},
+  eprint        = {2406.14852},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2406.14852},
+  annote        = {SpatialEval: text-only vs vision-only vs vision-text inputs. Model for our text / image / text+image ablation.}
+}
+
+@inproceedings{shi2022stepgame,
+  title         = {{StepGame}: A New Benchmark for Robust Multi-Hop Spatial Reasoning in Texts},
+  author        = {Shi, Zhengxiang and Zhang, Qiang and Lipani, Aldo},
+  booktitle     = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year          = {2022},
+  eprint        = {2204.08292},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2204.08292},
+  annote        = {Text-only spatial reasoning benchmark; background for the READ track.}
+}
+
+@inproceedings{valmeekam2023planbench,
+  title         = {{PlanBench}: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change},
+  author        = {Valmeekam, Karthik and Marquez, Matthew and Olmo, Alberto and Sreedharan, Sarath and Kambhampati, Subbarao},
+  booktitle     = {Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track},
+  year          = {2023},
+  eprint        = {2206.10498},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2206.10498},
+  annote        = {Blocksworld-style planning with automatic verification; background.}
+}
+
+
+% ---------------------------------------------------------------------
+% 7. Digital-logic textbooks
+% ---------------------------------------------------------------------
+
+@book{mano2018digital,
+  title     = {Digital Design: With an Introduction to the {Verilog HDL}, {VHDL}, and {SystemVerilog}},
+  author    = {Mano, M. Morris and Ciletti, Michael D.},
+  edition   = {6},
+  publisher = {Pearson},
+  year      = {2018},
+  annote    = {Gates, adders, comparators, latches, flip-flops, counters: the functions behind tasks 01--50.}
+}
+
+@book{harris2012digital,
+  title     = {Digital Design and Computer Architecture},
+  author    = {Harris, David Money and Harris, Sarah L.},
+  edition   = {2},
+  publisher = {Morgan Kaufmann},
+  year      = {2012},
+  annote    = {Combinational and sequential logic, timing, finite-state machines, ALU design.}
+}
+
+
+% ---------------------------------------------------------------------
+% 8. Minecraft: official and technical documentation
+% ---------------------------------------------------------------------
+
+@misc{mojangminecraft,
+  title        = {Minecraft: {Java} Edition, version 1.21.5},
+  author       = {{Mojang Studios}},
+  year         = {2025},
+  howpublished = {Video game and dedicated server software},
+  annote       = {The pinned environment. Record the server jar SHA-1 in the report.}
+}
+
+@misc{mojang2025java1215,
+  title        = {Minecraft {Java} Edition 1.21.5},
+  author       = {{Mojang Studios}},
+  year         = {2025},
+  howpublished = {\url{https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-5}},
+  annote       = {Official release notes. Source for: data pack version 71, strict placement, SNBT text components, block-entity handling in setblock/fill, the data-driven GameTest framework.}
+}
+
+@misc{mojang2024java1212,
+  title        = {Minecraft {Java} Edition 1.21.2},
+  author       = {{Mojang Studios}},
+  year         = {2024},
+  howpublished = {\url{https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-2}},
+  annote       = {Official release notes. Source for the experimental redstone-wire changes (kept OFF) and pause-when-empty-seconds.}
+}
+
+@misc{mojang2024snapshot24w34a,
+  title        = {Minecraft Snapshot 24w34a},
+  author       = {{Mojang Studios}},
+  year         = {2024},
+  howpublished = {\url{https://www.minecraft.net/en-us/article/minecraft-snapshot-24w34a}},
+  annote       = {Describes orientation- and position-dependent behaviour of default redstone wire. Reason for pinning the arena location and testing determinism.}
+}
+
+@misc{mojangeula,
+  title        = {Minecraft End User License Agreement},
+  author       = {{Mojang Studios}},
+  howpublished = {\url{https://www.minecraft.net/en-us/eula}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. The user accepts it manually; the server jar is never redistributed.}
+}
+
+@misc{mojangserverdownload,
+  title        = {Download the {Minecraft: Java Edition} server},
+  author       = {{Mojang Studios}},
+  howpublished = {\url{https://www.minecraft.net/en-us/download/server}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Official server download. For the pinned 1.21.5 jar use the version manifest: \url{https://piston-meta.mojang.com/mc/game/version_manifest_v2.json}}
+}
+
+@misc{mcwiki1215,
+  title        = {Java Edition 1.21.5},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Java_Edition_1.21.5}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Release date, Java 21 requirement, pack formats, data version.}
+}
+
+@misc{mcwikitick,
+  title        = {Commands/tick},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Commands/tick}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Syntax and behaviour of tick freeze / step / sprint / rate.}
+}
+
+@misc{mcwikirepeater,
+  title        = {Redstone Repeater},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_Repeater}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Block states (facing = direction from output side to input side), delays, locking, pulse stretching.}
+}
+
+@misc{mcwikicomparator,
+  title        = {Redstone Comparator},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_Comparator}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Compare and subtract modes, side inputs, delay.}
+}
+
+@misc{mcwikitorch,
+  title        = {Redstone Torch},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_Torch}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Inversion, 2 game-tick delay, burn-out rule.}
+}
+
+@misc{mcwikidust,
+  title        = {Redstone Dust},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_Dust}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Signal strength, connections, dot versus cross, what dust powers.}
+}
+
+@misc{mcwikilamp,
+  title        = {Redstone Lamp},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_Lamp}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Lamp turn-off delay in Java Edition; why outputs are not measured at lamps.}
+}
+
+@misc{mcwikilogic,
+  title        = {Redstone circuits/Logic},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Redstone_circuits/Logic}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Standard gate designs; background for reference circuits. See also \url{https://minecraft.wiki/w/Redstone_circuits/Pulse} for pulse circuits.}
+}
+
+@misc{mcwikipackformat,
+  title        = {Pack format},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Pack_format}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Data pack format numbers per version. See also \url{https://minecraft.wiki/w/Data_pack} for the folder structure.}
+}
+
+@misc{mcwikiserverproperties,
+  title        = {server.properties},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Server.properties}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. RCON keys, flat world settings, pause-when-empty-seconds.}
+}
+
+@misc{mcwikismp,
+  title        = {Minecraft Server Management Protocol},
+  author       = {{Minecraft Wiki contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/Minecraft_Server_Management_Protocol}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Added in 1.21.9, therefore not available in the pinned 1.21.5; RCON is the control channel.}
+}
+
+@misc{wikivgrcon,
+  title        = {{RCON}},
+  author       = {{Minecraft Wiki and wiki.vg contributors}},
+  howpublished = {\url{https://minecraft.wiki/w/RCON}},
+  note         = {Accessed 2026-12-05.},
+  annote       = {RCON packet format and response fragmentation. The page flags the 1446-byte client payload figure as potentially outdated. The harness uses that limit on the pinned server.}
+}
+
+@misc{mojiramc268324,
+  title        = {{MC-268324}: Using `/tick sprint 1t' while game ticks are frozen causes an extra tick to be executed},
+  author       = {{Mojang bug tracker}},
+  howpublished = {\url{https://bugs.mojang.com/browse/MC-268324}},
+  note         = {Accessed 2026-12-05.},
+  annote       = {The issue records the extra tick and was resolved as Works As Intended. The harness uses tick step and verifies tick counts on its pinned server.}
+}
+
+@misc{mchprs,
+  title        = {{MCHPRS}: {Minecraft} High-Performance Redstone Server},
+  author       = {{MCHPRS contributors}},
+  howpublished = {\url{https://github.com/MCHPR/MCHPRS}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Fast Rust redstone server (MIT). Only an approximate pre-check: it targets another Minecraft version and is not the vanilla server.}
+}
+
+
+% ---------------------------------------------------------------------
+% 9. Software used by the harness
+% ---------------------------------------------------------------------
+
+@misc{temurin,
+  title        = {Eclipse {Temurin} {JDK} 21},
+  author       = {{Eclipse Adoptium}},
+  howpublished = {\url{https://adoptium.net/}},
+  annote       = {Java 21 runtime for the server.}
+}
+
+@misc{mctools,
+  title        = {mctools: {Python} tools for {Minecraft} servers ({RCON} client)},
+  author       = {{mctools contributors}},
+  howpublished = {\url{https://mctools.readthedocs.io/}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Reference implementation for Minecraft server tooling. The benchmark uses its own RCON client.}
+}
+
+@misc{jsonschema,
+  title        = {{JSON} Schema},
+  author       = {{JSON Schema organisation}},
+  howpublished = {\url{https://json-schema.org/}},
+  annote       = {Specification for the submission schema.}
+}
+
+@misc{pytest,
+  title        = {pytest},
+  author       = {{pytest development team}},
+  howpublished = {\url{https://docs.pytest.org/}},
+  annote       = {Unit, schema, oracle and integration tests.}
+}
+
+@article{harris2020numpy,
+  title   = {Array programming with {NumPy}},
+  author  = {Harris, Charles R. and Millman, K. Jarrod and van der Walt, St{\'e}fan J. and others},
+  journal = {Nature},
+  volume  = {585},
+  pages   = {357--362},
+  year    = {2020},
+  doi     = {10.1038/s41586-020-2649-2},
+  annote  = {Numerical computing (bootstrap).}
+}
+
+@article{virtanen2020scipy,
+  title   = {{SciPy} 1.0: fundamental algorithms for scientific computing in {Python}},
+  author  = {Virtanen, Pauli and Gommers, Ralf and Oliphant, Travis E. and others},
+  journal = {Nature Methods},
+  volume  = {17},
+  pages   = {261--272},
+  year    = {2020},
+  doi     = {10.1038/s41592-019-0686-2},
+  annote  = {Reference for SciPy. The scorer computes the exact binomial tail with integer combinations in the Python standard library.}
+}
+
+@inproceedings{mckinney2010pandas,
+  title     = {Data Structures for Statistical Computing in {Python}},
+  author    = {McKinney, Wes},
+  booktitle = {Proceedings of the 9th Python in Science Conference},
+  pages     = {56--61},
+  year      = {2010},
+  doi       = {10.25080/Majora-92bf1922-00a},
+  annote    = {Reference for pandas. The benchmark exports result tables using the Python standard library csv module.}
+}
+
+@article{hunter2007matplotlib,
+  title   = {Matplotlib: A {2D} graphics environment},
+  author  = {Hunter, John D.},
+  journal = {Computing in Science \& Engineering},
+  volume  = {9},
+  number  = {3},
+  pages   = {90--95},
+  year    = {2007},
+  doi     = {10.1109/MCSE.2007.55},
+  annote  = {Figures for the report.}
+}
+
+@inproceedings{seabold2010statsmodels,
+  title     = {Statsmodels: Econometric and statistical modeling with {Python}},
+  author    = {Seabold, Skipper and Perktold, Josef},
+  booktitle = {Proceedings of the 9th Python in Science Conference},
+  year      = {2010},
+  doi       = {10.25080/Majora-92bf1922-011},
+  annote    = {Reference implementation for McNemar tests and Holm corrections. The benchmark implements both in its scorer.}
+}
+
+
+% ---------------------------------------------------------------------
+% 10. Model providers and hosting
+% ---------------------------------------------------------------------
+% Provider labels and access dates are recorded in the evaluation setup.
+
+@misc{openaidocs,
+  title        = {{OpenAI API} documentation and pricing},
+  author       = {{OpenAI}},
+  howpublished = {\url{https://developers.openai.com/api/docs/pricing}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Model ids and prices change; re-check on the day of the run.}
+}
+
+@misc{anthropicdocs,
+  title        = {{Claude} developer documentation},
+  author       = {{Anthropic}},
+  howpublished = {\url{https://docs.claude.com}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Model ids and API usage.}
+}
+
+@misc{geminidocs,
+  title        = {{Gemini API} documentation and pricing},
+  author       = {{Google}},
+  howpublished = {\url{https://ai.google.dev/gemini-api/docs/pricing}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. Free tier and paid tier; free-tier content may be used to improve Google products.}
+}
+
+@misc{openrouter,
+  title        = {{OpenRouter} documentation and pricing},
+  author       = {{OpenRouter}},
+  howpublished = {\url{https://openrouter.ai/pricing}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. One OpenAI-compatible API for many providers, including free model variants with daily limits.}
+}
+
+@misc{hfspaces,
+  title        = {Spaces hardware and pricing},
+  author       = {{Hugging Face}},
+  howpublished = {\url{https://huggingface.co/docs/hub/en/spaces-gpus}},
+  note         = {Accessed 2026-11-11.},
+  annote       = {Accessed 2026-11-11. New compute Spaces need a paid plan; static Spaces are free. Reason for the static-site hosting design.}
+}
+
+@misc{githubpages,
+  title        = {{GitHub Pages} documentation},
+  author       = {{GitHub}},
+  howpublished = {\url{https://docs.github.com/pages}},
+  annote       = {Free static hosting for the public leaderboard.}
+}
+
+
+% ---------------------------------------------------------------------
+% 11. Added while building the harness (2026-11-30)
+%     Sources consulted for model access, runtime downloads and the
+%     platform facts recorded in VERSIONS.md.
+% ---------------------------------------------------------------------
+
+@misc{evren2026llm,
+  title        = {{EVREN}: {LLM} {\c{C}}{\i}kar{\i}m{\i} (sovereign {LLM} inference layer)},
+  author       = {{Savunma Sanayii Ba{\c{s}}kanl{\i}{\u{g}}{\i} (SSB), Savunma Sanayii Yapay Zeka Platformu}},
+  year         = {2026},
+  howpublished = {\url{https://evren.ssyz.org.tr/llm-inference/}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Official page of the EVREN platform (run by SSB, not T{\"U}B{\.I}TAK). Source for: OpenAI-compatible API, model fleet (glm-5.3, deepseek-v4.1-flash, qwen3.8-flash-next, gemma-4-31b), context and output limits, quota of 15M tokens per day, 500K tokens per minute, 32 concurrent requests, and the statement that inference is free until 1 December 2026. Used to configure the EVREN provider preset.}
+}
+
+@misc{evren2026credits,
+  title        = {{EVREN}: Kredi Sistemi},
+  author       = {{Savunma Sanayii Ba{\c{s}}kanl{\i}{\u{g}}{\i} (SSB), Savunma Sanayii Yapay Zeka Platformu}},
+  year         = {2026},
+  howpublished = {\url{https://evren.ssyz.org.tr/pricing}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Contribution-based credit system (1000 CR on sign-up through e-Devlet). Background for what happens to inference cost after the free period.}
+}
+
+@misc{mindilot2026evren,
+  title        = {{EVREN} Yapay Zeka Nedir? {\"U}cretsiz {API}'si Nas{\i}l Kullan{\i}l{\i}r?},
+  author       = {{mindilot}},
+  year         = {2026},
+  howpublished = {\url{https://www.mindilot.com/rehberler/evren-yapay-zeka-platformu-ucretsiz-llm-api-rehberi}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Third-party guide. Source for the base URL \url{https://evren-llmapi.ssyz.org.tr/v1} (confirmed by an unauthenticated request that returned HTTP 401), the Bearer header, and the terms-of-use endpoints /v1/terms/text and /v1/terms/accept (not verified by us).}
+}
+
+@misc{anthropic2026apicredits,
+  title        = {{API} credits for {Max}, {Ultra}, and {Team} plans},
+  author       = {{Anthropic}},
+  year         = {2026},
+  howpublished = {\url{https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Monthly Claude Platform credits included with subscriptions (100 USD Max, 200 USD Ultra), how to claim them, what they cover, and that requests stop when the credit is used up. Used for the guidance on evaluating Claude models.}
+}
+
+@misc{claudehelp2026apicredits,
+  title        = {Monthly {API} credits for {Max}, {Ultra}, and {Team} plans},
+  author       = {{Anthropic}},
+  year         = {2026},
+  howpublished = {\url{https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Help Center version of the credit programme: eligibility (7 days on the plan), claim steps, coverage and expiry.}
+}
+
+@misc{claudehelp2026agentsdk,
+  title        = {Use the {Claude Agent SDK} with your {Claude} plan},
+  author       = {{Anthropic}},
+  year         = {2026},
+  howpublished = {\url{https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. States that the monthly API credits apply to the Claude API when an API key of the linked Console organisation is used.}
+}
+
+@misc{openrouter2026freeapis,
+  title        = {Free {LLM} {APIs} Compared: Rate Limits, Models, and Real Costs (2026)},
+  author       = {{OpenRouter}},
+  year         = {2026},
+  howpublished = {\url{https://openrouter.ai/blog/tutorials/free-llm-apis-compared/}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30 (published 2026-06-15, updated 2026-09-24). Overview of free API tiers (OpenRouter, Google AI Studio, Groq, Mistral, Cerebras and others) with request limits and data-use caveats. Used for the guidance on free alternatives.}
+}
+
+@misc{geminiratelimits,
+  title        = {{Gemini API}: rate limits},
+  author       = {{Google}},
+  year         = {2026},
+  howpublished = {\url{https://aistudio.google.com/docs/rate-limits}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. Usage tiers of the Gemini API; free-tier limits are shown per project in AI Studio rather than published as fixed numbers.}
+}
+
+@misc{adoptiumapi,
+  title        = {{Adoptium} {API} v3: latest {Temurin} assets},
+  author       = {{Eclipse Adoptium}},
+  howpublished = {\url{https://api.adoptium.net/v3/assets/latest/21/hotspot}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. The setup script reads the package name, download link and SHA-256 of the Temurin 21 JRE from this API and verifies the download.}
+}
+
+@misc{mojangversionmanifest,
+  title        = {Minecraft version manifest (v2)},
+  author       = {{Mojang Studios}},
+  howpublished = {\url{https://piston-meta.mojang.com/mc/game/version_manifest_v2.json}},
+  note         = {Accessed 2026-11-30.},
+  annote       = {Accessed 2026-11-30. The setup script resolves the 1.21.5 server download and its SHA-1 from this manifest and verifies the jar; the same file confirmed Java 21 for 1.21.5.}
+}

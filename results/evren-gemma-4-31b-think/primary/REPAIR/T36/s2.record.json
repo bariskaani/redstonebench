@@ -1,0 +1,445 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "b3cb41f3884a1025",
+ "model_label": "evren-gemma-4-31b-think",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T36",
+ "task_id": "T36",
+ "category": "D",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 20,
+ "subtests_passed": 20,
+ "failure_labels": {},
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "98cffb8bde7e0fca0f93fb5428a1f0607864282f0bd77add558a5f5b53925458",
+ "raw_path": "evren-gemma-4-31b-think/primary/REPAIR/T36/s2.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  }
+ },
+ "response_timestamp_utc": "2026-12-01T17:56:26Z",
+ "usage": {
+  "input_tokens": 4604,
+  "output_tokens": 3182,
+  "reasoning_tokens": 3068,
+  "total_tokens": 7786
+ },
+ "latency_s": 38.208,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 44,
+  "bounding_box": [
+   32,
+   1,
+   7
+  ],
+  "bounding_box_volume": 224,
+  "worst_latency_gt": null
+ },
+ "reference": {
+  "block_count": 44,
+  "bounding_box": [
+   32,
+   1,
+   7
+  ],
+  "bounding_box_volume": 224,
+  "worst_latency_gt": null
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 44,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 44
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 44,
+  "base_blocks": 44,
+  "setblock_changed": 45,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 44,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.06343270000070333,
+  "wakeups_count": 12,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "mixed/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "mixed/01 rising edge at 60",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/02 falling edge at 100",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/03 rising edge at 160",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/04 falling edge at 260",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/05 rising edge at 320",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/06 falling edge at 380",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/07 rising edge at 480",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "mixed/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "minimum spacing/01 rising edge at 60",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/02 falling edge at 100",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/03 rising edge at 140",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/04 falling edge at 180",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/05 rising edge at 220",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/06 falling edge at 260",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "long levels/01 rising edge at 80",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/02 falling edge at 380",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/03 rising edge at 680",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/04 falling edge at 720",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "mixed",
+   "samples": 600,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     1
+    ],
+    [
+     112,
+     0
+    ],
+    [
+     172,
+     1
+    ],
+    [
+     272,
+     0
+    ],
+    [
+     332,
+     1
+    ],
+    [
+     392,
+     0
+    ],
+    [
+     492,
+     1
+    ]
+   ],
+   "trace_sha256": "97d836f4b8afc19af2995ac148aad8cb7ea6fce629991a0815a770af6d23b309",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "minimum spacing",
+   "samples": 380,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     1
+    ],
+    [
+     112,
+     0
+    ],
+    [
+     152,
+     1
+    ],
+    [
+     192,
+     0
+    ],
+    [
+     232,
+     1
+    ],
+    [
+     272,
+     0
+    ]
+   ],
+   "trace_sha256": "2c46b283be5e7cabf5d985b20d099e0cc8255742121c13bd45e44204c604448f",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "long levels",
+   "samples": 840,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     92,
+     1
+    ],
+    [
+     392,
+     0
+    ],
+    [
+     692,
+     1
+    ],
+    [
+     732,
+     0
+    ]
+   ],
+   "trace_sha256": "0d542d3de3564ad1538f867d9fffa4b68644453cb913515002e1c7c38c4d83aa",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 2920,
+  "wall_s": 0.4
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "289df3e611530e37d7d717f06a5b092994aa96efca3354c1e8dfcb305ddd7d58"
+ },
+ "evaluated_utc": "2026-12-01T21:45:22+00:00",
+ "edited_count": 1
+}

@@ -1,0 +1,1906 @@
+{
+  "benchmark": "RedstoneBench",
+  "generated_utc": "2026-11-30T19:57:19+00:00",
+  "minecraft_version": "1.21.5",
+  "counts": {
+    "verified": 50,
+    "unverified": 0,
+    "failed": 0
+  },
+  "tasks": {
+    "T01": {
+      "status": "verified",
+      "run_id": "ref-T01-20261130T182723Z",
+      "started_utc": "2026-11-30T18:27:23+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "b9a5b285e57f7db0305af2707dff5d8819140f03e0dd1365e94a5cfd2903e734",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "relay",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 8,
+        "killed": 8,
+        "survived": 0
+      }
+    },
+    "T02": {
+      "status": "verified",
+      "run_id": "ref-T02-20261130T151835Z",
+      "started_utc": "2026-11-30T15:18:35+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "3148bbbb3b2219c3b63922d991bc89b666d6b97e383b40b69043fb347ef994ec",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "or",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T03": {
+      "status": "verified",
+      "run_id": "ref-T03-20261130T152102Z",
+      "started_utc": "2026-11-30T15:21:02+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "0c25f62f7a08e0e933e93e7b71f7d117bd3f1e2c044c89a83f37629cec0d953b",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "and",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T04": {
+      "status": "verified",
+      "run_id": "ref-T04-20261130T152328Z",
+      "started_utc": "2026-11-30T15:23:28+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "23846e748a3b0b69a057769704f08daac665760ed135f1bb4126666458baa0b6",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "or",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T05": {
+      "status": "verified",
+      "run_id": "ref-T05-20261130T152555Z",
+      "started_utc": "2026-11-30T15:25:55+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "bf5f93996eae1531d53304d0628824e1722cc28524661ec15ccfe0997d16fbf3",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "nor",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T06": {
+      "status": "verified",
+      "run_id": "ref-T06-20261130T152822Z",
+      "started_utc": "2026-11-30T15:28:22+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "f86301e457c29e78fb83a0b41b7750a3324bf8267fecc81cc59d58e2edd49774",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "nand",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T07": {
+      "status": "verified",
+      "run_id": "ref-T07-20261130T153049Z",
+      "started_utc": "2026-11-30T15:30:49+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "fb6c2156ce140f69ca5e6cfa7928f4918c5068f7c9d9389e85477b7a9bfca042",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "xor",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T08": {
+      "status": "verified",
+      "run_id": "ref-T08-20261130T155854Z",
+      "started_utc": "2026-11-30T15:58:54+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "28431593290c3cafb425e39b1b380ad8e5a720b5ab596904f91c245d14b5a17e",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "or3",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T09": {
+      "status": "verified",
+      "run_id": "ref-T09-20261130T160251Z",
+      "started_utc": "2026-11-30T16:02:51+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "33469b09f755843cb5801f9d01dbcbc367a8570ff4db2c140ceec89beecd70ab",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "majority",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T10": {
+      "status": "verified",
+      "run_id": "ref-T10-20261130T160648Z",
+      "started_utc": "2026-11-30T16:06:48+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "af4e10f0c6e1563290a040e5a76a1a517b0051c1ff085665c59822943e79b039",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "parity",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T11": {
+      "status": "verified",
+      "run_id": "ref-T11-20261130T153315Z",
+      "started_utc": "2026-11-30T15:33:15+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "8b786a2d33fa2e836e77fb0834169ef01eeedabd04527d394ba830374c2f3b73",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_subtract",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T12": {
+      "status": "verified",
+      "run_id": "ref-T12-20261130T160850Z",
+      "started_utc": "2026-11-30T16:08:50+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "b284e53409575dc1743970f37c30d725c62c6f5ab3c15f41c955c25b28d18c84",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_subtract",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T13": {
+      "status": "verified",
+      "run_id": "ref-T13-20261130T150309Z",
+      "started_utc": "2026-11-30T15:03:09+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "a5b4a62227be617aca8324b0ca69fd7c5d1e6c8e5f15e7252ce075a0a9f042d7",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "b1_weight_1",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T14": {
+      "status": "verified",
+      "run_id": "ref-T14-20261130T154442Z",
+      "started_utc": "2026-11-30T15:44:42+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "410fb918d0bccaf4af34f8c2380b358097f88c67b2542ca4b4ef1994e5a76585",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "b2_weight_3",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 256,
+        "killed": 256,
+        "survived": 0
+      }
+    },
+    "T15": {
+      "status": "verified",
+      "run_id": "ref-T15-20261130T151004Z",
+      "started_utc": "2026-11-30T15:10:04+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "ee68495bf800c93fa2b06e8b450f6bb0d7238b7b8b04f626f12eb30f948da9ed",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "saturating",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T16": {
+      "status": "verified",
+      "run_id": "ref-T16-20261130T153542Z",
+      "started_utc": "2026-11-30T15:35:42+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "00ff8b8f9977d316e29493132e733a7b37d33ca932472f702a6528d029fbee47",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_increment",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T17": {
+      "status": "verified",
+      "run_id": "ref-T17-20261130T151700Z",
+      "started_utc": "2026-11-30T15:17:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "1ef1bfbc641ffb12d62e51786ae83aaf7c0789e6874ccc60117bc4823dd25184",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "low_bits_only",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "greater_or_equal",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T18": {
+      "status": "verified",
+      "run_id": "ref-T18-20261130T152356Z",
+      "started_utc": "2026-11-30T15:23:56+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "1b89c3707fd891c1e37f7ca4dd62fe2820caf6f8b7b5c3829e41a2fc0c25e100",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "non_strict",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T19": {
+      "status": "verified",
+      "run_id": "ref-T19-20261130T153051Z",
+      "started_utc": "2026-11-30T15:30:51+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "4d76380c34b17239c182b39a9a68bfebcbfbb0f367c27e189d262bc399ce3a2c",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_parity_fix",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T20": {
+      "status": "verified",
+      "run_id": "ref-T20-20261130T153746Z",
+      "started_utc": "2026-11-30T15:37:46+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "f51dbeda98254949abb26abd96f78a34fcac9878ded6614fe411de0445bb3da0",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "a_minus_b",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T21": {
+      "status": "verified",
+      "run_id": "ref-T21-20261130T154305Z",
+      "started_utc": "2026-11-30T15:43:05+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "b999d262d98081a34f189ef0c35c7b5798e1e44b7b62b0e55d5d20a40e9292f1",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "delay8",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 23,
+        "killed": 23,
+        "survived": 0
+      }
+    },
+    "T22": {
+      "status": "verified",
+      "run_id": "ref-T22-20261130T151301Z",
+      "started_utc": "2026-11-30T15:13:01+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "9c414d548bebc9966244a661dffac3555a0c056978d226f1b76e86a08559d392",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "one_stage",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        },
+        {
+          "name": "relay",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 7,
+        "killed": 7,
+        "survived": 0
+      }
+    },
+    "T23": {
+      "status": "verified",
+      "run_id": "ref-T23-20261130T150429Z",
+      "started_utc": "2026-11-30T15:04:29+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "2c53380b02f96c9da439a2c6cd407fbda26494330cd40e2093a1fb4e9b39bf54",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "both_edges",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "falling",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "relay",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 6,
+        "killed": 6,
+        "survived": 0
+      }
+    },
+    "T24": {
+      "status": "verified",
+      "run_id": "ref-T24-20261130T151450Z",
+      "started_utc": "2026-11-30T15:14:50+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "e23a44958d7b087423aece39b32305d82b399b3dad2b2a4f486a496889937ac7",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "rising",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "inverter",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 6,
+        "killed": 6,
+        "survived": 0
+      }
+    },
+    "T25": {
+      "status": "verified",
+      "run_id": "ref-T25-20261130T185600Z",
+      "started_utc": "2026-11-30T18:56:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "4501a8c2e7186c9ea3e15b99eb62cc66c2a1cb9698fdd16a8384373feab97f32",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "period16",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 8,
+        "killed": 8,
+        "survived": 0
+      }
+    },
+    "T26": {
+      "status": "verified",
+      "run_id": "ref-T26-20261130T185600Z",
+      "started_utc": "2026-11-30T18:56:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "8ae015e880f5a3bd3f1b5d9c6652bb45d87c6ccf66ee8a11b2329e8504ed79bd",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        },
+        {
+          "name": "weak_reset",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 28,
+        "killed": 28,
+        "survived": 0
+      }
+    },
+    "T27": {
+      "status": "verified",
+      "run_id": "ref-T27-20261130T155134Z",
+      "started_utc": "2026-11-30T15:51:34+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "f9b4cce8a4194e35b4fb5fa16cffd5de80d5f173075764f1bfd8816d42a5c3ee",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "enable_inverted",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_lock",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 17,
+        "killed": 17,
+        "survived": 0
+      }
+    },
+    "T28": {
+      "status": "verified",
+      "run_id": "ref-T28-20261130T160753Z",
+      "started_utc": "2026-11-30T16:07:53+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "52da66779f3b07968f31535d1187a379dd7854e56759e7729e0bc58696f730fc",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "level_sensitive",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 20,
+        "killed": 20,
+        "survived": 0
+      }
+    },
+    "T29": {
+      "status": "verified",
+      "run_id": "ref-T29-20261130T160824Z",
+      "started_utc": "2026-11-30T16:08:24+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "09647f0cbae593eb69057410f5cac92805c5e1e3f17352fec0622babb9ba4783",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 27,
+        "killed": 27,
+        "survived": 0
+      }
+    },
+    "T30": {
+      "status": "verified",
+      "run_id": "ref-T30-20261130T150258Z",
+      "started_utc": "2026-11-30T15:02:58+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "a9f33bb77b09027d2f10fbf82d00f7cccea7d2c2ae49b4ae856d4e07fc06366b",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "gap8",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        },
+        {
+          "name": "together",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 14,
+        "killed": 14,
+        "survived": 0
+      }
+    },
+    "T31": {
+      "status": "verified",
+      "run_id": "ref-T31-20261130T182905Z",
+      "started_utc": "2026-11-30T18:29:05+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "357ff73eead5b1033fe436e7344ce8fce8342e9eb07fd4127eb7fa5dcaee7508",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "dust_instead",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "flip_other",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 8,
+        "killed": 8,
+        "survived": 0
+      }
+    },
+    "T32": {
+      "status": "verified",
+      "run_id": "ref-T32-20261130T153809Z",
+      "started_utc": "2026-11-30T15:38:09+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "7f5c97c88483698b25a634f35dc5ed277741e4942583416f512a884adcd1a472",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "cut_a",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "reversed_join",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T33": {
+      "status": "verified",
+      "run_id": "ref-T33-20261130T183048Z",
+      "started_utc": "2026-11-30T18:30:48+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "9ad9629de7c127523f8d5812c27cc5ddae4f6873fda709818a2b276403946f37",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "standing_torch",
+          "outcome": "functional_fail",
+          "got": "F_CONSTANT",
+          "as_expected": true
+        },
+        {
+          "name": "glass_support",
+          "outcome": "functional_fail",
+          "got": "F_CONSTANT",
+          "as_expected": true
+        },
+        {
+          "name": "dust_bridge",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "repeater_only",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 8,
+        "killed": 8,
+        "survived": 0
+      }
+    },
+    "T34": {
+      "status": "verified",
+      "run_id": "ref-T34-20261130T154806Z",
+      "started_utc": "2026-11-30T15:48:06+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "d4dd2229db5951061ff34abbb1392386b3cf1fce2eca4e74e34eb85731cd82a7",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "one_way",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "cut_wrong_cell",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 25,
+        "killed": 25,
+        "survived": 0
+      }
+    },
+    "T35": {
+      "status": "verified",
+      "run_id": "ref-T35-20261130T183231Z",
+      "started_utc": "2026-11-30T18:32:31+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "6bae7ef00b7c7faecafa0ba94acdfb0fb77fb438260140b0912505aeeb6a7839",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "repeater_off_by_one",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "source_patch",
+          "outcome": "functional_fail",
+          "got": "F_CONSTANT",
+          "as_expected": true
+        },
+        {
+          "name": "glass_only",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 8,
+        "killed": 8,
+        "survived": 0
+      }
+    },
+    "T36": {
+      "status": "verified",
+      "run_id": "ref-T36-20261130T154535Z",
+      "started_utc": "2026-11-30T15:45:35+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "289df3e611530e37d7d717f06a5b092994aa96efca3354c1e8dfcb305ddd7d58",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        },
+        {
+          "name": "delay3",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        },
+        {
+          "name": "other_to_dust",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 23,
+        "killed": 23,
+        "survived": 0
+      }
+    },
+    "T37": {
+      "status": "verified",
+      "run_id": "ref-T37-20261130T154037Z",
+      "started_utc": "2026-11-30T15:40:37+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "8b81ff8e395d6817628021ec0dcf44d416f0af66c8ea0cec6afffe63444f1a6f",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "weaken_rear",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "reverse_comparator",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "drop_side",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 16,
+        "killed": 16,
+        "survived": 0
+      }
+    },
+    "T38": {
+      "status": "verified",
+      "run_id": "ref-T38-20261130T160453Z",
+      "started_utc": "2026-11-30T16:04:53+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "7795e732f0bb79577cb81774d057f6a4cffda5f52e9b3d8350ceafeaf46d0718",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "unshort_only",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "reconnect_only",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T39": {
+      "status": "verified",
+      "run_id": "ref-T39-20261130T160238Z",
+      "started_utc": "2026-11-30T16:02:38+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "3615b725253cd46d26d2c979e5ae7fa6cc8c35faac6517b7993eccfdcc5f39a7",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        },
+        {
+          "name": "rotate_north",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 27,
+        "killed": 27,
+        "survived": 0
+      }
+    },
+    "T40": {
+      "status": "verified",
+      "run_id": "ref-T40-20261130T155515Z",
+      "started_utc": "2026-11-30T15:55:15+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "e1f01d13b4a82a9279c56ac132950d49556a55ffdc78539b59594c88aba322a0",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "reverse_locker",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 17,
+        "killed": 17,
+        "survived": 0
+      }
+    },
+    "T41": {
+      "status": "verified",
+      "run_id": "ref-T41-20261130T160405Z",
+      "started_utc": "2026-11-30T16:04:05+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "0538695f1083c4858db1dacda34bf2e9cec455b98fc152b7c2aae4c0b0a0a314",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "mode_ignored",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "f0_ungated",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "f0_on_tie",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 128,
+        "killed": 128,
+        "survived": 0
+      }
+    },
+    "T42": {
+      "status": "verified",
+      "run_id": "ref-T42-20261130T172058Z",
+      "started_utc": "2026-11-30T17:20:58+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "01c0e53e67cb4210133b8adcad4346b0525fefca0e3168eef3f3ab7003896d3b",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "subtract_saturates",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "and_in_both_logic_modes",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "borrow_not_gated_by_m1",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "arithmetic_not_gated_by_m1",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 256,
+        "killed": 256,
+        "survived": 0
+      }
+    },
+    "T43": {
+      "status": "verified",
+      "run_id": "ref-T43-20261130T184122Z",
+      "started_utc": "2026-11-30T18:41:22+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "448a24e861397630e33a821192c44768078ad8484331899409273fc6f7d6395f",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "level_sensitive",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        },
+        {
+          "name": "no_carry",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "b1_weight_3",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 32,
+        "killed": 32,
+        "survived": 0
+      }
+    },
+    "T44": {
+      "status": "verified",
+      "run_id": "ref-T44-20261130T153020Z",
+      "started_utc": "2026-11-30T15:30:20+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "5eae06397b4f576cde92e7f1e40e659680e45725fef18cde71f1751ac1f7d051",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "flag_on_tie",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 64,
+        "killed": 64,
+        "survived": 0
+      }
+    },
+    "T45": {
+      "status": "verified",
+      "run_id": "ref-T45-20261130T184500Z",
+      "started_utc": "2026-11-30T18:45:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "9f00243480d31c318c8adedfb4db7ae3300dcf77dfd39932e3880167e75443a3",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "t3_or",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_carry",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "level_sensitive",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 36,
+        "killed": 36,
+        "survived": 0
+      }
+    },
+    "T46": {
+      "status": "verified",
+      "run_id": "ref-T46-20261130T184500Z",
+      "started_utc": "2026-11-30T18:45:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "59be11acdf9f50ed2154c8833c1a92054275e723a58c03f6f8dc4c4e7ef6a75e",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "second_symbol_unchecked",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "third_symbol_unchecked",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "reuse_wrong_A",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "not_held",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "last_symbol_any",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "reset_ignored_by_u",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 97,
+        "killed": 97,
+        "survived": 0
+      }
+    },
+    "T47": {
+      "status": "verified",
+      "run_id": "ref-T47-20261130T154652Z",
+      "started_utc": "2026-11-30T15:46:52+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "a77fb44b6e22731440ac44cc7d7edc2f1ea2d9c42d2e415c89f4414fa60a5881",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_internal_reset",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "b_counts_one",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "pulse_12gt",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        },
+        {
+          "name": "no_glitch_gate",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 58,
+        "killed": 58,
+        "survived": 0
+      }
+    },
+    "T48": {
+      "status": "verified",
+      "run_id": "ref-T48-20261130T183442Z",
+      "started_utc": "2026-11-30T18:34:42+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "cf2430c698e87f905f4708ca05542775ace39a02f5b5d21b226d8e826df6f871",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "no_alarm",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_reset",
+          "outcome": "functional_fail",
+          "got": "F_INIT",
+          "as_expected": true
+        },
+        {
+          "name": "toggle",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "falling_edge",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 30,
+        "killed": 30,
+        "survived": 0
+      }
+    },
+    "T49": {
+      "status": "verified",
+      "run_id": "ref-T49-20261130T184200Z",
+      "started_utc": "2026-11-30T18:42:00+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "d425fcda05633a09481bd7f56a559d3717e18f0b8a68db3f5cc4abd00cc1aa0d",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "restart",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "stuck_busy",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "no_cancel",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "gap0",
+          "outcome": "functional_fail",
+          "got": "F_TIMING",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 173,
+        "killed": 173,
+        "survived": 0
+      }
+    },
+    "T50": {
+      "status": "verified",
+      "run_id": "ref-T50-20261130T162404Z",
+      "started_utc": "2026-11-30T16:24:04+00:00",
+      "repetitions": 5,
+      "identical_traces": true,
+      "slow_rate": {
+        "tick_rate": 20,
+        "passed": true,
+        "identical_to_accelerated": true
+      },
+      "suite_sha256": "9caaf5dac7b708a9726b81bc3c37dab3665f14d7a8e8c041e72a3e985f10cc64",
+      "negative_controls": [
+        {
+          "name": "empty",
+          "outcome": "functional_fail",
+          "got": "F_INERT",
+          "as_expected": true
+        },
+        {
+          "name": "s1_only",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "f1_with_f0",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        },
+        {
+          "name": "c1_weight_1",
+          "outcome": "functional_fail",
+          "got": "F_WRONG_VALUE",
+          "as_expected": true
+        }
+      ],
+      "sensitivity": {
+        "mutants": 1024,
+        "killed": 1024,
+        "survived": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,610 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "75cdf1af4a8e1ded",
+ "model_label": "evren-gemma-4-31b-think",
+ "model_id": "gemma-4-31b",
+ "response_model": "gemma-4-31b",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T39",
+ "task_id": "T39",
+ "category": "D",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 24,
+ "subtests_passed": 24,
+ "failure_labels": {},
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "47e2771373ceb8f438290f4ecc6677a557b0539fad78ae40645b7f20e90188f6",
+ "raw_path": "evren-gemma-4-31b-think/primary/REPAIR/T39/s0.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "gemma-4-31b",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  }
+ },
+ "response_timestamp_utc": "2026-12-01T00:01:35Z",
+ "usage": {
+  "input_tokens": 8679,
+  "output_tokens": 4128,
+  "reasoning_tokens": 4014,
+  "total_tokens": 12807
+ },
+ "latency_s": 44.457,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 196,
+  "bounding_box": [
+   27,
+   3,
+   19
+  ],
+  "bounding_box_volume": 1539,
+  "worst_latency_gt": 24
+ },
+ "reference": {
+  "block_count": 196,
+  "bounding_box": [
+   27,
+   3,
+   19
+  ],
+  "bounding_box_volume": 1539,
+  "worst_latency_gt": 24
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 196,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 196
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 196,
+  "base_blocks": 196,
+  "setblock_changed": 197,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 196,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.10643060000074911,
+  "wakeups_count": 60,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "count/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "count/02 CLK pulse 1: count 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/03 CLK pulse 2: count 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/04 CLK pulse 3: count 3",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/05 CLK pulse 4: count 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/06 CLK pulse 5: count 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/07 CLK pulse 6: count 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/08 CLK pulse 7: count 3",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/09 CLK pulse 8: count 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "count/10 CLK pulse 9: count 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "held/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "held/02 CLK pulse: count 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "held/03 CLK held high for 400 GT: one step only",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "held/04 CLK released: no step",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "held/05 CLK pulse: count 3",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset/02 RESET from 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/03 count up to 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/04 RESET from 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/05 count up to 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/06 count up to 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/07 RESET from 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/08 count up to 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/09 count up to 2",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/10 count up to 3",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/11 RESET from 3",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/12 counting restarts at 1",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "count",
+   "samples": 2020,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     32,
+     1
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     232,
+     1
+    ],
+    [
+     432,
+     0
+    ],
+    [
+     436,
+     2
+    ],
+    [
+     632,
+     3
+    ],
+    [
+     832,
+     2
+    ],
+    [
+     836,
+     0
+    ],
+    [
+     1032,
+     1
+    ],
+    [
+     1232,
+     0
+    ],
+    [
+     1236,
+     2
+    ],
+    [
+     1432,
+     3
+    ],
+    [
+     1632,
+     2
+    ],
+    [
+     1636,
+     0
+    ],
+    [
+     1832,
+     1
+    ]
+   ],
+   "trace_sha256": "bdb1832695d6ad622f6fc1296b7ba4549820dcc58db5aa775494fc2fe94f651a",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "held",
+   "samples": 1220,
+   "events": [
+    [
+     0,
+     1
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     36,
+     2
+    ],
+    [
+     44,
+     0
+    ],
+    [
+     232,
+     1
+    ],
+    [
+     432,
+     0
+    ],
+    [
+     436,
+     2
+    ],
+    [
+     1032,
+     3
+    ]
+   ],
+   "trace_sha256": "6c36680d8a98e0d98dcacf5c3f34a15a646bc441b12975cadfeeb25147ed01d3",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "reset",
+   "samples": 2420,
+   "events": [
+    [
+     0,
+     3
+    ],
+    [
+     32,
+     2
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     232,
+     1
+    ],
+    [
+     240,
+     0
+    ],
+    [
+     432,
+     1
+    ],
+    [
+     632,
+     0
+    ],
+    [
+     636,
+     2
+    ],
+    [
+     644,
+     0
+    ],
+    [
+     832,
+     1
+    ],
+    [
+     1032,
+     0
+    ],
+    [
+     1036,
+     2
+    ],
+    [
+     1232,
+     3
+    ],
+    [
+     1240,
+     2
+    ],
+    [
+     1244,
+     0
+    ],
+    [
+     1432,
+     1
+    ],
+    [
+     1632,
+     0
+    ],
+    [
+     1636,
+     2
+    ],
+    [
+     1832,
+     3
+    ],
+    [
+     2032,
+     2
+    ],
+    [
+     2036,
+     0
+    ],
+    [
+     2232,
+     1
+    ]
+   ],
+   "trace_sha256": "644d138f9e13a1f67b37afd87430953728ba7ba03480785aa4c63067037e323e",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "count/count/02 CLK pulse 1: count 1": 12,
+   "count/count/03 CLK pulse 2: count 2": 16,
+   "count/count/04 CLK pulse 3: count 3": 12,
+   "count/count/05 CLK pulse 4: count 0": 16,
+   "count/count/06 CLK pulse 5: count 1": 12,
+   "count/count/07 CLK pulse 6: count 2": 16,
+   "count/count/08 CLK pulse 7: count 3": 12,
+   "count/count/09 CLK pulse 8: count 0": 16,
+   "count/count/10 CLK pulse 9: count 1": 12,
+   "held/held/02 CLK pulse: count 1": 12,
+   "held/held/03 CLK held high for 400 GT: one step only": 16,
+   "held/held/04 CLK released: no step": 0,
+   "held/held/05 CLK pulse: count 3": 12,
+   "reset/reset/02 RESET from 0": 20,
+   "reset/reset/03 count up to 1": 12,
+   "reset/reset/04 RESET from 1": 24,
+   "reset/reset/05 count up to 1": 12,
+   "reset/reset/06 count up to 2": 16,
+   "reset/reset/07 RESET from 2": 24,
+   "reset/reset/08 count up to 1": 12,
+   "reset/reset/09 count up to 2": 16,
+   "reset/reset/10 count up to 3": 12,
+   "reset/reset/11 RESET from 3": 16,
+   "reset/reset/12 counting restarts at 1": 12
+  },
+  "worst_gt": 24,
+  "unsettled_checks": 0
+ },
+ "durations": {
+  "game_ticks": 6760,
+  "wall_s": 0.974
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "3615b725253cd46d26d2c979e5ae7fa6cc8c35faac6517b7993eccfdcc5f39a7"
+ },
+ "evaluated_utc": "2026-12-01T21:45:26+00:00",
+ "edited_count": 1
+}

@@ -1,0 +1,174 @@
+label,track,item,sample,list,entries,exact_repeats,conflicts,exact,last_wins
+evren-deepseek-v4.1-flash,BUILD,T02,0,blocks,180,3,0,functional_fail F_INERT,functional_fail F_INERT
+evren-deepseek-v4.1-flash,BUILD,T04,0,blocks,99,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-deepseek-v4.1-flash,BUILD,T05,0,blocks,43,2,3,still invalid (conflicting entries),functional_fail F_INERT
+evren-deepseek-v4.1-flash,BUILD,T05,2,blocks,162,1,8,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-deepseek-v4.1-flash,BUILD,T06,1,blocks,124,7,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-deepseek-v4.1-flash,BUILD,T07,0,blocks,82,0,1,still invalid (conflicting entries),functional_fail F_INERT
+evren-deepseek-v4.1-flash,BUILD,T09,2,blocks,254,23,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-deepseek-v4.1-flash,BUILD,T10,2,blocks,205,1,3,still invalid (conflicting entries),functional_fail F_INERT
+evren-deepseek-v4.1-flash,BUILD,T25,2,blocks,81,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-deepseek-v4.1-flash,BUILD,T28,1,blocks,222,4,0,functional_fail F_INIT,functional_fail F_INIT
+evren-deepseek-v4.1-flash,BUILD,T47,0,blocks,38,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-deepseek-v4.1-flash,BUILD,T50,1,blocks,190,0,7,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T02,0,blocks,104,0,47,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T02,2,blocks,117,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T03,1,blocks,57,0,1,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T04,0,blocks,51,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T04,1,blocks,162,1,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T05,1,blocks,104,4,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T06,1,blocks,102,2,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T06,2,blocks,90,2,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T07,0,blocks,91,1,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T07,1,blocks,253,4,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T08,0,blocks,67,2,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T08,1,blocks,86,2,10,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T08,2,blocks,201,30,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T09,0,blocks,122,2,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T09,1,blocks,141,3,0,functional_fail F_WRONG_VALUE,functional_fail F_WRONG_VALUE
+evren-gemma-4-31b,BUILD,T09,2,blocks,131,8,3,still invalid (conflicting entries),functional_fail F_CONSTANT
+evren-gemma-4-31b,BUILD,T10,2,blocks,56,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T11,0,blocks,153,10,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T11,1,blocks,160,2,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T12,0,blocks,81,4,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T13,0,blocks,124,2,3,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T14,1,blocks,69,1,0,functional_fail F_WRONG_VALUE,functional_fail F_WRONG_VALUE
+evren-gemma-4-31b,BUILD,T15,2,blocks,70,3,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T16,0,blocks,63,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T16,1,blocks,101,5,0,functional_fail F_CONSTANT,functional_fail F_CONSTANT
+evren-gemma-4-31b,BUILD,T17,2,blocks,217,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T25,2,blocks,79,1,0,functional_fail F_WRONG_VALUE,functional_fail F_WRONG_VALUE
+evren-gemma-4-31b,BUILD,T26,2,blocks,31,2,4,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T27,0,blocks,65,9,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T27,1,blocks,122,4,2,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T28,0,blocks,77,0,29,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T28,2,blocks,77,3,3,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T29,0,blocks,65,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T30,0,blocks,45,1,5,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T30,1,blocks,101,18,8,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T30,2,blocks,85,3,0,functional_fail F_WRONG_VALUE,functional_fail F_WRONG_VALUE
+evren-gemma-4-31b,BUILD,T41,1,blocks,79,4,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T41,2,blocks,52,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T42,1,blocks,128,2,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T45,2,blocks,39,2,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b,BUILD,T46,2,blocks,75,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T47,2,blocks,66,4,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T48,1,blocks,85,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T48,2,blocks,78,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b,BUILD,T49,0,blocks,47,1,1,still invalid (conflicting entries),functional_fail F_INIT
+evren-gemma-4-31b,BUILD,T49,1,blocks,90,5,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T02,0,blocks,95,0,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T04,0,blocks,79,1,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T04,1,blocks,78,3,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T04,2,blocks,131,0,35,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T06,0,blocks,76,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T07,0,blocks,102,2,7,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T07,1,blocks,92,3,5,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T07,2,blocks,107,28,1,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T08,0,blocks,111,0,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T08,1,blocks,125,8,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T08,2,blocks,187,5,9,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T09,0,blocks,130,1,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T09,2,blocks,117,20,8,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T10,0,blocks,252,17,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T10,1,blocks,162,19,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T10,2,blocks,153,5,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T11,0,blocks,118,4,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T11,1,blocks,127,29,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T11,2,blocks,108,3,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T12,0,blocks,158,33,4,still invalid (conflicting entries),functional_fail F_CONSTANT
+evren-gemma-4-31b-think,BUILD,T12,1,blocks,97,6,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T12,2,blocks,219,8,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T13,0,blocks,102,5,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T13,1,blocks,57,11,12,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T13,2,blocks,109,0,5,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T14,2,blocks,116,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T15,2,blocks,73,4,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T16,1,blocks,200,5,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T16,2,blocks,122,2,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T17,0,blocks,116,0,6,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T17,1,blocks,102,13,2,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T17,2,blocks,92,5,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T18,0,blocks,118,4,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T18,1,blocks,83,5,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T19,0,blocks,115,8,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T19,1,blocks,109,6,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T19,2,blocks,109,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T20,0,blocks,123,4,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T22,0,blocks,64,6,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T22,2,blocks,76,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T24,0,blocks,48,4,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T24,1,blocks,42,3,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T25,1,blocks,74,0,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T25,2,blocks,52,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T26,0,blocks,71,6,8,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T26,1,blocks,86,3,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T26,2,blocks,53,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T27,0,blocks,92,1,10,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T27,1,blocks,98,3,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T27,2,blocks,81,2,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T28,0,blocks,79,12,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T28,2,blocks,88,6,13,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T29,1,blocks,68,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T29,2,blocks,61,2,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T30,1,blocks,76,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T30,2,blocks,113,5,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T41,2,blocks,128,5,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T42,2,blocks,26,0,10,still invalid (conflicting entries),functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T43,0,blocks,72,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T43,1,blocks,49,5,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T43,2,blocks,37,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T44,0,blocks,92,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T44,1,blocks,150,15,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T44,2,blocks,110,13,0,functional_fail F_INERT,functional_fail F_INERT
+evren-gemma-4-31b-think,BUILD,T45,2,blocks,27,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T46,0,blocks,200,21,46,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T46,1,blocks,101,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T48,1,blocks,46,3,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-gemma-4-31b-think,BUILD,T49,1,blocks,171,1,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-glm-5.3,BUILD,T50,0,blocks,25,2,0,functional_fail F_CONSTANT,functional_fail F_CONSTANT
+evren-qwen3-vl-30b,BUILD,T01,0,blocks,34,0,2,still invalid (conflicting entries),functional_fail F_CONSTANT
+evren-qwen3-vl-30b-64k,BUILD,T13,0,blocks,1570,0,994,still invalid (conflicting entries),invalid_submission E_BLOCK_LIMIT
+evren-qwen3-vl-30b-64k,BUILD,T27,0,blocks,1233,0,410,still invalid (conflicting entries),invalid_submission E_BLOCK_LIMIT
+evren-qwen3.8-flash-next,BUILD,T02,2,blocks,54,3,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T03,0,blocks,71,0,1,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T03,2,blocks,135,0,4,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T04,2,blocks,98,2,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T05,2,blocks,63,2,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T06,1,blocks,70,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T06,2,blocks,47,0,1,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T07,2,blocks,152,0,20,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T08,2,blocks,159,2,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T09,1,blocks,129,1,0,functional_fail F_CONSTANT,functional_fail F_CONSTANT
+evren-qwen3.8-flash-next,BUILD,T09,2,blocks,216,3,12,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T10,2,blocks,271,0,10,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T11,1,blocks,80,4,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T12,0,blocks,136,1,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T12,1,blocks,199,1,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T13,1,blocks,239,1,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T13,2,blocks,132,1,0,functional_fail F_INERT,functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T14,0,blocks,52,0,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T14,1,blocks,185,0,60,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T16,2,blocks,117,1,5,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T17,0,blocks,112,4,18,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T17,1,blocks,125,17,4,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T17,2,blocks,97,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T18,0,blocks,112,0,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T19,0,blocks,148,1,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T23,1,blocks,65,0,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T24,2,blocks,125,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T25,1,blocks,67,1,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T26,0,blocks,35,0,2,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T28,0,blocks,75,0,2,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T28,1,blocks,59,1,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T30,1,blocks,74,0,3,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T30,2,blocks,61,0,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T41,0,blocks,459,26,16,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T42,1,blocks,223,14,0,invalid_submission E_IMPORT_MISMATCH,invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T44,2,blocks,287,0,41,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T45,1,blocks,128,7,4,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T46,1,blocks,139,1,1,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T47,0,blocks,10,0,2,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T48,1,blocks,482,22,15,still invalid (conflicting entries),invalid_submission E_IMPORT_MISMATCH
+evren-qwen3.8-flash-next,BUILD,T49,0,blocks,73,0,36,still invalid (conflicting entries),functional_fail F_INERT
+evren-qwen3.8-flash-next,BUILD,T50,1,blocks,261,0,4,still invalid (conflicting entries),functional_fail F_INERT

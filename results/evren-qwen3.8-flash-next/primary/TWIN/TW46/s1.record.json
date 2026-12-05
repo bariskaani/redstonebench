@@ -1,0 +1,614 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "92acacaf51c4ff57",
+ "model_label": "evren-qwen3.8-flash-next",
+ "model_id": "qwen3.8-flash-next",
+ "response_model": "qwen3.8-flash-next",
+ "provider": "evren",
+ "source": "api",
+ "track": "TWIN",
+ "item_id": "TW46",
+ "task_id": "T46",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 1,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_WRONG_VALUE",
+ "message": "34 of 87 checkpoints wrong",
+ "subtests_total": 87,
+ "subtests_passed": 53,
+ "failure_labels": {
+  "F_WRONG_VALUE": 34
+ },
+ "candidate_sha256": null,
+ "schema_version": null,
+ "prompt_sha256": "d5068045e81a5e577caf8cade8a2066622d5a2d774e2281953fd3258c28ec904",
+ "raw_path": "evren-qwen3.8-flash-next/primary/TWIN/TW46/s1.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "qwen3.8-flash-next",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-02T02:00:44Z",
+ "usage": {
+  "input_tokens": 5976,
+  "output_tokens": 2810,
+  "reasoning_tokens": 0,
+  "total_tokens": 8786
+ },
+ "latency_s": 30.615,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": null,
+ "validation": null,
+ "import_record": null,
+ "subtests": [
+  {
+   "name": "code/checkpoint 1",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "code/checkpoint 2",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "code/checkpoint 3",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "code/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "code/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "code/checkpoint 6",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "code/checkpoint 7",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "code/checkpoint 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "code/checkpoint 9",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "code/checkpoint 10",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong first/checkpoint 1",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong first/checkpoint 2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong first/checkpoint 3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong first/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong first/checkpoint 5",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "not reused/checkpoint 1",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 6",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "not reused/checkpoint 7",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "not reused/checkpoint 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong third/checkpoint 1",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 2",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 3",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 4",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 5",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 6",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 7",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 8",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong third/checkpoint 9",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "wrong fourth/checkpoint 1",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 2",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 3",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 4",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 5",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 6",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 7",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "wrong fourth/checkpoint 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 1",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset midway/checkpoint 2",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset midway/checkpoint 3",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset midway/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 6",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 7",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset midway/checkpoint 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 9",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 10",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 11",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset midway/checkpoint 12",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 1",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "second symbol/checkpoint 6",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "second symbol/checkpoint 7",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "third symbol/checkpoint 1",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 2",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 3",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 4",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 5",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 6",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "third symbol/checkpoint 7",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 1",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 6",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 7",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset early/checkpoint 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 9",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 10",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 11",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 12",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 13",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reset early/checkpoint 14",
+   "passed": false,
+   "detail": "",
+   "label": "F_WRONG_VALUE"
+  },
+  {
+   "name": "reset early/checkpoint 15",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 1",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 2",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 4",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "triple A/checkpoint 6",
+   "passed": true,
+   "detail": ""
+  }
+ ],
+ "sequences": [
+  {
+   "name": "code",
+   "subtests_total": 10,
+   "subtests_passed": 6
+  },
+  {
+   "name": "wrong first",
+   "subtests_total": 5,
+   "subtests_passed": 4
+  },
+  {
+   "name": "not reused",
+   "subtests_total": 8,
+   "subtests_passed": 7
+  },
+  {
+   "name": "wrong third",
+   "subtests_total": 9,
+   "subtests_passed": 1
+  },
+  {
+   "name": "wrong fourth",
+   "subtests_total": 8,
+   "subtests_passed": 1
+  },
+  {
+   "name": "reset midway",
+   "subtests_total": 12,
+   "subtests_passed": 8
+  },
+  {
+   "name": "second symbol",
+   "subtests_total": 7,
+   "subtests_passed": 6
+  },
+  {
+   "name": "third symbol",
+   "subtests_total": 7,
+   "subtests_passed": 1
+  },
+  {
+   "name": "reset early",
+   "subtests_total": 15,
+   "subtests_passed": 13
+  },
+  {
+   "name": "triple A",
+   "subtests_total": 6,
+   "subtests_passed": 6
+  }
+ ],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 0,
+  "wall_s": 0.0
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "suite_sha256": "59be11acdf9f50ed2154c8833c1a92054275e723a58c03f6f8dc4c4e7ef6a75e"
+ },
+ "evaluated_utc": "2026-12-02T02:05:44+00:00",
+ "rows_total": 87,
+ "rows_correct": 53,
+ "edited_count": 0
+}

@@ -1,0 +1,16 @@
+model,display,metric,n,median,q1,q3,n_ratio,ratio_median,ratio_q1,ratio_q3
+evren-deepseek-v4.1-flash,evren-deepseek-v4.1-flash,block_count,1,56.0,56.0,56.0,1,1.0,1.0,1.0
+evren-deepseek-v4.1-flash,evren-deepseek-v4.1-flash,bounding_box_volume,1,288.0,288.0,288.0,1,1.0,1.0,1.0
+evren-deepseek-v4.1-flash,evren-deepseek-v4.1-flash,worst_latency_gt,1,6.0,6.0,6.0,1,0.75,0.75,0.75
+evren-gemma-4-31b,evren-gemma-4-31b,block_count,0,,,,0,,,
+evren-gemma-4-31b,evren-gemma-4-31b,bounding_box_volume,0,,,,0,,,
+evren-gemma-4-31b,evren-gemma-4-31b,worst_latency_gt,0,,,,0,,,
+evren-gemma-4-31b-think,evren-gemma-4-31b-think,block_count,1,70.0,70.0,70.0,1,1.0,1.0,1.0
+evren-gemma-4-31b-think,evren-gemma-4-31b-think,bounding_box_volume,1,288.0,288.0,288.0,1,1.0,1.0,1.0
+evren-gemma-4-31b-think,evren-gemma-4-31b-think,worst_latency_gt,1,6.0,6.0,6.0,1,1.0,1.0,1.0
+evren-qwen3-vl-30b,evren-qwen3-vl-30b,block_count,0,,,,0,,,
+evren-qwen3-vl-30b,evren-qwen3-vl-30b,bounding_box_volume,0,,,,0,,,
+evren-qwen3-vl-30b,evren-qwen3-vl-30b,worst_latency_gt,0,,,,0,,,
+evren-qwen3.8-flash-next,evren-qwen3.8-flash-next,block_count,0,,,,0,,,
+evren-qwen3.8-flash-next,evren-qwen3.8-flash-next,bounding_box_volume,0,,,,0,,,
+evren-qwen3.8-flash-next,evren-qwen3.8-flash-next,worst_latency_gt,0,,,,0,,,

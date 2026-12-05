@@ -1,0 +1,516 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "7c434442be818a21",
+ "model_label": "evren-deepseek-v4.1-flash",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T43",
+ "task_id": "T43",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_INERT",
+ "message": "23 of 28 subtests failed; first: capture/02 LOAD with A=1, B=2: shows 3: expected 3 in [440,540), saw [0] (first wrong sample 440)",
+ "subtests_total": 28,
+ "subtests_passed": 5,
+ "failure_labels": {
+  "F_WRONG_VALUE": 23
+ },
+ "candidate_sha256": "837324bb48b6923be06616dc9e8bc0bfed999ae14d301121636e08584e51bc30",
+ "schema_version": "2.0",
+ "prompt_sha256": "ba1f8b32f751610bfc5965e896de0cff6b124c9b106b65a8a5dff63ae5079983",
+ "raw_path": "evren-deepseek-v4.1-flash/primary/BUILD/T43/s0.raw.txt",
+ "raw_sha256": "1c05efe716ec6e0957cc8a12e0bf6a7591e6adf5e184daedcf79f81df4d42fa9",
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-11-30T23:35:13Z",
+ "usage": {
+  "input_tokens": 3718,
+  "output_tokens": 3952,
+  "reasoning_tokens": 0,
+  "total_tokens": 7670
+ },
+ "latency_s": 167.011,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 500,
+  "bounding_box": [
+   32,
+   3,
+   35
+  ],
+  "bounding_box_volume": 3360,
+  "worst_latency_gt": 28
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 127,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 127
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "837324bb48b6923be06616dc9e8bc0bfed999ae14d301121636e08584e51bc30",
+  "declared_blocks": 127,
+  "base_blocks": 0,
+  "setblock_changed": 127,
+  "setblock_unchanged": 0,
+  "wakeups": [],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 127,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.07503400000132388
+ },
+ "subtests": [
+  {
+   "name": "capture/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "capture/02 LOAD with A=1, B=2: shows 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [440,540), saw [0] (first wrong sample 440)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "capture/03 operands change to A=3, B=3 without LOAD: still 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [640,740), saw [0] (first wrong sample 640)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "capture/04 LOAD with A=3, B=3: shows 6",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 6 in [960,1060), saw [0] (first wrong sample 960)",
+   "wrong_bits": 6,
+   "role": "test"
+  },
+  {
+   "name": "capture/05 operands change to A=0, B=0 without LOAD: still 6",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 6 in [1160,1260), saw [0] (first wrong sample 1160)",
+   "wrong_bits": 6,
+   "role": "test"
+  },
+  {
+   "name": "capture/06 LOAD with A=0, B=0: shows 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "capture/07 operands change to A=2, B=3 without LOAD: still 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "capture/08 LOAD with A=2, B=3: shows 5",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 5 in [2000,2100), saw [0] (first wrong sample 2000)",
+   "wrong_bits": 5,
+   "role": "test"
+  },
+  {
+   "name": "capture/09 operands change to A=3, B=1 without LOAD: still 5",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 5 in [2200,2300), saw [0] (first wrong sample 2200)",
+   "wrong_bits": 5,
+   "role": "test"
+  },
+  {
+   "name": "capture/10 LOAD with A=3, B=1: shows 4",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 4 in [2520,2620), saw [0] (first wrong sample 2520)",
+   "wrong_bits": 4,
+   "role": "test"
+  },
+  {
+   "name": "capture/11 operands change to A=0, B=1 without LOAD: still 4",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 4 in [2720,2820), saw [0] (first wrong sample 2720)",
+   "wrong_bits": 4,
+   "role": "test"
+  },
+  {
+   "name": "capture/12 LOAD with A=0, B=1: shows 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [3040,3140), saw [0] (first wrong sample 3040)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "capture/13 operands change to A=2, B=0 without LOAD: still 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [3240,3340), saw [0] (first wrong sample 3240)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "capture/14 LOAD with A=2, B=0: shows 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [3560,3660), saw [0] (first wrong sample 3560)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "capture/15 operands change to A=1, B=1 without LOAD: still 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [3760,3860), saw [0] (first wrong sample 3760)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "held/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "held/02 LOAD held high for 400 GT while operands change to 3 and 2: shows 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [440,740), saw [0] (first wrong sample 440)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "held/03 LOAD released: still 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [840,940), saw [0] (first wrong sample 840)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "held/04 new LOAD pulse: shows 5",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 5 in [1040,1140), saw [0] (first wrong sample 1040)",
+   "wrong_bits": 5,
+   "role": "test"
+  },
+  {
+   "name": "reset/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset/02 LOAD 3 + 3: shows 6",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 6 in [440,540), saw [0] (first wrong sample 440)",
+   "wrong_bits": 6,
+   "role": "test"
+  },
+  {
+   "name": "reset/03 RESET: shows 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/04 operands change after RESET: still 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset/05 LOAD 1 + 0: shows 1",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 1 in [1040,1140), saw [0] (first wrong sample 1040)",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "reset/06 RESET again: shows 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "pairs/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "pairs/02 LOAD with A=0, B=2: shows 2",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 2 in [440,540), saw [0] (first wrong sample 440)",
+   "wrong_bits": 2,
+   "role": "test"
+  },
+  {
+   "name": "pairs/03 LOAD with A=0, B=3: shows 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [760,860), saw [0] (first wrong sample 760)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "pairs/04 LOAD with A=1, B=3: shows 4",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 4 in [1080,1180), saw [0] (first wrong sample 1080)",
+   "wrong_bits": 4,
+   "role": "test"
+  },
+  {
+   "name": "pairs/05 LOAD with A=2, B=1: shows 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [1400,1500), saw [0] (first wrong sample 1400)",
+   "wrong_bits": 3,
+   "role": "test"
+  },
+  {
+   "name": "pairs/06 LOAD with A=2, B=2: shows 4",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 4 in [1720,1820), saw [0] (first wrong sample 1720)",
+   "wrong_bits": 4,
+   "role": "test"
+  },
+  {
+   "name": "pairs/07 LOAD with A=3, B=0: shows 3",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 3 in [2040,2140), saw [0] (first wrong sample 2040)",
+   "wrong_bits": 3,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "capture",
+   "samples": 3860,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "fdfb1b8d8018a6e63c2e0921912a60dcade132084c876a3415ec92411a5b9a99",
+   "snapshots": {},
+   "subtests_failed": [
+    "capture/02 LOAD with A=1, B=2: shows 3",
+    "capture/03 operands change to A=3, B=3 without LOAD: still 3",
+    "capture/04 LOAD with A=3, B=3: shows 6",
+    "capture/05 operands change to A=0, B=0 without LOAD: still 6",
+    "capture/08 LOAD with A=2, B=3: shows 5",
+    "capture/09 operands change to A=3, B=1 without LOAD: still 5",
+    "capture/10 LOAD with A=3, B=1: shows 4",
+    "capture/11 operands change to A=0, B=1 without LOAD: still 4",
+    "capture/12 LOAD with A=0, B=1: shows 1",
+    "capture/13 operands change to A=2, B=0 without LOAD: still 1",
+    "capture/14 LOAD with A=2, B=0: shows 2",
+    "capture/15 operands change to A=1, B=1 without LOAD: still 2"
+   ]
+  },
+  {
+   "name": "held",
+   "samples": 1140,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "687cc2d5eb2e7601a928e9396138d251e9b18e04130ff7dddc3e05d8b19429eb",
+   "snapshots": {},
+   "subtests_failed": [
+    "held/02 LOAD held high for 400 GT while operands change to 3 and 2: shows 2",
+    "held/03 LOAD released: still 2",
+    "held/04 new LOAD pulse: shows 5"
+   ]
+  },
+  {
+   "name": "reset",
+   "samples": 1340,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "282ec4c8b1aeb556d9dc59282fa009b987199c19d1ab4fd3015b268ea5e44a59",
+   "snapshots": {},
+   "subtests_failed": [
+    "reset/02 LOAD 3 + 3: shows 6",
+    "reset/05 LOAD 1 + 0: shows 1"
+   ]
+  },
+  {
+   "name": "pairs",
+   "samples": 2140,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "e4bd14c3bbf1baabcb3d147fd690344134302689c746d2df2003172cb0945be5",
+   "snapshots": {},
+   "subtests_failed": [
+    "pairs/02 LOAD with A=0, B=2: shows 2",
+    "pairs/03 LOAD with A=0, B=3: shows 3",
+    "pairs/04 LOAD with A=1, B=3: shows 4",
+    "pairs/05 LOAD with A=2, B=1: shows 3",
+    "pairs/06 LOAD with A=2, B=2: shows 4",
+    "pairs/07 LOAD with A=3, B=0: shows 3"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "capture/capture/02 LOAD with A=1, B=2: shows 3": null,
+   "capture/capture/03 operands change to A=3, B=3 without LOAD: still 3": null,
+   "capture/capture/04 LOAD with A=3, B=3: shows 6": null,
+   "capture/capture/05 operands change to A=0, B=0 without LOAD: still 6": null,
+   "capture/capture/06 LOAD with A=0, B=0: shows 0": 0,
+   "capture/capture/07 operands change to A=2, B=3 without LOAD: still 0": 0,
+   "capture/capture/08 LOAD with A=2, B=3: shows 5": null,
+   "capture/capture/09 operands change to A=3, B=1 without LOAD: still 5": null,
+   "capture/capture/10 LOAD with A=3, B=1: shows 4": null,
+   "capture/capture/11 operands change to A=0, B=1 without LOAD: still 4": null,
+   "capture/capture/12 LOAD with A=0, B=1: shows 1": null,
+   "capture/capture/13 operands change to A=2, B=0 without LOAD: still 1": null,
+   "capture/capture/14 LOAD with A=2, B=0: shows 2": null,
+   "capture/capture/15 operands change to A=1, B=1 without LOAD: still 2": null,
+   "held/held/02 LOAD held high for 400 GT while operands change to 3 and 2: shows 2": null,
+   "held/held/03 LOAD released: still 2": null,
+   "held/held/04 new LOAD pulse: shows 5": null,
+   "reset/reset/02 LOAD 3 + 3: shows 6": null,
+   "reset/reset/03 RESET: shows 0": 0,
+   "reset/reset/04 operands change after RESET: still 0": 0,
+   "reset/reset/05 LOAD 1 + 0: shows 1": null,
+   "reset/reset/06 RESET again: shows 0": 0,
+   "pairs/pairs/02 LOAD with A=0, B=2: shows 2": null,
+   "pairs/pairs/03 LOAD with A=0, B=3: shows 3": null,
+   "pairs/pairs/04 LOAD with A=1, B=3: shows 4": null,
+   "pairs/pairs/05 LOAD with A=2, B=1: shows 3": null,
+   "pairs/pairs/06 LOAD with A=2, B=2: shows 4": null,
+   "pairs/pairs/07 LOAD with A=3, B=0: shows 3": null
+  },
+  "worst_gt": 0,
+  "unsettled_checks": 23
+ },
+ "durations": {
+  "game_ticks": 9780,
+  "wall_s": 1.19
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "448a24e861397630e33a821192c44768078ad8484331899409273fc6f7d6395f"
+ },
+ "evaluated_utc": "2026-12-01T21:37:31+00:00",
+ "edited_count": 0
+}

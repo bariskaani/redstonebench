@@ -1,0 +1,8 @@
+label,http_status,provider_code,failed_requests
+evren-deepseek-v4.1-flash,429,fair_share_limit_exceeded,16
+evren-deepseek-v4.1-flash-think-low-256k,500,HttpStatusError,1
+evren-gemma-4-31b,429,fair_share_limit_exceeded,4
+evren-gemma-4-31b-think,429,fair_share_limit_exceeded,4
+evren-glm-5.3,503,model_capacity_exhausted,40
+evren-glm-5.3,429,fair_share_limit_exceeded,28
+evren-qwen3.8-flash-next-think-256k,500,HttpStatusError,1

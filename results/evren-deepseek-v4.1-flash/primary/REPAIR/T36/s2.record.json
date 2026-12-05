@@ -1,0 +1,459 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "2ac1bede876cbe5a",
+ "model_label": "evren-deepseek-v4.1-flash",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T36",
+ "task_id": "T36",
+ "category": "D",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 2,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_TIMING",
+ "message": "17 of 20 subtests failed; first: mixed/01 rising edge at 60: bit 0 went high at sample 82, allowed 70..74",
+ "subtests_total": 20,
+ "subtests_passed": 3,
+ "failure_labels": {
+  "F_TIMING": 17
+ },
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "98cffb8bde7e0fca0f93fb5428a1f0607864282f0bd77add558a5f5b53925458",
+ "raw_path": "evren-deepseek-v4.1-flash/primary/REPAIR/T36/s2.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-02T03:57:53Z",
+ "usage": {
+  "input_tokens": 4563,
+  "output_tokens": 156,
+  "reasoning_tokens": 0,
+  "total_tokens": 4719
+ },
+ "latency_s": 1.321,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 44,
+  "bounding_box": [
+   32,
+   1,
+   7
+  ],
+  "bounding_box_volume": 224,
+  "worst_latency_gt": null
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 44,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 44
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 44,
+  "base_blocks": 44,
+  "setblock_changed": 46,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 44,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.06608829999458976,
+  "wakeups_count": 12,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "mixed/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "mixed/01 rising edge at 60",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 82, allowed 70..74",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/02 falling edge at 100",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 122, allowed 110..114",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/03 rising edge at 160",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 182, allowed 170..174",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/04 falling edge at 260",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 282, allowed 270..274",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/05 rising edge at 320",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 342, allowed 330..334",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/06 falling edge at 380",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 402, allowed 390..394",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/07 rising edge at 480",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 502, allowed 490..494",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "mixed/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "minimum spacing/01 rising edge at 60",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 82, allowed 70..74",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/02 falling edge at 100",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 122, allowed 110..114",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/03 rising edge at 140",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 162, allowed 150..154",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/04 falling edge at 180",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 202, allowed 190..194",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/05 rising edge at 220",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 242, allowed 230..234",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/06 falling edge at 260",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 282, allowed 270..274",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "minimum spacing/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "long levels/00 initial state",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "long levels/01 rising edge at 80",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 102, allowed 90..94",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/02 falling edge at 380",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 402, allowed 390..394",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/03 rising edge at 680",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went high at sample 702, allowed 690..694",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/04 falling edge at 720",
+   "passed": false,
+   "label": "F_TIMING",
+   "detail": "bit 0 went low at sample 742, allowed 730..734",
+   "wrong_bits": 1,
+   "role": "test"
+  },
+  {
+   "name": "long levels/unused outputs stay 0",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "mixed",
+   "samples": 600,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     122,
+     0
+    ],
+    [
+     182,
+     1
+    ],
+    [
+     282,
+     0
+    ],
+    [
+     342,
+     1
+    ],
+    [
+     402,
+     0
+    ],
+    [
+     502,
+     1
+    ]
+   ],
+   "trace_sha256": "27af9c99ea69dd349841826acb41918164ed6bad5bd7b5a923872a3566fcac1c",
+   "snapshots": {},
+   "subtests_failed": [
+    "mixed/01 rising edge at 60",
+    "mixed/02 falling edge at 100",
+    "mixed/03 rising edge at 160",
+    "mixed/04 falling edge at 260",
+    "mixed/05 rising edge at 320",
+    "mixed/06 falling edge at 380",
+    "mixed/07 rising edge at 480"
+   ]
+  },
+  {
+   "name": "minimum spacing",
+   "samples": 380,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     82,
+     1
+    ],
+    [
+     122,
+     0
+    ],
+    [
+     162,
+     1
+    ],
+    [
+     202,
+     0
+    ],
+    [
+     242,
+     1
+    ],
+    [
+     282,
+     0
+    ]
+   ],
+   "trace_sha256": "a5fe4e130b2a78ebbc5d68317214a838a5106dd60d2a0cb013ef9c4ca1a5579f",
+   "snapshots": {},
+   "subtests_failed": [
+    "minimum spacing/01 rising edge at 60",
+    "minimum spacing/02 falling edge at 100",
+    "minimum spacing/03 rising edge at 140",
+    "minimum spacing/04 falling edge at 180",
+    "minimum spacing/05 rising edge at 220",
+    "minimum spacing/06 falling edge at 260"
+   ]
+  },
+  {
+   "name": "long levels",
+   "samples": 840,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     102,
+     1
+    ],
+    [
+     402,
+     0
+    ],
+    [
+     702,
+     1
+    ],
+    [
+     742,
+     0
+    ]
+   ],
+   "trace_sha256": "8d0bd60cecf11cf2934d535d8303a81dfbf25c2dea5af298e01a888b16673748",
+   "snapshots": {},
+   "subtests_failed": [
+    "long levels/01 rising edge at 80",
+    "long levels/02 falling edge at 380",
+    "long levels/03 rising edge at 680",
+    "long levels/04 falling edge at 720"
+   ]
+  }
+ ],
+ "settle_times": null,
+ "durations": {
+  "game_ticks": 2920,
+  "wall_s": 0.413
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "289df3e611530e37d7d717f06a5b092994aa96efca3354c1e8dfcb305ddd7d58"
+ },
+ "evaluated_utc": "2026-12-02T04:16:32+00:00",
+ "edited_count": 2
+}

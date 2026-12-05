@@ -1,0 +1,320 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "5f930500e5c9e7df",
+ "model_label": "evren-deepseek-v4.1-flash",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "REPAIR",
+ "item_id": "T37",
+ "task_id": "T37",
+ "category": "D",
+ "condition": {
+  "card": "off",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "card-off"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 4,
+ "subtests_passed": 4,
+ "failure_labels": {},
+ "candidate_sha256": null,
+ "schema_version": "2.0",
+ "prompt_sha256": "4c3d5ec09975a5df50046bd00d0b69ed2579bb36c4a642c27ef959fc2a1b5181",
+ "raw_path": "evren-deepseek-v4.1-flash/card-off/REPAIR/T37/s0.raw.txt",
+ "raw_sha256": null,
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 16000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "thinking": false
+ },
+ "response_timestamp_utc": "2026-12-02T04:49:57Z",
+ "usage": {
+  "input_tokens": 3495,
+  "output_tokens": 114,
+  "reasoning_tokens": 0,
+  "total_tokens": 3609
+ },
+ "latency_s": 7.92,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 56,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 6
+ },
+ "reference": {
+  "block_count": 56,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 8
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 56,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "edits",
+  "declared_blocks": 56
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": null,
+  "declared_blocks": 56,
+  "base_blocks": 56,
+  "setblock_changed": 58,
+  "setblock_unchanged": 0,
+  "mismatches": [],
+  "volume_blocks": 56,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.05840919999900507,
+  "wakeups_count": 9,
+  "unsupported_count": 0
+ },
+ "subtests": [
+  {
+   "name": "v000",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v001",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v002",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v003",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "ascending",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     226,
+     1
+    ],
+    [
+     336,
+     0
+    ]
+   ],
+   "trace_sha256": "5870665132283e071b845ca964597b4d85d2f0548e3fea14f539f6deb91965dd",
+   "snapshots": {
+    "110": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "220": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "330": {
+     "mask": 1,
+     "analog": [
+      13,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "440": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "subtests_failed": []
+  },
+  {
+   "name": "repeated",
+   "samples": 880,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     446,
+     1
+    ],
+    [
+     666,
+     0
+    ]
+   ],
+   "trace_sha256": "976302ec9d3a0de3806c7926f15ee6277d6237505c3372af28fa679a54fec748",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "shuffled",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     0
+    ],
+    [
+     116,
+     1
+    ],
+    [
+     226,
+     0
+    ]
+   ],
+   "trace_sha256": "7b30cf7116e7a409d76a31cd4e9d119eb7ac882ad9c6a5034a5948c5a27fa647",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "ascending/v000": 0,
+   "ascending/v001": 0,
+   "ascending/v002": 6,
+   "ascending/v003": 6,
+   "repeated/v000": 0,
+   "repeated/v001": 0,
+   "repeated/v002": 0,
+   "repeated/v003": 0,
+   "shuffled/v000": 0,
+   "shuffled/v002": 6,
+   "shuffled/v001": 6,
+   "shuffled/v003": 0
+  },
+  "worst_gt": 6,
+  "unsettled_checks": 0
+ },
+ "durations": {
+  "game_ticks": 2860,
+  "wall_s": 0.371
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "8b81ff8e395d6817628021ec0dcf44d416f0af66c8ea0cec6afffe63444f1a6f"
+ },
+ "evaluated_utc": "2026-12-02T05:01:47+00:00",
+ "edited_count": 2
+}

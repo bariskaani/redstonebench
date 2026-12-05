@@ -1,0 +1,1169 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "333eb7d4c26a7bc0",
+ "model_label": "evren-deepseek-v4.1-flash-think-low",
+ "model_id": "deepseek-v4.1-flash",
+ "response_model": "deepseek-v4.1-flash",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T46",
+ "task_id": "T46",
+ "category": "E",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "functional_fail",
+ "passed": false,
+ "code": null,
+ "label": "F_INERT",
+ "message": "13 of 87 subtests failed; first: code/05 press 4: A -> unlocked: expected 16 in [920,1020), saw [0] (first wrong sample 920)",
+ "subtests_total": 87,
+ "subtests_passed": 74,
+ "failure_labels": {
+  "F_WRONG_VALUE": 13
+ },
+ "candidate_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+ "schema_version": "1.0",
+ "prompt_sha256": "a254fb7d8453dfc5cee299ebd9cac18a05d395833294422459cf62eaa94e60bf",
+ "raw_path": "evren-deepseek-v4.1-flash-think-low/primary/BUILD/T46/s0.raw.txt",
+ "raw_sha256": "1fca0f537f52410597f7636aed9b3584ab5d5fb6106fcb71ab32fba08bd8f8e7",
+ "generation_params": {
+  "model": "deepseek-v4.1-flash",
+  "max_tokens": 64000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "reasoning_effort": "low"
+ },
+ "response_timestamp_utc": "2026-12-01T03:51:26Z",
+ "usage": {
+  "input_tokens": 3565,
+  "output_tokens": 26505,
+  "reasoning_tokens": 26488,
+  "total_tokens": 30070
+ },
+ "latency_s": 1568.654,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": null,
+ "reference": {
+  "block_count": 420,
+  "bounding_box": [
+   32,
+   3,
+   30
+  ],
+  "bounding_box_volume": 2880,
+  "worst_latency_gt": 28
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 0,
+   "source": "fenced_json"
+  },
+  "schema_version": "1.0",
+  "kind": "blocks",
+  "declared_blocks": 0
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "declared_blocks": 0,
+  "base_blocks": 0,
+  "setblock_changed": 0,
+  "setblock_unchanged": 0,
+  "wakeups": [],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 0,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 0,
+   "analog": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 0
+  },
+  "wall_s": 0.04735129999971832
+ },
+ "subtests": [
+  {
+   "name": "code/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "code/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/03 press 2: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/05 press 4: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [920,1020), saw [0] (first wrong sample 920)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "code/06 press 5: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1120,1220), saw [0] (first wrong sample 1120)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "code/07 press 6: B -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1320,1420), saw [0] (first wrong sample 1320)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "code/08 press 7: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/09 press 8: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/10 press 9: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "code/11 press 10: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong first/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "wrong first/02 press 1: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong first/03 press 2: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong first/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong first/05 press 4: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong first/06 press 5: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1120,1220), saw [0] (first wrong sample 1120)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "not reused/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "not reused/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/03 press 2: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/05 press 4: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/06 press 5: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/08 press 7: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "not reused/09 press 8: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1720,1820), saw [0] (first wrong sample 1720)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "wrong third/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/03 press 2: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/04 press 3: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/05 press 4: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/06 press 5: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/07 press 6: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/08 press 7: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/09 press 8: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong third/10 press 9: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1920,2020), saw [0] (first wrong sample 1920)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "wrong fourth/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/03 press 2: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/05 press 4: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/06 press 5: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/08 press 7: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "wrong fourth/09 press 8: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1720,1820), saw [0] (first wrong sample 1720)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset midway/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/03 press 2: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/05 press 4: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/06 press 5: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/08 press 7: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/09 press 8: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1720,1820), saw [0] (first wrong sample 1720)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/10 press 9: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/11 press 10: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/12 press 11: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset midway/13 press 12: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "second symbol/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/03 press 2: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/04 press 3: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/05 press 4: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/06 press 5: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "second symbol/08 press 7: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1520,1620), saw [0] (first wrong sample 1520)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "third symbol/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/03 press 2: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/04 press 3: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/05 press 4: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/06 press 5: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "third symbol/08 press 7: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1520,1620), saw [0] (first wrong sample 1520)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "reset early/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "reset early/02 press 1: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/03 press 2: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/04 press 3: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/05 press 4: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/06 press 5: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/07 press 6: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/08 press 7: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1520,1620), saw [0] (first wrong sample 1520)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "reset early/09 press 8: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/10 press 9: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/11 press 10: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/12 press 11: RESET -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/13 press 12: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/14 press 13: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/15 press 14: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "reset early/16 press 15: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [3120,3220), saw [0] (first wrong sample 3120)",
+   "wrong_bits": 16,
+   "role": "test"
+  },
+  {
+   "name": "triple A/01 initial state after RESET",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "init"
+  },
+  {
+   "name": "triple A/02 press 1: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "triple A/03 press 2: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "triple A/04 press 3: A -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "triple A/05 press 4: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "triple A/06 press 5: B -> locked",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "triple A/07 press 6: A -> unlocked",
+   "passed": false,
+   "label": "F_WRONG_VALUE",
+   "detail": "expected 16 in [1320,1420), saw [0] (first wrong sample 1320)",
+   "wrong_bits": 16,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "code",
+   "samples": 2220,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "d47ac61a522bb857a4fd2948fdc5b2e53af221600fc485a57d14b90c2238bbc9",
+   "snapshots": {},
+   "subtests_failed": [
+    "code/05 press 4: A -> unlocked",
+    "code/06 press 5: A -> unlocked",
+    "code/07 press 6: B -> unlocked"
+   ]
+  },
+  {
+   "name": "wrong first",
+   "samples": 1220,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "b1f2c1ec71f821991f0a0c10bfad4f9f3d8e25a998d1aae26eb924a2df9e713f",
+   "snapshots": {},
+   "subtests_failed": [
+    "wrong first/06 press 5: A -> unlocked"
+   ]
+  },
+  {
+   "name": "not reused",
+   "samples": 1820,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "6ef834b484c2268080969834df1bfaa7b717ffff86c3ed33bf6d023056f140d3",
+   "snapshots": {},
+   "subtests_failed": [
+    "not reused/09 press 8: A -> unlocked"
+   ]
+  },
+  {
+   "name": "wrong third",
+   "samples": 2020,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "bf5e5b9c86feebfdd896cdfad0195bd0960cd26fa21a5215e9fef7fa337f47f0",
+   "snapshots": {},
+   "subtests_failed": [
+    "wrong third/10 press 9: A -> unlocked"
+   ]
+  },
+  {
+   "name": "wrong fourth",
+   "samples": 1820,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "6ef834b484c2268080969834df1bfaa7b717ffff86c3ed33bf6d023056f140d3",
+   "snapshots": {},
+   "subtests_failed": [
+    "wrong fourth/09 press 8: A -> unlocked"
+   ]
+  },
+  {
+   "name": "reset midway",
+   "samples": 2620,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "19c830715f6cf29c9e5f30197b77674fec44401b7ecf52532cc3e23d6c5c9165",
+   "snapshots": {},
+   "subtests_failed": [
+    "reset midway/09 press 8: A -> unlocked"
+   ]
+  },
+  {
+   "name": "second symbol",
+   "samples": 1620,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "8fa89904825457aff3b650abb85b7624d82cc3c6d32f6020b6ecd2f5a2f99797",
+   "snapshots": {},
+   "subtests_failed": [
+    "second symbol/08 press 7: A -> unlocked"
+   ]
+  },
+  {
+   "name": "third symbol",
+   "samples": 1620,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "8fa89904825457aff3b650abb85b7624d82cc3c6d32f6020b6ecd2f5a2f99797",
+   "snapshots": {},
+   "subtests_failed": [
+    "third symbol/08 press 7: A -> unlocked"
+   ]
+  },
+  {
+   "name": "reset early",
+   "samples": 3220,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "209755ec253bcb26bc915a930ff49ca9a63ed115aa6a19449bc0dbe294eacb2e",
+   "snapshots": {},
+   "subtests_failed": [
+    "reset early/08 press 7: A -> unlocked",
+    "reset early/16 press 15: A -> unlocked"
+   ]
+  },
+  {
+   "name": "triple A",
+   "samples": 1420,
+   "events": [
+    [
+     0,
+     0
+    ]
+   ],
+   "trace_sha256": "5f67a0a0c96f6a3bf09fe878c68a5ad0bef017d7028887896c8e11e06b678c0f",
+   "snapshots": {},
+   "subtests_failed": [
+    "triple A/07 press 6: A -> unlocked"
+   ]
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "code/code/02 press 1: A -> locked": 0,
+   "code/code/03 press 2: B -> locked": 0,
+   "code/code/04 press 3: B -> locked": 0,
+   "code/code/05 press 4: A -> unlocked": null,
+   "code/code/06 press 5: A -> unlocked": null,
+   "code/code/07 press 6: B -> unlocked": null,
+   "code/code/08 press 7: RESET -> locked": 0,
+   "code/code/09 press 8: A -> locked": 0,
+   "code/code/10 press 9: B -> locked": 0,
+   "code/code/11 press 10: B -> locked": 0,
+   "wrong first/wrong first/02 press 1: B -> locked": 0,
+   "wrong first/wrong first/03 press 2: A -> locked": 0,
+   "wrong first/wrong first/04 press 3: B -> locked": 0,
+   "wrong first/wrong first/05 press 4: B -> locked": 0,
+   "wrong first/wrong first/06 press 5: A -> unlocked": null,
+   "not reused/not reused/02 press 1: A -> locked": 0,
+   "not reused/not reused/03 press 2: A -> locked": 0,
+   "not reused/not reused/04 press 3: B -> locked": 0,
+   "not reused/not reused/05 press 4: B -> locked": 0,
+   "not reused/not reused/06 press 5: A -> locked": 0,
+   "not reused/not reused/07 press 6: B -> locked": 0,
+   "not reused/not reused/08 press 7: B -> locked": 0,
+   "not reused/not reused/09 press 8: A -> unlocked": null,
+   "wrong third/wrong third/02 press 1: A -> locked": 0,
+   "wrong third/wrong third/03 press 2: B -> locked": 0,
+   "wrong third/wrong third/04 press 3: A -> locked": 0,
+   "wrong third/wrong third/05 press 4: B -> locked": 0,
+   "wrong third/wrong third/06 press 5: B -> locked": 0,
+   "wrong third/wrong third/07 press 6: A -> locked": 0,
+   "wrong third/wrong third/08 press 7: B -> locked": 0,
+   "wrong third/wrong third/09 press 8: B -> locked": 0,
+   "wrong third/wrong third/10 press 9: A -> unlocked": null,
+   "wrong fourth/wrong fourth/02 press 1: A -> locked": 0,
+   "wrong fourth/wrong fourth/03 press 2: B -> locked": 0,
+   "wrong fourth/wrong fourth/04 press 3: B -> locked": 0,
+   "wrong fourth/wrong fourth/05 press 4: B -> locked": 0,
+   "wrong fourth/wrong fourth/06 press 5: A -> locked": 0,
+   "wrong fourth/wrong fourth/07 press 6: B -> locked": 0,
+   "wrong fourth/wrong fourth/08 press 7: B -> locked": 0,
+   "wrong fourth/wrong fourth/09 press 8: A -> unlocked": null,
+   "reset midway/reset midway/02 press 1: A -> locked": 0,
+   "reset midway/reset midway/03 press 2: B -> locked": 0,
+   "reset midway/reset midway/04 press 3: B -> locked": 0,
+   "reset midway/reset midway/05 press 4: RESET -> locked": 0,
+   "reset midway/reset midway/06 press 5: A -> locked": 0,
+   "reset midway/reset midway/07 press 6: B -> locked": 0,
+   "reset midway/reset midway/08 press 7: B -> locked": 0,
+   "reset midway/reset midway/09 press 8: A -> unlocked": null,
+   "reset midway/reset midway/10 press 9: RESET -> locked": 0,
+   "reset midway/reset midway/11 press 10: B -> locked": 0,
+   "reset midway/reset midway/12 press 11: B -> locked": 0,
+   "reset midway/reset midway/13 press 12: A -> locked": 0,
+   "second symbol/second symbol/02 press 1: A -> locked": 0,
+   "second symbol/second symbol/03 press 2: A -> locked": 0,
+   "second symbol/second symbol/04 press 3: B -> locked": 0,
+   "second symbol/second symbol/05 press 4: A -> locked": 0,
+   "second symbol/second symbol/06 press 5: B -> locked": 0,
+   "second symbol/second symbol/07 press 6: B -> locked": 0,
+   "second symbol/second symbol/08 press 7: A -> unlocked": null,
+   "third symbol/third symbol/02 press 1: A -> locked": 0,
+   "third symbol/third symbol/03 press 2: B -> locked": 0,
+   "third symbol/third symbol/04 press 3: A -> locked": 0,
+   "third symbol/third symbol/05 press 4: A -> locked": 0,
+   "third symbol/third symbol/06 press 5: B -> locked": 0,
+   "third symbol/third symbol/07 press 6: B -> locked": 0,
+   "third symbol/third symbol/08 press 7: A -> unlocked": null,
+   "reset early/reset early/02 press 1: RESET -> locked": 0,
+   "reset early/reset early/03 press 2: A -> locked": 0,
+   "reset early/reset early/04 press 3: RESET -> locked": 0,
+   "reset early/reset early/05 press 4: A -> locked": 0,
+   "reset early/reset early/06 press 5: B -> locked": 0,
+   "reset early/reset early/07 press 6: B -> locked": 0,
+   "reset early/reset early/08 press 7: A -> unlocked": null,
+   "reset early/reset early/09 press 8: RESET -> locked": 0,
+   "reset early/reset early/10 press 9: A -> locked": 0,
+   "reset early/reset early/11 press 10: B -> locked": 0,
+   "reset early/reset early/12 press 11: RESET -> locked": 0,
+   "reset early/reset early/13 press 12: A -> locked": 0,
+   "reset early/reset early/14 press 13: B -> locked": 0,
+   "reset early/reset early/15 press 14: B -> locked": 0,
+   "reset early/reset early/16 press 15: A -> unlocked": null,
+   "triple A/triple A/02 press 1: A -> locked": 0,
+   "triple A/triple A/03 press 2: A -> locked": 0,
+   "triple A/triple A/04 press 3: A -> locked": 0,
+   "triple A/triple A/05 press 4: B -> locked": 0,
+   "triple A/triple A/06 press 5: B -> locked": 0,
+   "triple A/triple A/07 press 6: A -> unlocked": null
+  },
+  "worst_gt": 0,
+  "unsettled_checks": 13
+ },
+ "durations": {
+  "game_ticks": 22100,
+  "wall_s": 2.614
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "59be11acdf9f50ed2154c8833c1a92054275e723a58c03f6f8dc4c4e7ef6a75e"
+ },
+ "evaluated_utc": "2026-12-01T21:42:47+00:00",
+ "edited_count": 0
+}

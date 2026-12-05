@@ -1,0 +1,332 @@
+{
+ "record_version": "1.0",
+ "attempt_id": "62b688807d1f467b",
+ "model_label": "evren-qwen3.8-flash-next-think-64k",
+ "model_id": "qwen3.8-flash-next",
+ "response_model": "qwen3.8-flash-next",
+ "provider": "evren",
+ "source": "api",
+ "track": "BUILD",
+ "item_id": "T06",
+ "task_id": "T06",
+ "category": "A",
+ "condition": {
+  "card": "on",
+  "round": "initial",
+  "palette": "classic",
+  "slug": "primary"
+ },
+ "split": "public",
+ "sample_index": 0,
+ "outcome": "pass",
+ "passed": true,
+ "code": null,
+ "label": null,
+ "message": "all functional subtests and structural constraints passed",
+ "subtests_total": 4,
+ "subtests_passed": 4,
+ "failure_labels": {},
+ "candidate_sha256": "dfeefed44e086e80878e7812676b56e27378f235572509410f35b6bf524dc2a2",
+ "schema_version": "2.0",
+ "prompt_sha256": "7ac112654609cf1c0a3d58b2b89ef42bea4948816da5066ec231e427e71a1b10",
+ "raw_path": "evren-qwen3.8-flash-next-think-64k/primary/BUILD/T06/s0.raw.txt",
+ "raw_sha256": "b84ad9798a3a5336b1ea1166c4fa6674e40120e958833bd93321897751cbacc6",
+ "generation_params": {
+  "model": "qwen3.8-flash-next",
+  "max_tokens": 64000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  }
+ },
+ "response_timestamp_utc": "2026-12-01T16:53:58Z",
+ "usage": {
+  "input_tokens": 3351,
+  "output_tokens": 54313,
+  "reasoning_tokens": 52594,
+  "total_tokens": 57664
+ },
+ "latency_s": 1172.933,
+ "cost_usd": 0.0,
+ "truncated": false,
+ "refused": false,
+ "efficiency": {
+  "block_count": 51,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 8
+ },
+ "reference": {
+  "block_count": 67,
+  "bounding_box": [
+   32,
+   1,
+   9
+  ],
+  "bounding_box_volume": 288,
+  "worst_latency_gt": 6
+ },
+ "validation": {
+  "ok": true,
+  "code": null,
+  "message": "ok",
+  "details": {
+   "ignored_keys": [],
+   "block_count": 51,
+   "source": "fenced_json"
+  },
+  "schema_version": "2.0",
+  "kind": "blocks",
+  "declared_blocks": 51
+ },
+ "import_record": {
+  "ok": true,
+  "code": null,
+  "kind": null,
+  "message": "design placed and read back",
+  "design_sha256": "dfeefed44e086e80878e7812676b56e27378f235572509410f35b6bf524dc2a2",
+  "declared_blocks": 51,
+  "base_blocks": 0,
+  "setblock_changed": 51,
+  "setblock_unchanged": 0,
+  "wakeups": [
+   {
+    "gate": [
+     8,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     16,
+     0,
+     5
+    ],
+    "via": "up"
+   },
+   {
+    "gate": [
+     27,
+     0,
+     1
+    ],
+    "via": "up"
+   }
+  ],
+  "unsupported": [],
+  "mismatches": [],
+  "volume_blocks": 51,
+  "dropped_items": 0,
+  "clear_flush_gt": 200,
+  "power_on_gt": 100,
+  "after_settle": {
+   "mask": 1,
+   "analog": [
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lamps": 1
+  },
+  "wall_s": 0.05753259999983129
+ },
+ "subtests": [
+  {
+   "name": "v000",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v001",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v002",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  },
+  {
+   "name": "v003",
+   "passed": true,
+   "label": null,
+   "detail": "",
+   "wrong_bits": 0,
+   "role": "test"
+  }
+ ],
+ "sequences": [
+  {
+   "name": "ascending",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     1
+    ],
+    [
+     118,
+     0
+    ]
+   ],
+   "trace_sha256": "6c3315574ef107230a29eb645d91a116f57230488e996932e8e9178d63ef6677",
+   "snapshots": {
+    "110": {
+     "mask": 1,
+     "analog": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "220": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "330": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "440": {
+     "mask": 0,
+     "analog": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "subtests_failed": []
+  },
+  {
+   "name": "repeated",
+   "samples": 880,
+   "events": [
+    [
+     0,
+     1
+    ],
+    [
+     228,
+     0
+    ]
+   ],
+   "trace_sha256": "cf972e89dc13a41117177e35ef4daa91fd8bb6f153f4cc824372f126c6935a11",
+   "snapshots": {},
+   "subtests_failed": []
+  },
+  {
+   "name": "shuffled",
+   "samples": 440,
+   "events": [
+    [
+     0,
+     1
+    ],
+    [
+     118,
+     0
+    ]
+   ],
+   "trace_sha256": "6c3315574ef107230a29eb645d91a116f57230488e996932e8e9178d63ef6677",
+   "snapshots": {},
+   "subtests_failed": []
+  }
+ ],
+ "settle_times": {
+  "per_check": {
+   "ascending/v000": 0,
+   "ascending/v001": 8,
+   "ascending/v002": 0,
+   "ascending/v003": 0,
+   "repeated/v000": 0,
+   "repeated/v001": 0,
+   "repeated/v002": 0,
+   "repeated/v003": 0,
+   "shuffled/v000": 0,
+   "shuffled/v002": 8,
+   "shuffled/v001": 0,
+   "shuffled/v003": 0
+  },
+  "worst_gt": 8,
+  "unsettled_checks": 0
+ },
+ "durations": {
+  "game_ticks": 2860,
+  "wall_s": 0.364
+ },
+ "infra_attempts": 1,
+ "versions": {
+  "benchmark": "RedstoneBench",
+  "benchmark_version": "1.0",
+  "dataset_version": "1.0",
+  "dataset_sha256": "c3b53d0cdeec61dd41d8f0055238d2a0ce21b8962b44ab22aee462c34f2e97d0",
+  "interface_version": "1.0",
+  "palette_version": "1.0",
+  "submission_schema_version": "2.0",
+  "harness_version": "0.1.0",
+  "harness_source_sha256": "7a1d6aa99191dc257ba4c6b7fb30ea4944e8cfbf3777692b1d2f3a1b183cafec",
+  "harness_commit": "da058d9a5ef5a00adcd186d0be309d308ff4279c",
+  "minecraft_version": "1.21.5",
+  "server_jar_sha1": "e6ec2f64e6080b9b5d9b471b291c33cc7f509733",
+  "datapack_sha256": "03350bc3d113238d42096e50f0cd9dc6fc643bed539a9493ca9cdc7ea9f9feff",
+  "manifest_sha256": "165938ff8aacb0e2bdd10d54d5a12085ac8bf6b95346ce59c19391fe35b7539e",
+  "rules_card_sha256": "6b120ce2b835b86e855257e4acbb9a2c947077d6c2fdc593d5ffc1f99c397411",
+  "calibration_id": "1be43c0e88e9b7df",
+  "calibration_state": "fresh",
+  "station_instance": "main",
+  "official": true,
+  "unofficial_reasons": [],
+  "suite_sha256": "f86301e457c29e78fb83a0b41b7750a3324bf8267fecc81cc59d58e2edd49774"
+ },
+ "evaluated_utc": "2026-12-01T21:46:19+00:00",
+ "edited_count": 0
+}
